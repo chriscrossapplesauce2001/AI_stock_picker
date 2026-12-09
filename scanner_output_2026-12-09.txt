@@ -1,0 +1,5679 @@
+C:\Users\cwilsch\projects\AI_stock_picker\scanner.py:367: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print(f"Scan Time: {datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')}")
+============================================================
+Personal Hedge Fund Scanner (Buffett Edition)
+Scan Time: 2026-12-09 07:05 UTC
+============================================================
+
+Watchlist: AAPL, MSFT, GOOGL, AMZN, META, NVDA, TSLA, AVGO, ORCL, CRM, ADBE, AMD, INTC, CSCO, IBM, QCOM, TXN, NOW, INTU, AMAT, ALAB, BRK-B, JPM, V, MA, BAC, WFC, GS, MS, BLK, SCHW, AXP, C, USB, PNC, TFC, JNJ, UNH, PFE, ABBV, MRK, LLY, TMO, ABT, DHR, BMY, AMGN, GILD, ISRG, VRTX, REGN, MDT, SYK, ZTS, CI, ELV, HIMS, NRXP, PG, KO, PEP, COST, WMT, HD, MCD, NKE, SBUX, TGT, LOW, TJX, EL, CL, KMB, GIS, K, HSY, MDLZ, KHC, CAT, DE, UNP, RTX, HON, BA, LMT, GE, MMM, UPS, FDX, EMR, ITW, ETN, PH, XOM, CVX, COP, SLB, EOG, PSX, VLO, MPC, OXY, HAL, DIS, NFLX, CMCSA, WBD, PARA, EA, TTWO, T, VZ, TMUS, SAP.DE, SIE.DE, ALV.DE, DTE.DE, MBG.DE, BMW.DE, BAS.DE, MUV2.DE, ADS.DE, DB1.DE, VOW3.DE, IFX.DE, DHL.DE, AIR.DE, SHL.DE, RWE.DE, BAYN.DE, HEN3.DE, CON.DE, HEI.DE, FRE.DE, MTX.DE, ENR.DE, SY1.DE, QIA.DE, MRK.DE, BEI.DE, VNA.DE, 1COV.DE, ZAL.DE, PAH3.DE, P911.DE, RHM.DE, HNR1.DE, CBK.DE, DBK.DE, AFX.DE, PUM.DE, LEG.DE, EVK.DE, FME.DE, TLX.DE, GXI.DE, BOSS.DE, RAA.DE, KGX.DE, NDA.DE, WAF.DE, EVD.DE, AIXA.DE, LXS.DE, TEG.DE, DEQ.DE, HAG.DE, G1A.DE, DUE.DE, NEM.DE, BC8.DE, FNTN.DE, JEN.DE, SFQ.DE, HHFA.DE, DHER.DE, S92.DE, BNR.DE, SZG.DE, OHB.DE, MC.PA, OR.PA, TTE.PA, SAN.PA, AI.PA, SU.PA, BN.PA, KER.PA, RMS.PA, AIR.PA, CS.PA, BNP.PA, GLE.PA, CA.PA, CAP.PA, EN.PA, RI.PA, VIV.PA, ORA.PA, PUB.PA, DSY.PA, STM.PA, SGO.PA, SHEL.L, AZN.L, HSBA.L, ULVR.L, BP.L, GSK.L, RIO.L, DGE.L, BATS.L, REL.L, LSEG.L, LLOY.L, BARC.L, VOD.L, NG.L, RKT.L, PRU.L, AAL.L, BT-A.L, BA.L, RR.L, IMB.L, ANTO.L, CPG.L, EXPN.L, ASML.AS, SHELL.AS, UNA.AS, PRX.AS, HEIA.AS, INGA.AS, AD.AS, DSM.AS, PHIA.AS, WKL.AS, ASM.AS, RAND.AS, ABN.AS, KPN.AS, AKZA.AS, NESN.SW, NOVN.SW, ROG.SW, UBSG.SW, CSGN.SW, ABBN.SW, ZURN.SW, SREN.SW, LONN.SW, GIVN.SW, SIKA.SW, CFR.SW, GEBN.SW, SLHN.SW, SCMN.SW, 7203.T, 6758.T, 9984.T, 6861.T, 8306.T, 6501.T, 7267.T, 4502.T, 9433.T, 6902.T, 6098.T, 4063.T, 8035.T, 6367.T, 6954.T, 7741.T, 4519.T, 6273.T, 7751.T, 4661.T, 9432.T, 6594.T, 8001.T, 8058.T, 8031.T, 6981.T, 7974.T, 6762.T, 4543.T, 6971.T, 005930.KS, 000660.KS, 207940.KS, 005380.KS, 051910.KS, 006400.KS, 035420.KS, 035720.KS, 068270.KS, 003670.KS, 105560.KS, 055550.KS, 012330.KS, 028260.KS, 000270.KS, BABA, JD, PDD, BIDU, NIO, XPEV, LI, NTES, TME, BILI, TAL, ZTO, YUMC, MNSO, FUTU, 0700.HK, 9988.HK, 3690.HK, 1211.HK, 2318.HK, 0941.HK, 1398.HK, 3988.HK, 0939.HK, 2628.HK, 0883.HK, 1810.HK, 9618.HK, 9999.HK, 2020.HK, 9888.HK, 1024.HK, 0388.HK, 0005.HK, 0011.HK, BHP.AX, CBA.AX, CSL.AX, NAB.AX, WBC.AX, ANZ.AX, WES.AX, MQG.AX, WDS.AX, TLS.AX, RIO.AX, FMG.AX, WOW.AX, ALL.AX, TCL.AX, INFY, WIT, HDB, IBN, SIFY, TTM, RDY, VEDL, WNS, ERIC-B.ST, VOLV-B.ST, ATCO-B.ST, INVE-B.ST, SEB-A.ST, SAND.ST, HM-B.ST, ABB.ST, SWED-A.ST, ALFA.ST, NOVO-B.CO, MAERSK-B.CO, DSV.CO, CARL-B.CO, VWS.CO, ORSTED.CO, COLO-B.CO, DEMANT.CO, EQNR.OL, DNB.OL, TEL.OL, MOWI.OL, YAR.OL, NOKIA.HE, FORTUM.HE, NESTE.HE, UPM.HE, STERV.HE, SAN.MC, BBVA.MC, ITX.MC, IBE.MC, TEF.MC, REP.MC, CABK.MC, FER.MC, ENI.MI, ENEL.MI, ISP.MI, UCG.MI, G.MI, STM.MI, RACE.MI, LUX.MI, RY.TO, TD.TO, BNS.TO, ENB.TO, CNR.TO, CP.TO, BMO.TO, SU.TO, TRP.TO, BCE.TO, CNQ.TO, SHOP.TO, MFC.TO, ATD.TO, NTR.TO
+
+Criteria:
+  • RSI(14) < 30
+  • Price ABOVE 200-day MA [OFF]
+  • Trailing P/E < 25
+  • Price/Book < 3 (skipped for Tech/Comms)
+  • ROE > 10% OR Revenue Growth > 5%
+  • Debt/Equity < 100% (skipped for Financials)
+------------------------------------------------------------
+Analyzing AAPL...
+  Apple Inc.
+  Sector: Technology
+  Price: $354.05
+  200-day MA: $307.48 (ABOVE)
+  RSI(14): 55.50
+  Trailing P/E: 38.91
+  Price/Book: 45.90 [exempt]
+  ROE: 142.3%
+  Revenue Growth: 11.7%
+  Debt/Equity: 84%
+  ❌ No signal (missed 2/4): RSI 55.5 >= 30, P/E 38.9 > 25
+
+Analyzing MSFT...
+  Microsoft Corporation
+  Sector: Technology
+  Price: $476.88
+  200-day MA: $446.35 (ABOVE)
+  RSI(14): 42.43
+  Trailing P/E: 24.89
+  Price/Book: 7.53 [exempt]
+  ROE: 34.2%
+  Revenue Growth: 18.8%
+  Debt/Equity: 28%
+  ❌ No signal (missed 1/4): RSI 42.4 >= 30
+
+Analyzing GOOGL...
+  Alphabet Inc.
+  Sector: Communication Services
+  Price: $284.55
+  200-day MA: $335.08 (BELOW)
+  RSI(14): 45.38
+  Trailing P/E: 15.02
+  Price/Book: 5.30 [exempt]
+  ROE: 44.3%
+  Revenue Growth: 24.7%
+  Debt/Equity: 22%
+  ❌ No signal (missed 1/4): RSI 45.4 >= 30
+
+Analyzing AMZN...
+  Amazon.com, Inc.
+  Sector: Consumer Cyclical
+  Price: $259.43
+  200-day MA: $247.97 (ABOVE)
+  RSI(14): 51.79
+  Trailing P/E: 20.64
+  Price/Book: 4.57
+  ROE: 27.4%
+  Revenue Growth: 12.1%
+  Debt/Equity: 50%
+  ❌ No signal (missed 2/5): RSI 51.8 >= 30, P/B 4.6 > 3
+
+Analyzing META...
+  Meta Platforms, Inc.
+  Sector: Communication Services
+  Price: $660.62
+  200-day MA: $626.64 (ABOVE)
+  RSI(14): 57.40
+  Trailing P/E: 22.20
+  Price/Book: 6.20 [exempt]
+  ROE: 32.3%
+  Revenue Growth: 26.1%
+  Debt/Equity: 42%
+  ❌ No signal (missed 1/4): RSI 57.4 >= 30
+
+Analyzing NVDA...
+  NVIDIA Corporation
+  Sector: Technology
+  Price: $129.86
+  200-day MA: $200.62 (BELOW)
+  RSI(14): 31.52
+  Trailing P/E: 14.05
+  Price/Book: 11.74 [exempt]
+  ROE: 117.4%
+  Revenue Growth: 103.2%
+  Debt/Equity: 14%
+  ❌ No signal (missed 1/4): RSI 31.5 >= 30
+
+Analyzing TSLA...
+  Tesla, Inc.
+  Sector: Consumer Cyclical
+  Price: $364.70
+  200-day MA: $380.76 (BELOW)
+  RSI(14): 42.19
+  Trailing P/E: 405.22
+  Price/Book: 16.15
+  ROE: 3.8%
+  Revenue Growth: -0.2%
+  Debt/Equity: 18%
+  ❌ No signal (missed 4/5): RSI 42.2 >= 30, P/E 405.2 > 25, P/B 16.1 > 3, ROE 3.8% < 10% AND Growth -0.2% < 5%
+
+Analyzing AVGO...
+  Broadcom Inc.
+  Sector: Technology
+  Price: $312.04
+  200-day MA: $366.21 (BELOW)
+  RSI(14): 44.63
+  Trailing P/E: 39.85
+  Price/Book: 14.94 [exempt]
+  ROE: 44.2%
+  Revenue Growth: 85.5%
+  Debt/Equity: 60%
+  ❌ No signal (missed 2/4): RSI 44.6 >= 30, P/E 39.9 > 25
+
+Analyzing ORCL...
+  Oracle Corporation
+  Sector: Technology
+  Price: $97.18
+  200-day MA: $149.63 (BELOW)
+  RSI(14): 36.30
+  Trailing P/E: 14.86
+  Price/Book: 4.75 [exempt]
+  ROE: 41.2%
+  Revenue Growth: 29.6%
+  Debt/Equity: 252%
+  ❌ No signal (missed 2/4): RSI 36.3 >= 30, D/E 252% > 100%
+
+Analyzing CRM...
+  Salesforce, Inc.
+  Sector: Technology
+  Price: $183.38
+  200-day MA: $197.38 (BELOW)
+  RSI(14): 33.52
+  Trailing P/E: 16.34
+  Price/Book: 3.56 [exempt]
+  ROE: 19.0%
+  Revenue Growth: 13.4%
+  Debt/Equity: 103%
+  ❌ No signal (missed 2/4): RSI 33.5 >= 30, D/E 103% > 100%
+
+Analyzing ADBE...
+  Adobe Inc.
+  Sector: Technology
+  Price: $220.58
+  200-day MA: $244.34 (BELOW)
+  RSI(14): 40.61
+  Trailing P/E: 12.00
+  Price/Book: 7.33 [exempt]
+  ROE: 61.9%
+  Revenue Growth: 12.9%
+  Debt/Equity: 58%
+  ❌ No signal (missed 1/4): RSI 40.6 >= 30
+
+Analyzing AMD...
+  Advanced Micro Devices, Inc.
+  Sector: Technology
+  Price: $418.96
+  200-day MA: $442.62 (BELOW)
+  RSI(14): 41.73
+  Trailing P/E: 91.68
+  Price/Book: 10.05 [exempt]
+  ROE: 12.0%
+  Revenue Growth: 44.7%
+  Debt/Equity: 13%
+  ❌ No signal (missed 2/4): RSI 41.7 >= 30, P/E 91.7 > 25
+
+Analyzing INTC...
+  Intel Corporation
+  Sector: Technology
+  Price: $55.35
+  200-day MA: $88.19 (BELOW)
+  RSI(14): 39.76
+  Trailing P/E: N/A
+  Price/Book: 2.56 [exempt]
+  ROE: -9.6%
+  Revenue Growth: 20.9%
+  Debt/Equity: 38%
+  ❌ No signal (missed 2/4): RSI 39.8 >= 30, No P/E data
+
+Analyzing CSCO...
+  Cisco Systems, Inc.
+  Sector: Technology
+  Price: $117.01
+  200-day MA: $103.38 (ABOVE)
+  RSI(14): 69.80
+  Trailing P/E: 29.40
+  Price/Book: 8.92 [exempt]
+  ROE: 30.4%
+  Revenue Growth: 24.4%
+  Debt/Equity: 61%
+  ❌ No signal (missed 2/4): RSI 69.8 >= 30, P/E 29.4 > 25
+
+Analyzing IBM...
+  International Business Machines
+  Sector: Technology
+  Price: $286.19
+  200-day MA: $241.33 (ABOVE)
+  RSI(14): 73.51
+  Trailing P/E: 22.88
+  Price/Book: 7.61 [exempt]
+  ROE: 34.8%
+  Revenue Growth: 4.7%
+  Debt/Equity: 185%
+  ❌ No signal (missed 2/4): RSI 73.5 >= 30, D/E 185% > 100%
+
+Analyzing QCOM...
+  QUALCOMM Incorporated
+  Sector: Technology
+  Price: $156.70
+  200-day MA: $170.19 (BELOW)
+  RSI(14): 42.43
+  Trailing P/E: 12.28
+  Price/Book: 5.53 [exempt]
+  ROE: 52.8%
+  Revenue Growth: -8.4%
+  Debt/Equity: 53%
+  ❌ No signal (missed 1/4): RSI 42.4 >= 30
+
+Analyzing TXN...
+  Texas Instruments Incorporated
+  Sector: Technology
+  Price: $276.17
+  200-day MA: $267.51 (ABOVE)
+  RSI(14): 46.17
+  Trailing P/E: 35.59
+  Price/Book: 13.16 [exempt]
+  ROE: 39.7%
+  Revenue Growth: 27.7%
+  Debt/Equity: 71%
+  ❌ No signal (missed 2/4): RSI 46.2 >= 30, P/E 35.6 > 25
+
+Analyzing NOW...
+  ServiceNow, Inc.
+  Sector: Technology
+  Price: $86.17
+  200-day MA: $112.41 (BELOW)
+  RSI(14): 30.47
+  Trailing P/E: 62.44
+  Price/Book: 6.83 [exempt]
+  ROE: 11.8%
+  Revenue Growth: 20.5%
+  Debt/Equity: 64%
+  ❌ No signal (missed 2/4): RSI 30.5 >= 30, P/E 62.4 > 25
+
+Analyzing INTU...
+  Intuit Inc.
+  Sector: Technology
+  Price: $283.00
+  200-day MA: $338.01 (BELOW)
+  RSI(14): 41.15
+  Trailing P/E: 16.11
+  Price/Book: 4.11 [exempt]
+  ROE: 25.6%
+  Revenue Growth: 12.1%
+  Debt/Equity: 42%
+  ❌ No signal (missed 1/4): RSI 41.2 >= 30
+
+Analyzing AMAT...
+  Applied Materials, Inc.
+  Sector: Technology
+  Price: $316.38
+  200-day MA: $444.83 (BELOW)
+  RSI(14): 41.30
+  Trailing P/E: 24.74
+  Price/Book: 9.61 [exempt]
+  ROE: 43.4%
+  Revenue Growth: 53.1%
+  Debt/Equity: 25%
+  ❌ No signal (missed 1/4): RSI 41.3 >= 30
+
+Analyzing ALAB...
+  Astera Labs, Inc.
+  Sector: Technology
+  Price: $181.20
+  200-day MA: $262.16 (BELOW)
+  RSI(14): 39.54
+  Trailing P/E: 71.62
+  Price/Book: 15.84 [exempt]
+  ROE: 28.2%
+  Revenue Growth: 153.7%
+  Debt/Equity: 2%
+  ❌ No signal (missed 2/4): RSI 39.5 >= 30, P/E 71.6 > 25
+
+Analyzing BRK-B...
+  Berkshire Hathaway Inc. New
+  Sector: Financial Services
+  Price: $577.37
+  200-day MA: $506.81 (ABOVE)
+  RSI(14): 57.00
+  Trailing P/E: 16.13
+  Price/Book: 0.00
+  ROE: 10.6%
+  Revenue Growth: 11.2%
+  Debt/Equity: 17% [exempt]
+  ❌ No signal (missed 1/4): RSI 57.0 >= 30
+
+Analyzing JPM...
+  JP Morgan Chase & Co.
+  Sector: Financial Services
+  Price: $311.53
+  200-day MA: $323.62 (BELOW)
+  RSI(14): 35.02
+  Trailing P/E: 13.21
+  Price/Book: 2.35
+  ROE: 18.0%
+  Revenue Growth: 10.2%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 35.0 >= 30
+
+Analyzing V...
+  Visa Inc.
+  Sector: Financial Services
+  Price: $437.47
+  200-day MA: $353.86 (ABOVE)
+  RSI(14): 64.52
+  Trailing P/E: 35.19
+  Price/Book: 22.82
+  ROE: 63.5%
+  Revenue Growth: 13.2%
+  Debt/Equity: 64% [exempt]
+  ❌ No signal (missed 3/4): RSI 64.5 >= 30, P/E 35.2 > 25, P/B 22.8 > 3
+
+Analyzing MA...
+  Mastercard Incorporated
+  Sector: Financial Services
+  Price: $677.43
+  200-day MA: $550.63 (ABOVE)
+  RSI(14): 64.63
+  Trailing P/E: 35.58
+  Price/Book: 87.49
+  ROE: 231.4%
+  Revenue Growth: 14.0%
+  Debt/Equity: 355% [exempt]
+  ❌ No signal (missed 3/4): RSI 64.6 >= 30, P/E 35.6 > 25, P/B 87.5 > 3
+
+Analyzing BAC...
+  Bank of America Corporation
+  Sector: Financial Services
+  Price: $46.54
+  200-day MA: $53.75 (BELOW)
+  RSI(14): 32.06
+  Trailing P/E: 11.11
+  Price/Book: 1.19
+  ROE: 10.7%
+  Revenue Growth: 3.4%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 32.1 >= 30
+
+Analyzing WFC...
+  Wells Fargo & Company
+  Sector: Financial Services
+  Price: $79.40
+  200-day MA: $81.93 (BELOW)
+  RSI(14): 38.70
+  Trailing P/E: 11.31
+  Price/Book: 1.50
+  ROE: 12.9%
+  Revenue Growth: 0.4%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 38.7 >= 30
+
+Analyzing GS...
+  Goldman Sachs Group, Inc. (The)
+  Sector: Financial Services
+  Price: $806.23
+  200-day MA: $938.53 (BELOW)
+  RSI(14): 39.59
+  Trailing P/E: 11.52
+  Price/Book: 2.20
+  ROE: 17.7%
+  Revenue Growth: 23.3%
+  Debt/Equity: 756% [exempt]
+  ❌ No signal (missed 1/4): RSI 39.6 >= 30
+
+Analyzing MS...
+  Morgan Stanley
+  Sector: Financial Services
+  Price: $168.50
+  200-day MA: $192.43 (BELOW)
+  RSI(14): 38.88
+  Trailing P/E: 13.27
+  Price/Book: 2.46
+  ROE: 18.0%
+  Revenue Growth: 10.8%
+  Debt/Equity: 490% [exempt]
+  ❌ No signal (missed 1/4): RSI 38.9 >= 30
+
+Analyzing BLK...
+  BlackRock, Inc.
+  Sector: Financial Services
+  Price: $1135.08
+  200-day MA: $1061.77 (ABOVE)
+  RSI(14): 46.21
+  Trailing P/E: 25.82
+  Price/Book: 3.02
+  ROE: 11.6%
+  Revenue Growth: 19.1%
+  Debt/Equity: 22% [exempt]
+  ❌ No signal (missed 3/4): RSI 46.2 >= 30, P/E 25.8 > 25, P/B 3.0 > 3
+
+Analyzing SCHW...
+  Charles Schwab Corporation (The
+  Sector: Financial Services
+  Price: $94.17
+  200-day MA: $95.93 (BELOW)
+  RSI(14): 55.46
+  Trailing P/E: 15.59
+  Price/Book: 3.59
+  ROE: 21.1%
+  Revenue Growth: 16.9%
+  Debt/Equity: 151% [exempt]
+  ❌ No signal (missed 2/4): RSI 55.5 >= 30, P/B 3.6 > 3
+
+Analyzing AXP...
+  American Express Company
+  Sector: Financial Services
+  Price: $309.88
+  200-day MA: $320.06 (BELOW)
+  RSI(14): 44.91
+  Trailing P/E: 17.38
+  Price/Book: 5.81
+  ROE: 35.9%
+  Revenue Growth: 11.3%
+  Debt/Equity: 168% [exempt]
+  ❌ No signal (missed 2/4): RSI 44.9 >= 30, P/B 5.8 > 3
+
+Analyzing C...
+  Citigroup, Inc.
+  Sector: Financial Services
+  Price: $113.36
+  200-day MA: $125.83 (BELOW)
+  RSI(14): 38.17
+  Trailing P/E: 11.23
+  Price/Book: 0.98
+  ROE: 9.4%
+  Revenue Growth: 8.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 38.2 >= 30
+
+Analyzing USB...
+  U.S. Bancorp
+  Sector: Financial Services
+  Price: $56.01
+  200-day MA: $57.57 (BELOW)
+  RSI(14): 36.93
+  Trailing P/E: 10.92
+  Price/Book: 1.46
+  ROE: 12.8%
+  Revenue Growth: 8.4%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 36.9 >= 30
+
+Analyzing PNC...
+  PNC Financial Services Group, I
+  Sector: Financial Services
+  Price: $209.59
+  200-day MA: $225.40 (BELOW)
+  RSI(14): 33.51
+  Trailing P/E: 11.26
+  Price/Book: 1.47
+  ROE: 13.1%
+  Revenue Growth: 10.9%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 33.5 >= 30
+
+Analyzing TFC...
+  Truist Financial Corporation
+  Sector: Financial Services
+  Price: $45.13
+  200-day MA: $48.13 (BELOW)
+  RSI(14): 35.20
+  Trailing P/E: 11.78
+  Price/Book: 0.96
+  ROE: 8.2%
+  Revenue Growth: -15.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 35.2 >= 30, ROE 8.2% < 10% AND Growth -15.8% < 5%
+
+Analyzing JNJ...
+  Johnson & Johnson
+  Sector: Healthcare
+  Price: $267.84
+  200-day MA: $249.97 (ABOVE)
+  RSI(14): 47.35
+  Trailing P/E: 40.64
+  Price/Book: 7.91
+  ROE: 20.0%
+  Revenue Growth: 5.9%
+  Debt/Equity: 55%
+  ❌ No signal (missed 3/5): RSI 47.4 >= 30, P/E 40.6 > 25, P/B 7.9 > 3
+
+Analyzing UNH...
+  UnitedHealth Group Incorporated
+  Sector: Healthcare
+  Price: $361.58
+  200-day MA: $367.62 (BELOW)
+  RSI(14): 46.14
+  Trailing P/E: 20.46
+  Price/Book: 3.30
+  ROE: 15.8%
+  Revenue Growth: -0.4%
+  Debt/Equity: 70%
+  ❌ No signal (missed 2/5): RSI 46.1 >= 30, P/B 3.3 > 3
+
+Analyzing PFE...
+  Pfizer, Inc.
+  Sector: Healthcare
+  Price: $28.73
+  200-day MA: $26.41 (ABOVE)
+  RSI(14): 51.43
+  Trailing P/E: 41.04
+  Price/Book: 1.84
+  ROE: 4.5%
+  Revenue Growth: -0.4%
+  Debt/Equity: 71%
+  ❌ No signal (missed 3/5): RSI 51.4 >= 30, P/E 41.0 > 25, ROE 4.5% < 10% AND Growth -0.4% < 5%
+
+Analyzing ABBV...
+  AbbVie Inc.
+  Sector: Healthcare
+  Price: $290.91
+  200-day MA: $243.74 (ABOVE)
+  RSI(14): 53.33
+  Trailing P/E: 49.98
+  Price/Book: -112.19
+  ROE: N/A
+  Revenue Growth: 10.3%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/5): RSI 53.3 >= 30, P/E 50.0 > 25, No D/E data
+
+Analyzing MRK...
+  Merck & Company, Inc.
+  Sector: Healthcare
+  Price: $143.85
+  200-day MA: $129.48 (ABOVE)
+  RSI(14): 52.04
+  Trailing P/E: 145.30
+  Price/Book: 7.90
+  ROE: 5.1%
+  Revenue Growth: 4.7%
+  Debt/Equity: 120%
+  ❌ No signal (missed 5/5): RSI 52.0 >= 30, P/E 145.3 > 25, P/B 7.9 > 3, ROE 5.1% < 10% AND Growth 4.7% < 5%, D/E 120% > 100%
+
+Analyzing LLY...
+  Eli Lilly and Company
+  Sector: Healthcare
+  Price: $1424.10
+  200-day MA: $1135.49 (ABOVE)
+  RSI(14): 59.32
+  Trailing P/E: 46.37
+  Price/Book: 31.52
+  ROE: 86.0%
+  Revenue Growth: 38.6%
+  Debt/Equity: 123%
+  ❌ No signal (missed 4/5): RSI 59.3 >= 30, P/E 46.4 > 25, P/B 31.5 > 3, D/E 123% > 100%
+
+Analyzing TMO...
+  Thermo Fisher Scientific Inc
+  Sector: Healthcare
+  Price: $714.15
+  200-day MA: $567.41 (ABOVE)
+  RSI(14): 58.25
+  Trailing P/E: 37.41
+  Price/Book: 4.83
+  ROE: 13.4%
+  Revenue Growth: 9.1%
+  Debt/Equity: 75%
+  ❌ No signal (missed 3/5): RSI 58.2 >= 30, P/E 37.4 > 25, P/B 4.8 > 3
+
+Analyzing ABT...
+  Abbott Laboratories
+  Sector: Healthcare
+  Price: $107.67
+  200-day MA: $100.13 (ABOVE)
+  RSI(14): 54.33
+  Trailing P/E: 39.73
+  Price/Book: 3.65
+  ROE: 9.1%
+  Revenue Growth: 14.5%
+  Debt/Equity: 61%
+  ❌ No signal (missed 3/5): RSI 54.3 >= 30, P/E 39.7 > 25, P/B 3.7 > 3
+
+Analyzing DHR...
+  Danaher Corporation
+  Sector: Healthcare
+  Price: $235.62
+  200-day MA: $201.60 (ABOVE)
+  RSI(14): 58.74
+  Trailing P/E: 38.63
+  Price/Book: 3.09
+  ROE: 8.2%
+  Revenue Growth: 8.3%
+  Debt/Equity: 52%
+  ❌ No signal (missed 3/5): RSI 58.7 >= 30, P/E 38.6 > 25, P/B 3.1 > 3
+
+Analyzing BMY...
+  Bristol-Myers Squibb Company
+  Sector: Healthcare
+  Price: $62.08
+  200-day MA: $59.68 (ABOVE)
+  RSI(14): 50.00
+  Trailing P/E: 14.34
+  Price/Book: 5.42
+  ROE: 44.0%
+  Revenue Growth: 6.9%
+  Debt/Equity: 191%
+  ❌ No signal (missed 3/5): RSI 50.0 >= 30, P/B 5.4 > 3, D/E 191% > 100%
+
+Analyzing AMGN...
+  Amgen Inc.
+  Sector: Healthcare
+  Price: $481.12
+  200-day MA: $384.79 (ABOVE)
+  RSI(14): 61.43
+  Trailing P/E: 27.91
+  Price/Book: 18.13
+  ROE: 78.4%
+  Revenue Growth: 8.5%
+  Debt/Equity: 376%
+  ❌ No signal (missed 4/5): RSI 61.4 >= 30, P/E 27.9 > 25, P/B 18.1 > 3, D/E 376% > 100%
+
+Analyzing GILD...
+  Gilead Sciences, Inc.
+  Sector: Healthcare
+  Price: $171.72
+  200-day MA: $142.59 (ABOVE)
+  RSI(14): 53.77
+  Trailing P/E: N/A
+  Price/Book: 16.34
+  ROE: -22.4%
+  Revenue Growth: 6.8%
+  Debt/Equity: 202%
+  ❌ No signal (missed 4/5): RSI 53.8 >= 30, No P/E data, P/B 16.3 > 3, D/E 202% > 100%
+
+Analyzing ISRG...
+  Intuitive Surgical, Inc.
+  Sector: Healthcare
+  Price: $423.17
+  200-day MA: $423.84 (BELOW)
+  RSI(14): 47.88
+  Trailing P/E: 51.17
+  Price/Book: 9.17
+  ROE: 17.9%
+  Revenue Growth: 21.7%
+  Debt/Equity: N/A
+  ❌ No signal (missed 4/5): RSI 47.9 >= 30, P/E 51.2 > 25, P/B 9.2 > 3, No D/E data
+
+Analyzing VRTX...
+  Vertex Pharmaceuticals Incorpor
+  Sector: Healthcare
+  Price: $540.00
+  200-day MA: $488.58 (ABOVE)
+  RSI(14): 51.48
+  Trailing P/E: 34.75
+  Price/Book: 6.55
+  ROE: 20.8%
+  Revenue Growth: 11.8%
+  Debt/Equity: 31%
+  ❌ No signal (missed 3/5): RSI 51.5 >= 30, P/E 34.7 > 25, P/B 6.5 > 3
+
+Analyzing REGN...
+  Regeneron Pharmaceuticals, Inc.
+  Sector: Healthcare
+  Price: $1060.48
+  200-day MA: $761.59 (ABOVE)
+  RSI(14): 75.18
+  Trailing P/E: 22.88
+  Price/Book: 3.18
+  ROE: 14.9%
+  Revenue Growth: 36.3%
+  Debt/Equity: 8%
+  ❌ No signal (missed 2/5): RSI 75.2 >= 30, P/B 3.2 > 3
+
+Analyzing MDT...
+  Medtronic plc.
+  Sector: Healthcare
+  Price: $93.70
+  200-day MA: $87.06 (ABOVE)
+  RSI(14): 40.52
+  Trailing P/E: 18.02
+  Price/Book: 2.43
+  ROE: 13.9%
+  Revenue Growth: 4.5%
+  Debt/Equity: 58%
+  ❌ No signal (missed 1/5): RSI 40.5 >= 30
+
+Analyzing SYK...
+  Stryker Corporation
+  Sector: Healthcare
+  Price: $305.72
+  200-day MA: $316.71 (BELOW)
+  RSI(14): 43.53
+  Trailing P/E: 32.56
+  Price/Book: 4.96
+  ROE: 16.0%
+  Revenue Growth: 7.6%
+  Debt/Equity: 66%
+  ❌ No signal (missed 3/5): RSI 43.5 >= 30, P/E 32.6 > 25, P/B 5.0 > 3
+
+Analyzing ZTS...
+  Zoetis Inc.
+  Sector: Healthcare
+  Price: $83.98
+  200-day MA: $86.93 (BELOW)
+  RSI(14): 57.59
+  Trailing P/E: 14.28
+  Price/Book: 10.36
+  ROE: 57.6%
+  Revenue Growth: -1.3%
+  Debt/Equity: 280%
+  ❌ No signal (missed 3/5): RSI 57.6 >= 30, P/B 10.4 > 3, D/E 280% > 100%
+
+Analyzing CI...
+  The Cigna Group
+  Sector: Healthcare
+  Price: $267.60
+  200-day MA: $278.80 (BELOW)
+  RSI(14): 38.18
+  Trailing P/E: 11.89
+  Price/Book: 1.63
+  ROE: 15.6%
+  Revenue Growth: 5.6%
+  Debt/Equity: 71%
+  ❌ No signal (missed 1/5): RSI 38.2 >= 30
+
+Analyzing ELV...
+  Elevance Health, Inc.
+  Sector: Healthcare
+  Price: $383.02
+  200-day MA: $376.62 (ABOVE)
+  RSI(14): 40.83
+  Trailing P/E: 16.32
+  Price/Book: 1.85
+  ROE: 11.5%
+  Revenue Growth: 1.4%
+  Debt/Equity: 69%
+  ❌ No signal (missed 1/5): RSI 40.8 >= 30
+
+Analyzing HIMS...
+  Hims & Hers Health, Inc.
+  Sector: Healthcare
+  Price: $14.24
+  200-day MA: $26.35 (BELOW)
+  RSI(14): 28.04
+  Trailing P/E: N/A
+  Price/Book: 9.39
+  ROE: -40.8%
+  Revenue Growth: 48.6%
+  Debt/Equity: 439%
+  ❌ No signal (missed 3/5): No P/E data, P/B 9.4 > 3, D/E 439% > 100%
+
+Analyzing NRXP...
+  NRX Pharmaceuticals, Inc.
+  Sector: Healthcare
+  Price: $1.83
+  200-day MA: $3.00 (BELOW)
+  RSI(14): 35.28
+  Trailing P/E: N/A
+  Price/Book: -39.78
+  ROE: N/A
+  Revenue Growth: 378.9%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/5): RSI 35.3 >= 30, No P/E data, No D/E data
+
+Analyzing PG...
+  Procter & Gamble Company (The)
+  Sector: Consumer Defensive
+  Price: $177.08
+  200-day MA: $149.42 (ABOVE)
+  RSI(14): 71.71
+  Trailing P/E: 26.63
+  Price/Book: 7.55
+  ROE: 29.6%
+  Revenue Growth: 4.0%
+  Debt/Equity: 70%
+  ❌ No signal (missed 3/5): RSI 71.7 >= 30, P/E 26.6 > 25, P/B 7.6 > 3
+
+Analyzing KO...
+  Coca-Cola Company (The)
+  Sector: Consumer Defensive
+  Price: $97.05
+  200-day MA: $83.81 (ABOVE)
+  RSI(14): 58.14
+  Trailing P/E: 28.71
+  Price/Book: 11.17
+  ROE: 40.6%
+  Revenue Growth: 7.4%
+  Debt/Equity: 107%
+  ❌ No signal (missed 4/5): RSI 58.1 >= 30, P/E 28.7 > 25, P/B 11.2 > 3, D/E 107% > 100%
+
+Analyzing PEP...
+  Pepsico, Inc.
+  Sector: Consumer Defensive
+  Price: $137.10
+  200-day MA: $140.71 (BELOW)
+  RSI(14): 45.85
+  Trailing P/E: 17.31
+  Price/Book: 8.39
+  ROE: 52.2%
+  Revenue Growth: 5.6%
+  Debt/Equity: 231%
+  ❌ No signal (missed 3/5): RSI 45.9 >= 30, P/B 8.4 > 3, D/E 231% > 100%
+
+Analyzing COST...
+  Costco Wholesale Corporation
+  Sector: Consumer Defensive
+  Price: $1085.86
+  200-day MA: $956.62 (ABOVE)
+  RSI(14): 60.48
+  Trailing P/E: 52.84
+  Price/Book: 13.44
+  ROE: 28.4%
+  Revenue Growth: 11.1%
+  Debt/Equity: 28%
+  ❌ No signal (missed 3/5): RSI 60.5 >= 30, P/E 52.8 > 25, P/B 13.4 > 3
+
+Analyzing WMT...
+  Walmart Inc.
+  Sector: Consumer Defensive
+  Price: $126.31
+  200-day MA: $118.74 (ABOVE)
+  RSI(14): 50.99
+  Trailing P/E: 49.15
+  Price/Book: 9.98
+  ROE: 20.6%
+  Revenue Growth: 5.2%
+  Debt/Equity: 77%
+  ❌ No signal (missed 3/5): RSI 51.0 >= 30, P/E 49.1 > 25, P/B 10.0 > 3
+
+Analyzing HD...
+  Home Depot, Inc. (The)
+  Sector: Consumer Cyclical
+  Price: $348.43
+  200-day MA: $325.30 (ABOVE)
+  RSI(14): 54.95
+  Trailing P/E: 24.20
+  Price/Book: 19.18
+  ROE: 94.8%
+  Revenue Growth: 4.9%
+  Debt/Equity: 342%
+  ❌ No signal (missed 3/5): RSI 55.0 >= 30, P/B 19.2 > 3, D/E 342% > 100%
+
+Analyzing MCD...
+  McDonald's Corporation
+  Sector: Consumer Cyclical
+  Price: $283.35
+  200-day MA: $273.76 (ABOVE)
+  RSI(14): 64.07
+  Trailing P/E: 22.47
+  Price/Book: -583.02
+  ROE: N/A
+  Revenue Growth: 1.1%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/5): RSI 64.1 >= 30, ROE N/A < 10% AND Growth 1.1% < 5%, No D/E data
+
+Analyzing NKE...
+  Nike, Inc.
+  Sector: Consumer Cyclical
+  Price: $34.38
+  200-day MA: $41.63 (BELOW)
+  RSI(14): 42.76
+  Trailing P/E: 16.45
+  Price/Book: 3.35
+  ROE: 21.6%
+  Revenue Growth: -4.3%
+  Debt/Equity: 73%
+  ❌ No signal (missed 2/5): RSI 42.8 >= 30, P/B 3.3 > 3
+
+Analyzing SBUX...
+  Starbucks Corporation
+  Sector: Consumer Cyclical
+  Price: $108.55
+  200-day MA: $100.38 (ABOVE)
+  RSI(14): 56.39
+  Trailing P/E: 49.34
+  Price/Book: -16.14
+  ROE: N/A
+  Revenue Growth: -4.5%
+  Debt/Equity: N/A
+  ❌ No signal (missed 4/5): RSI 56.4 >= 30, P/E 49.3 > 25, ROE N/A < 10% AND Growth -4.5% < 5%, No D/E data
+
+Analyzing TGT...
+  Target Corporation
+  Sector: Consumer Defensive
+  Price: $173.68
+  200-day MA: $139.55 (ABOVE)
+  RSI(14): 59.30
+  Trailing P/E: 16.60
+  Price/Book: 4.28
+  ROE: 29.0%
+  Revenue Growth: 7.1%
+  Debt/Equity: 104%
+  ❌ No signal (missed 3/5): RSI 59.3 >= 30, P/B 4.3 > 3, D/E 104% > 100%$K: possibly delisted; no price data found  (period=1y)
+
+
+Analyzing LOW...
+  Lowe's Companies, Inc.
+  Sector: Consumer Cyclical
+  Price: $230.36
+  200-day MA: $217.63 (ABOVE)
+  RSI(14): 55.71
+  Trailing P/E: 19.57
+  Price/Book: -20.17
+  ROE: N/A
+  Revenue Growth: 9.3%
+  Debt/Equity: N/A
+  ❌ No signal (missed 2/5): RSI 55.7 >= 30, No D/E data
+
+Analyzing TJX...
+  TJX Companies, Inc. (The)
+  Sector: Consumer Cyclical
+  Price: $136.87
+  200-day MA: $148.26 (BELOW)
+  RSI(14): 46.91
+  Trailing P/E: 24.93
+  Price/Book: 13.96
+  ROE: 61.4%
+  Revenue Growth: 5.5%
+  Debt/Equity: 125%
+  ❌ No signal (missed 3/5): RSI 46.9 >= 30, P/B 14.0 > 3, D/E 125% > 100%
+
+Analyzing EL...
+  Estee Lauder Companies, Inc. (T
+  Sector: Consumer Defensive
+  Price: $115.18
+  200-day MA: $90.74 (ABOVE)
+  RSI(14): 59.84
+  Trailing P/E: 112.92
+  Price/Book: 10.33
+  ROE: 9.3%
+  Revenue Growth: 6.7%
+  Debt/Equity: 228%
+  ❌ No signal (missed 4/5): RSI 59.8 >= 30, P/E 112.9 > 25, P/B 10.3 > 3, D/E 228% > 100%
+
+Analyzing CL...
+  Colgate-Palmolive Company
+  Sector: Consumer Defensive
+  Price: $99.05
+  200-day MA: $89.88 (ABOVE)
+  RSI(14): 55.97
+  Trailing P/E: 38.39
+  Price/Book: 273.62
+  ROE: 231.7%
+  Revenue Growth: 4.6%
+  Debt/Equity: 1206%
+  ❌ No signal (missed 4/5): RSI 56.0 >= 30, P/E 38.4 > 25, P/B 273.6 > 3, D/E 1206% > 100%
+
+Analyzing KMB...
+  Kimberly-Clark Corporation
+  Sector: Consumer Defensive
+  Price: $108.21
+  200-day MA: $101.10 (ABOVE)
+  RSI(14): 53.41
+  Trailing P/E: 20.89
+  Price/Book: 12.28
+  ROE: 78.4%
+  Revenue Growth: -0.4%
+  Debt/Equity: 212%
+  ❌ No signal (missed 3/5): RSI 53.4 >= 30, P/B 12.3 > 3, D/E 212% > 100%
+
+Analyzing GIS...
+  General Mills, Inc.
+  Sector: Consumer Defensive
+  Price: $32.72
+  200-day MA: $35.09 (BELOW)
+  RSI(14): 40.02
+  Trailing P/E: N/A
+  Price/Book: 2.35
+  ROE: -10.5%
+  Revenue Growth: -2.8%
+  Debt/Equity: 182%
+  ❌ No signal (missed 4/5): RSI 40.0 >= 30, No P/E data, ROE -10.5% < 10% AND Growth -2.8% < 5%, D/E 182% > 100%
+
+Analyzing K...
+  ⚠️  Insufficient price data for K
+
+Analyzing HSY...
+  The Hershey Company
+  Sector: Consumer Defensive
+  Price: $183.56
+  200-day MA: $181.83 (ABOVE)
+  RSI(14): 62.16
+  Trailing P/E: 20.60
+  Price/Book: 7.57
+  ROE: 38.0%
+  Revenue Growth: 3.0%
+  Debt/Equity: 111%
+  ❌ No signal (missed 3/5): RSI 62.2 >= 30, P/B 7.6 > 3, D/E 111% > 100%
+
+Analyzing MDLZ...
+  Mondelez International, Inc.
+  Sector: Consumer Defensive
+  Price: $67.01
+  200-day MA: $60.69 (ABOVE)
+  RSI(14): 56.49
+  Trailing P/E: 20.94
+  Price/Book: 3.20
+  ROE: 15.5%
+  Revenue Growth: 2.3%
+  Debt/Equity: 84%
+  ❌ No signal (missed 2/5): RSI 56.5 >= 30, P/B 3.2 > 3
+
+Analyzing KHC...
+  The Kraft Heinz Company
+  Sector: Consumer Defensive
+  Price: $25.34
+  200-day MA: $23.26 (ABOVE)
+  RSI(14): 55.23
+  Trailing P/E: N/A
+  Price/Book: 0.83
+  ROE: -9.0%
+  Revenue Growth: -2.0%
+  Debt/Equity: 50%
+  ❌ No signal (missed 3/5): RSI 55.2 >= 30, No P/E data, ROE -9.0% < 10% AND Growth -2.0% < 5%
+
+Analyzing CAT...
+  Caterpillar, Inc.
+  Sector: Industrials
+  Price: $563.40
+  200-day MA: $791.06 (BELOW)
+  RSI(14): 41.29
+  Trailing P/E: 22.12
+  Price/Book: 12.00
+  ROE: 56.1%
+  Revenue Growth: 17.3%
+  Debt/Equity: 210%
+  ❌ No signal (missed 3/5): RSI 41.3 >= 30, P/B 12.0 > 3, D/E 210% > 100%
+
+Analyzing DE...
+  Deere & Company
+  Sector: Industrials
+  Price: $652.69
+  200-day MA: $614.99 (ABOVE)
+  RSI(14): 49.50
+  Trailing P/E: 36.83
+  Price/Book: 6.23
+  ROE: 17.9%
+  Revenue Growth: -1.8%
+  Debt/Equity: 217%
+  ❌ No signal (missed 4/5): RSI 49.5 >= 30, P/E 36.8 > 25, P/B 6.2 > 3, D/E 217% > 100%
+
+Analyzing UNP...
+  Union Pacific Corporation
+  Sector: Industrials
+  Price: $294.00
+  200-day MA: $274.78 (ABOVE)
+  RSI(14): 47.54
+  Trailing P/E: 23.35
+  Price/Book: 7.93
+  ROE: 38.7%
+  Revenue Growth: 15.3%
+  Debt/Equity: 141%
+  ❌ No signal (missed 3/5): RSI 47.5 >= 30, P/B 7.9 > 3, D/E 141% > 100%
+
+Analyzing RTX...
+  RTX Corporation
+  Sector: Industrials
+  Price: $203.59
+  200-day MA: $193.85 (ABOVE)
+  RSI(14): 59.10
+  Trailing P/E: 33.05
+  Price/Book: 3.97
+  ROE: 12.8%
+  Revenue Growth: 11.1%
+  Debt/Equity: 55%
+  ❌ No signal (missed 3/5): RSI 59.1 >= 30, P/E 33.1 > 25, P/B 4.0 > 3
+
+Analyzing HON...
+  Honeywell International Inc.
+  Sector: Industrials
+  Price: $231.70
+  200-day MA: $227.08 (ABOVE)
+  RSI(14): 57.83
+  Trailing P/E: 11.41
+  Price/Book: 3.28
+  ROE: 44.4%
+  Revenue Growth: 1.3%
+  Debt/Equity: 76%
+  ❌ No signal (missed 2/5): RSI 57.8 >= 30, P/B 3.3 > 3
+
+Analyzing BA...
+  Boeing Company (The)
+  Sector: Industrials
+  Price: $163.92
+  200-day MA: $207.60 (BELOW)
+  RSI(14): 40.02
+  Trailing P/E: 17.02
+  Price/Book: 19.85
+  ROE: N/A
+  Revenue Growth: 3.9%
+  Debt/Equity: 739%
+  ❌ No signal (missed 4/5): RSI 40.0 >= 30, P/B 19.8 > 3, ROE N/A < 10% AND Growth 3.9% < 5%, D/E 739% > 100%
+
+Analyzing LMT...
+  Lockheed Martin Corporation
+  Sector: Industrials
+  Price: $623.01
+  200-day MA: $558.93 (ABOVE)
+  RSI(14): 61.39
+  Trailing P/E: 21.95
+  Price/Book: 14.24
+  ROE: 80.2%
+  Revenue Growth: 11.3%
+  Debt/Equity: 204%
+  ❌ No signal (missed 3/5): RSI 61.4 >= 30, P/B 14.2 > 3, D/E 204% > 100%
+
+Analyzing GE...
+  GE Aerospace
+  Sector: Industrials
+  Price: $334.71
+  200-day MA: $323.95 (ABOVE)
+  RSI(14): 56.52
+  Trailing P/E: 37.99
+  Price/Book: 19.74
+  ROE: 50.2%
+  Revenue Growth: 15.9%
+  Debt/Equity: 116%
+  ❌ No signal (missed 4/5): RSI 56.5 >= 30, P/E 38.0 > 25, P/B 19.7 > 3, D/E 116% > 100%
+
+Analyzing MMM...
+  3M Company
+  Sector: Industrials
+  Price: $191.49
+  200-day MA: $162.74 (ABOVE)
+  RSI(14): 62.99
+  Trailing P/E: 28.54
+  Price/Book: 23.98
+  ROE: 73.0%
+  Revenue Growth: 1.0%
+  Debt/Equity: 304%
+  ❌ No signal (missed 4/5): RSI 63.0 >= 30, P/E 28.5 > 25, P/B 24.0 > 3, D/E 304% > 100%
+
+Analyzing UPS...
+  United Parcel Service, Inc.
+  Sector: Industrials
+  Price: $114.55
+  200-day MA: $101.71 (ABOVE)
+  RSI(14): 58.43
+  Trailing P/E: 22.37
+  Price/Book: 6.50
+  ROE: 28.6%
+  Revenue Growth: 6.7%
+  Debt/Equity: 203%
+  ❌ No signal (missed 3/5): RSI 58.4 >= 30, P/B 6.5 > 3, D/E 203% > 100%
+
+Analyzing FDX...
+  FedEx Corporation
+  Sector: Industrials
+  Price: $308.09
+  200-day MA: $308.52 (BELOW)
+  RSI(14): 44.72
+  Trailing P/E: 16.66
+  Price/Book: 2.09
+  ROE: 14.8%
+  Revenue Growth: 11.9%
+  Debt/Equity: 99%
+  ❌ No signal (missed 1/5): RSI 44.7 >= 30
+
+Analyzing EMR...
+  Emerson Electric Company
+  Sector: Industrials
+  Price: $161.98
+  200-day MA: $147.80 (ABOVE)
+  RSI(14): 48.70
+  Trailing P/E: 33.47
+  Price/Book: 4.35
+  ROE: 13.1%
+  Revenue Growth: 7.1%
+  Debt/Equity: 62%
+  ❌ No signal (missed 3/5): RSI 48.7 >= 30, P/E 33.5 > 25, P/B 4.4 > 3
+
+Analyzing ITW...
+  Illinois Tool Works Inc.
+  Sector: Industrials
+  Price: $284.55
+  200-day MA: $269.31 (ABOVE)
+  RSI(14): 52.68
+  Trailing P/E: 25.18
+  Price/Book: 25.75
+  ROE: 101.7%
+  Revenue Growth: 4.4%
+  Debt/Equity: 298%
+  ❌ No signal (missed 4/5): RSI 52.7 >= 30, P/E 25.2 > 25, P/B 25.7 > 3, D/E 298% > 100%
+
+Analyzing ETN...
+  Eaton Corporation, PLC
+  Sector: Industrials
+  Price: $329.02
+  200-day MA: $392.62 (BELOW)
+  RSI(14): 42.74
+  Trailing P/E: 32.80
+  Price/Book: 6.09
+  ROE: 19.5%
+  Revenue Growth: 28.0%
+  Debt/Equity: 100%
+  ❌ No signal (missed 3/5): RSI 42.7 >= 30, P/E 32.8 > 25, P/B 6.1 > 3
+
+Analyzing PH...
+  Parker-Hannifin Corporation
+  Sector: Industrials
+  Price: $945.82
+  200-day MA: $941.14 (ABOVE)
+  RSI(14): 53.04
+  Trailing P/E: 32.57
+  Price/Book: 7.47
+  ROE: 25.0%
+  Revenue Growth: 17.9%
+  Debt/Equity: 109%
+  ❌ No signal (missed 4/5): RSI 53.0 >= 30, P/E 32.6 > 25, P/B 7.5 > 3, D/E 109% > 100%
+
+Analyzing XOM...
+  ExxonMobil Holdings Corporation
+  Sector: Energy
+  Price: $162.74
+  200-day MA: $155.65 (ABOVE)
+  RSI(14): 46.56
+  Trailing P/E: 16.74
+  Price/Book: 2.50
+  ROE: 15.5%
+  Revenue Growth: 32.6%
+  Debt/Equity: 13%
+  ❌ No signal (missed 1/5): RSI 46.6 >= 30
+
+Analyzing CVX...
+  Chevron Corporation
+  Sector: Energy
+  Price: $212.45
+  200-day MA: $195.18 (ABOVE)
+  RSI(14): 48.76
+  Trailing P/E: 15.60
+  Price/Book: 2.13
+  ROE: 13.9%
+  Revenue Growth: 34.8%
+  Debt/Equity: 17%
+  ❌ No signal (missed 1/5): RSI 48.8 >= 30
+
+Analyzing COP...
+  ConocoPhillips
+  Sector: Energy
+  Price: $136.75
+  200-day MA: $124.16 (ABOVE)
+  RSI(14): 47.89
+  Trailing P/E: 14.33
+  Price/Book: 2.45
+  ROE: 17.7%
+  Revenue Growth: 29.3%
+  Debt/Equity: 35%
+  ❌ No signal (missed 1/5): RSI 47.9 >= 30
+
+Analyzing SLB...
+  SLB Limited
+  Sector: Energy
+  Price: $48.12
+  200-day MA: $50.86 (BELOW)
+  RSI(14): 45.33
+  Trailing P/E: 23.02
+  Price/Book: 2.73
+  ROE: 11.7%
+  Revenue Growth: 5.8%
+  Debt/Equity: 47%
+  ❌ No signal (missed 1/5): RSI 45.3 >= 30
+
+Analyzing EOG...
+  EOG Resources, Inc.
+  Sector: Energy
+  Price: $149.72
+  200-day MA: $140.50 (ABOVE)
+  RSI(14): 47.05
+  Trailing P/E: 9.67
+  Price/Book: 2.35
+  ROE: 25.8%
+  Revenue Growth: 42.7%
+  Debt/Equity: 25%
+  ❌ No signal (missed 1/5): RSI 47.0 >= 30
+
+Analyzing PSX...
+  Phillips 66
+  Sector: Energy
+  Price: $247.11
+  200-day MA: $210.27 (ABOVE)
+  RSI(14): 44.19
+  Trailing P/E: 8.02
+  Price/Book: 2.81
+  ROE: 39.8%
+  Revenue Growth: 46.4%
+  Debt/Equity: 52%
+  ❌ No signal (missed 1/5): RSI 44.2 >= 30
+
+Analyzing VLO...
+  Valero Energy Corporation
+  Sector: Energy
+  Price: $346.19
+  200-day MA: $304.70 (ABOVE)
+  RSI(14): 43.75
+  Trailing P/E: 7.98
+  Price/Book: 3.45
+  ROE: 46.9%
+  Revenue Growth: 46.5%
+  Debt/Equity: 35%
+  ❌ No signal (missed 2/5): RSI 43.7 >= 30, P/B 3.5 > 3
+
+Analyzing MPC...
+  Marathon Petroleum Corporation
+  Sector: Energy
+  Price: $362.08
+  200-day MA: $314.29 (ABOVE)
+  RSI(14): 38.58
+  Trailing P/E: 7.34
+  Price/Book: 4.29
+  ROE: 60.5%
+  Revenue Growth: 60.9%
+  Debt/Equity: 115%
+  ❌ No signal (missed 3/5): RSI 38.6 >= 30, P/B 4.3 > 3, D/E 115% > 100%
+
+Analyzing OXY...
+  Occidental Petroleum Corporatio
+  Sector: Energy
+  Price: $54.42
+  200-day MA: $57.09 (BELOW)
+  RSI(14): 40.27
+  Trailing P/E: 12.15
+  Price/Book: 1.56
+  ROE: 13.2%
+  Revenue Growth: 19.0%
+  Debt/Equity: 29%
+  ❌ No signal (missed 1/5): RSI 40.3 >= 30
+
+Analyzing HAL...
+  Halliburton Company
+  Sector: Energy
+  Price: $31.54
+  200-day MA: $35.25 (BELOW)
+  RSI(14): 45.30
+  Trailing P/E: 13.14
+  Price/Book: 2.35
+  ROE: 18.8%
+  Revenue Growth: 1.8%
+  Debt/Equity: 73%
+  ❌ No signal (missed 1/5): RSI 45.3 >= 30
+
+Analyzing DIS...
+  Walt Disney Company (The)
+  Sector: Communication Services
+  Price: $133.07
+  200-day MA: $104.95 (ABOVE)
+  RSI(14): 74.89
+  Trailing P/E: 23.59
+  Price/Book: 2.07 [exempt]
+  ROE: 9.1%
+  Revenue Growth: 15.5%
+  Debt/Equity: 40%
+  ❌ No signal (missed 1/4): RSI 74.9 >= 30
+
+Analyzing NFLX...
+  Netflix, Inc.
+  Sector: Communication Services
+  Price: $59.46
+  200-day MA: $78.90 (BELOW)
+  RSI(14): 42.66
+  Trailing P/E: 17.04
+  Price/Book: 8.34 [exempt]
+  ROE: 53.5%
+  Revenue Growth: 11.8%
+  Debt/Equity: 60%
+  ❌ No signal (missed 1/4): RSI 42.7 >= 30
+
+Analyzing CMCSA...
+  Comcast Corporation
+  Sector: Communication Services
+  Price: $27.31
+  200-day MA: $24.89 (ABOVE)
+  RSI(14): 69.27
+  Trailing P/E: 7.96
+  Price/Book: 1.05 [exempt]
+  ROE: 11.4%
+  Revenue Growth: -6.1%
+  Debt/Equity: 94%
+  ❌ No signal (missed 1/4): RSI 69.3 >= 30
+
+Analyzing WBD...
+  ⚠️  Insufficient price data for WBD
+
+Analyzing PARA...
+  Parabolic Technologies, Inc.
+  Sector: Technology
+  Price: $2.61
+  200-day MA: $5434.90 (BELOW)
+  RSI(14): 24.99
+  Trailing P/E: 0.00
+  Price/Book: 0.08 [exempt]
+  ROE: -250.1%
+  Revenue Growth: 64.7%
+  Debt/Equity: 98%
+  ✅ SIGNAL TRIGGERED! Missed: 0/4
+
+Analyzing EA...
+  ⚠️  Insufficient price data for EA
+
+Analyzing TTWO...
+  Take-Two Interactive Software, 
+  Sector: Communication Services
+  Price: $237.24
+  200-day MA: $220.18 (ABOVE)
+  RSI(14): 60.93
+  Trailing P/E: N/A
+  Price/Book: 12.09 [exempt]
+  ROE: -6.8%
+  Revenue Growth: -15.6%
+  Debt/Equity: 79%
+  ❌ No signal (missed 3/4): RSI 60.9 >= 30, No P/E data, ROE -6.8% < 10% AND Growth -15.6% < 5%
+
+Analyzing T...
+  AT&T Inc.
+  Sector: Communication Services
+  Price: $22.89
+  200-day MA: $24.07 (BELOW)
+  RSI(14): 54.80
+  Trailing P/E: 12.31
+  Price/Book: 1.45 [exempt]
+  ROE: 11.6%
+  Revenue Growth: 5.3%
+  Debt/Equity: 145%
+  ❌ No signal (missed 2/4): RSI 54.8 >= 30, D/E 145% > 100%
+
+Analyzing VZ...
+  Verizon Communications Inc.
+  Sector: Communication Services
+  Price: $49.03
+  200-day MA: $46.06 (ABOVE)
+  RSI(14): 67.92
+  Trailing P/E: 12.44
+  Price/Book: 1.92 [exempt]
+  ROE: 15.8%
+  Revenue Growth: 1.5%
+  Debt/Equity: 182%
+  ❌ No signal (missed 2/4): RSI 67.9 >= 30, D/E 182% > 100%
+
+Analyzing TMUS...
+  T-Mobile US, Inc.
+  Sector: Communication Services
+  Price: $165.34
+  200-day MA: $180.42 (BELOW)
+  RSI(14): 49.58
+  Trailing P/E: 16.29
+  Price/Book: 3.12 [exempt]
+  ROE: 19.4%
+  Revenue Growth: 7.4%
+  Debt/Equity: 211%
+  ❌ No signal (missed 2/4): RSI 49.6 >= 30, D/E 211% > 100%
+
+Analyzing SAP.DE...
+  SAP SE                        I
+  Sector: Technology
+  Price: $189.22
+  200-day MA: $167.71 (ABOVE)
+  RSI(14): 41.79
+  Trailing P/E: 27.63
+  Price/Book: 4.78 [exempt]
+  ROE: 18.2%
+  Revenue Growth: 13.2%
+  Debt/Equity: 23%
+  ❌ No signal (missed 2/4): RSI 41.8 >= 30, P/E 27.6 > 25
+
+Analyzing SIE.DE...
+  SIEMENS AG                    N
+  Sector: Industrials
+  Price: $265.05
+  200-day MA: $261.44 (ABOVE)
+  RSI(14): 50.86
+  Trailing P/E: 24.69
+  Price/Book: 2.94
+  ROE: 13.0%
+  Revenue Growth: 10.5%
+  Debt/Equity: 62%
+  ❌ No signal (missed 1/5): RSI 50.9 >= 30
+
+Analyzing ALV.DE...
+  Allianz SE                    v
+  Sector: Financial Services
+  Price: $471.60
+  200-day MA: $408.60 (ABOVE)
+  RSI(14): 61.39
+  Trailing P/E: 15.40
+  Price/Book: 2.90
+  ROE: 19.4%
+  Revenue Growth: 8.2%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 61.4 >= 30
+
+Analyzing DTE.DE...
+  DEUTSCHE TELEKOM AG           N
+  Sector: Communication Services
+  Price: $27.39
+  200-day MA: $27.90 (BELOW)
+  RSI(14): 58.69
+  Trailing P/E: 14.57
+  Price/Book: 2.08 [exempt]
+  ROE: 15.4%
+  Revenue Growth: 7.5%
+  Debt/Equity: 160%
+  ❌ No signal (missed 2/4): RSI 58.7 >= 30, D/E 160% > 100%
+
+Analyzing MBG.DE...
+  Mercedes-Benz Group AG        N
+  Sector: Consumer Cyclical
+  Price: $37.51
+  200-day MA: $45.85 (BELOW)
+  RSI(14): 37.10
+  Trailing P/E: 6.48
+  Price/Book: 0.37
+  ROE: 5.9%
+  Revenue Growth: -4.5%
+  Debt/Equity: 103%
+  ❌ No signal (missed 3/5): RSI 37.1 >= 30, ROE 5.9% < 10% AND Growth -4.5% < 5%, D/E 103% > 100%
+
+Analyzing BMW.DE...
+  BAYERISCHE MOTOREN WERKE AG   S
+  Sector: Consumer Cyclical
+  Price: $57.64
+  200-day MA: $64.66 (BELOW)
+  RSI(14): 53.18
+  Trailing P/E: 5.62
+  Price/Book: 0.35
+  ROE: 6.3%
+  Revenue Growth: -5.8%
+  Debt/Equity: 121%
+  ❌ No signal (missed 3/5): RSI 53.2 >= 30, ROE 6.3% < 10% AND Growth -5.8% < 5%, D/E 121% > 100%
+
+Analyzing BAS.DE...
+  BASF SE                       N
+  Sector: Basic Materials
+  Price: $51.62
+  200-day MA: $50.48 (ABOVE)
+  RSI(14): 50.24
+  Trailing P/E: 23.01
+  Price/Book: 1.21
+  ROE: 6.1%
+  Revenue Growth: 14.2%
+  Debt/Equity: 60%
+  ❌ No signal (missed 1/5): RSI 50.2 >= 30
+
+Analyzing MUV2.DE...
+  MUENCHENER RUECKVERS.-GES. AG N
+  Sector: Financial Services
+  Price: $582.60
+  200-day MA: $516.44 (ABOVE)
+  RSI(14): 54.91
+  Trailing P/E: 10.96
+  Price/Book: 2.20
+  ROE: 20.1%
+  Revenue Growth: 11.7%
+  Debt/Equity: 22% [exempt]
+  ❌ No signal (missed 1/4): RSI 54.9 >= 30
+
+Analyzing ADS.DE...
+  adidas AG                     N
+  Sector: Consumer Cyclical
+  Price: $172.30
+  200-day MA: $156.90 (ABOVE)
+  RSI(14): 54.78
+  Trailing P/E: 18.40
+  Price/Book: 4.70
+  ROE: 26.3%
+  Revenue Growth: 9.4%
+  Debt/Equity: 90%
+  ❌ No signal (missed 2/5): RSI 54.8 >= 30, P/B 4.7 > 3
+
+Analyzing DB1.DE...
+  DEUTSCHE BOERSE AG            N
+  Sector: Financial Services
+  Price: $318.20
+  200-day MA: $270.45 (ABOVE)
+  RSI(14): 51.67
+  Trailing P/E: 26.28
+  Price/Book: 5.21
+  ROE: 20.3%
+  Revenue Growth: 16.2%
+  Debt/Equity: 72% [exempt]
+  ❌ No signal (missed 3/4): RSI 51.7 >= 30, P/E 26.3 > 25, P/B 5.2 > 3
+
+Analyzing VOW3.DE...
+  VOLKSWAGEN AG                 V
+  Sector: Consumer Cyclical
+  Price: $63.70
+  200-day MA: $76.57 (BELOW)
+  RSI(14): 39.30
+  Trailing P/E: 30.13
+  Price/Book: 0.19
+  ROE: 0.4%
+  Revenue Growth: -6.3%
+  Debt/Equity: 143%
+  ❌ No signal (missed 4/5): RSI 39.3 >= 30, P/E 30.1 > 25, ROE 0.4% < 10% AND Growth -6.3% < 5%, D/E 143% > 100%
+
+Analyzing IFX.DE...
+  INFINEON TECHNOLOGIES AG      N
+  Sector: Technology
+  Price: $45.40
+  200-day MA: $57.71 (BELOW)
+  RSI(14): 44.37
+  Trailing P/E: 40.14
+  Price/Book: 3.31 [exempt]
+  ROE: 8.5%
+  Revenue Growth: 19.3%
+  Debt/Equity: 39%
+  ❌ No signal (missed 2/4): RSI 44.4 >= 30, P/E 40.1 > 25
+
+Analyzing DHL.DE...
+  DHL AG                        N
+  Sector: Industrials
+  Price: $60.16
+  200-day MA: $52.94 (ABOVE)
+  RSI(14): 58.69
+  Trailing P/E: 18.19
+  Price/Book: 2.86
+  ROE: 17.9%
+  Revenue Growth: 12.6%
+  Debt/Equity: 118%
+  ❌ No signal (missed 2/5): RSI 58.7 >= 30, D/E 118% > 100%
+
+Analyzing AIR.DE...
+  Airbus SE                     A
+  Sector: Industrials
+  Price: $198.32
+  200-day MA: $188.22 (ABOVE)
+  RSI(14): 50.91
+  Trailing P/E: 25.23
+  Price/Book: 5.81
+  ROE: 23.5%
+  Revenue Growth: -2.0%
+  Debt/Equity: 52%
+  ❌ No signal (missed 3/5): RSI 50.9 >= 30, P/E 25.2 > 25, P/B 5.8 > 3
+
+Analyzing SHL.DE...
+  Siemens Healthineers AG       N
+  Sector: Healthcare
+  Price: $44.81
+  200-day MA: $38.09 (ABOVE)
+  RSI(14): 65.08
+  Trailing P/E: 22.52
+  Price/Book: 2.51
+  ROE: 11.8%
+  Revenue Growth: 7.3%
+  Debt/Equity: 74%
+  ❌ No signal (missed 1/5): RSI 65.1 >= 30
+
+Analyzing RWE.DE...
+  RWE AG                        I
+  Sector: Utilities
+  Price: $60.16
+  200-day MA: $57.22 (ABOVE)
+  RSI(14): 58.86
+  Trailing P/E: 63.16
+  Price/Book: 1.12
+  ROE: 2.7%
+  Revenue Growth: 45.6%
+  Debt/Equity: 54%
+  ❌ No signal (missed 2/5): RSI 58.9 >= 30, P/E 63.2 > 25
+
+Analyzing BAYN.DE...
+  Bayer AG                      N
+  Sector: Healthcare
+  Price: $54.82
+  200-day MA: $44.78 (ABOVE)
+  RSI(14): 58.70
+  Trailing P/E: N/A
+  Price/Book: 1.83
+  ROE: -4.6%
+  Revenue Growth: 4.1%
+  Debt/Equity: 134%
+  ❌ No signal (missed 4/5): RSI 58.7 >= 30, No P/E data, ROE -4.6% < 10% AND Growth 4.1% < 5%, D/E 134% > 100%
+
+Analyzing HEN3.DE...
+  Henkel AG & Co. KGaA          I
+  Sector: Consumer Defensive
+  Price: $89.00
+  200-day MA: $73.29 (ABOVE)
+  RSI(14): 67.71
+  Trailing P/E: 19.04
+  Price/Book: 1.73
+  ROE: 9.4%
+  Revenue Growth: -0.5%
+  Debt/Equity: 32%
+  ❌ No signal (missed 2/5): RSI 67.7 >= 30, ROE 9.4% < 10% AND Growth -0.5% < 5%
+
+Analyzing CON.DE...
+  CONTINENTAL AG                I
+  Sector: Consumer Cyclical
+  Price: $73.84
+  200-day MA: $68.17 (ABOVE)
+  RSI(14): 61.01
+  Trailing P/E: 19.09
+  Price/Book: 3.21
+  ROE: 18.7%
+  Revenue Growth: -11.4%
+  Debt/Equity: 142%
+  ❌ No signal (missed 3/5): RSI 61.0 >= 30, P/B 3.2 > 3, D/E 142% > 100%
+
+Analyzing HEI.DE...
+  Heidelberg Materials AG       I
+  Sector: Basic Materials
+  Price: $188.20
+  200-day MA: $169.22 (ABOVE)
+  RSI(14): 69.57
+  Trailing P/E: 16.38
+  Price/Book: 1.77
+  ROE: 11.7%
+  Revenue Growth: 1.7%
+  Debt/Equity: 50%
+  ❌ No signal (missed 1/5): RSI 69.6 >= 30
+
+Analyzing FRE.DE...
+  Fresenius SE & Co. KGaA       N
+  Sector: Healthcare
+  Price: $53.09
+  200-day MA: $44.13 (ABOVE)
+  RSI(14): 61.80
+  Trailing P/E: 18.70
+  Price/Book: 1.45
+  ROE: 8.3%
+  Revenue Growth: 5.9%
+  Debt/Equity: 57%
+  ❌ No signal (missed 1/5): RSI 61.8 >= 30
+
+Analyzing MTX.DE...
+  MTU Aero Engines AG           N
+  Sector: Industrials
+  Price: $343.60
+  200-day MA: $337.16 (ABOVE)
+  RSI(14): 48.99
+  Trailing P/E: 19.58
+  Price/Book: 3.82
+  ROE: 21.1%
+  Revenue Growth: 13.6%
+  Debt/Equity: 56%
+  ❌ No signal (missed 2/5): RSI 49.0 >= 30, P/B 3.8 > 3
+
+Analyzing ENR.DE...
+  Siemens Energy AG             N
+  Sector: Industrials
+  Price: $126.60
+  200-day MA: $150.60 (BELOW)
+  RSI(14): 50.25
+  Trailing P/E: 28.94
+  Price/Book: 9.50
+  ROE: 36.9%
+  Revenue Growth: 23.0%
+  Debt/Equity: 25%
+  ❌ No signal (missed 3/5): RSI 50.3 >= 30, P/E 28.9 > 25, P/B 9.5 > 3
+
+Analyzing SY1.DE...
+  Symrise AG                    I
+  Sector: Basic Materials
+  Price: $99.04
+  200-day MA: $85.36 (ABOVE)
+  RSI(14): 61.07
+  Trailing P/E: 56.05
+  Price/Book: 3.64
+  ROE: 6.7%
+  Revenue Growth: -0.6%
+  Debt/Equity: 61%
+  ❌ No signal (missed 4/5): RSI 61.1 >= 30, P/E 56.0 > 25, P/B 3.6 > 3, ROE 6.7% < 10% AND Growth -0.6% < 5%
+
+Analyzing QIA.DE...
+  Qiagen N.V.                   A
+  Sector: Healthcare
+  Price: $45.35
+  200-day MA: $36.84 (ABOVE)
+  RSI(14): 70.36
+  Trailing P/E: 28.48
+  Price/Book: 3.02
+  ROE: 10.8%
+  Revenue Growth: 2.9%
+  Debt/Equity: 47%
+  ❌ No signal (missed 3/5): RSI 70.4 >= 30, P/E 28.5 > 25, P/B 3.0 > 3
+
+Analyzing MRK.DE...
+  MERCK KGAA                    I
+  Sector: Healthcare
+  Price: $158.55
+  200-day MA: $132.23 (ABOVE)
+  RSI(14): 69.04
+  Trailing P/E: 35.80
+  Price/Book: 2.19
+  ROE: 6.4%
+  Revenue Growth: 5.8%
+  Debt/Equity: 38%
+  ❌ No signal (missed 2/5): RSI 69.0 >= 30, P/E 35.8 > 25
+
+Analyzing BEI.DE...
+  BEIERSDORF AG                 I
+  Sector: Consumer Defensive
+  Price: $82.80
+  200-day MA: $77.20 (ABOVE)
+  RSI(14): 54.16
+  Trailing P/E: 18.79
+  Price/Book: 1.97
+  ROE: 10.9%
+  Revenue Growth: -4.5%
+  Debt/Equity: 1%
+  ❌ No signal (missed 1/5): RSI 54.2 >= 30
+
+Analyzing VNA.DE...
+  Vonovia SE                    N
+  Sector: Real Estate
+  Price: $18.24
+  200-day MA: $19.92 (BELOW)
+  RSI(14): 69.59
+  Trailing P/E: 9.99
+  Price/Book: 0.56
+  ROE: 6.6%
+  Revenue Growth: -0.6%
+  Debt/Equity: 133%
+  ❌ No signal (missed 3/5): RSI 69.6 >= 30, ROE 6.6% < 10% AND Growth -0.6% < 5%, D/E 133% > 100%
+
+Analyzing 1COV.DE...
+  Covestro AG                   I
+  Sector: 
+  Price: $60.40
+  200-day MA: $60.28 (ABOVE)
+  RSI(14): 59.15
+  Trailing P/E: N/A
+  Price/Book: 1.71
+  ROE: -4.4%
+  Revenue Growth: -0.4%
+  Debt/Equity: 39%
+  ❌ No signal (missed 3/5): RSI 59.2 >= 30, No P/E data, ROE -4.4% < 10% AND Growth -0.4% < 5%
+
+Analyzing ZAL.DE...
+  Zalando SE                    I
+  Sector: Consumer Cyclical
+  Price: $28.58
+  200-day MA: $24.11 (ABOVE)
+  RSI(14): 54.02
+  Trailing P/E: 124.61
+  Price/Book: 2.87
+  ROE: 2.3%
+  Revenue Growth: 5.1%
+  Debt/Equity: 52%
+  ❌ No signal (missed 2/5): RSI 54.0 >= 30, P/E 124.6 > 25
+
+Analyzing PAH3.DE...
+  Porsche Automobil Holding SE  I
+  Sector: Consumer Cyclical
+  Price: $23.10
+  200-day MA: $28.10 (BELOW)
+  RSI(14): 38.76
+  Trailing P/E: N/A
+  Price/Book: 0.19
+  ROE: -3.9%
+  Revenue Growth: N/A
+  Debt/Equity: 19%
+  ❌ No signal (missed 3/5): RSI 38.8 >= 30, No P/E data, ROE -3.9% < 10% AND Growth N/A < 5%
+
+Analyzing P911.DE...
+  Dr. Ing. h.c. F. Porsche AG   I
+  Sector: Consumer Cyclical
+  Price: $45.55
+  200-day MA: $43.34 (ABOVE)
+  RSI(14): 55.08
+  Trailing P/E: 18.95
+  Price/Book: 1.80
+  ROE: 8.7%
+  Revenue Growth: -7.5%
+  Debt/Equity: 49%
+  ❌ No signal (missed 2/5): RSI 55.1 >= 30, ROE 8.7% < 10% AND Growth -7.5% < 5%
+
+Analyzing RHM.DE...
+  RHEINMETALL AG                I
+  Sector: Industrials
+  Price: $778.10
+  200-day MA: $1146.39 (BELOW)
+  RSI(14): 43.29
+  Trailing P/E: 27.13
+  Price/Book: 6.74
+  ROE: 26.7%
+  Revenue Growth: 36.4%
+  Debt/Equity: 57%
+  ❌ No signal (missed 3/5): RSI 43.3 >= 30, P/E 27.1 > 25, P/B 6.7 > 3
+
+Analyzing HNR1.DE...
+  HANNOVER RUECK SE NA O.N.
+  Sector: Financial Services
+  Price: $299.40
+  200-day MA: $256.48 (ABOVE)
+  RSI(14): 59.12
+  Trailing P/E: 13.04
+  Price/Book: 2.65
+  ROE: 21.4%
+  Revenue Growth: 2.2%
+  Debt/Equity: 28% [exempt]
+  ❌ No signal (missed 1/4): RSI 59.1 >= 30
+
+Analyzing CBK.DE...
+  Commerzbank AG                I
+  Sector: Financial Services
+  Price: $30.95
+  200-day MA: $36.66 (BELOW)
+  RSI(14): 24.21
+  Trailing P/E: 10.92
+  Price/Book: 1.25
+  ROE: 10.3%
+  Revenue Growth: 8.5%
+  Debt/Equity: N/A [exempt]
+  ✅ SIGNAL TRIGGERED! Missed: 0/4
+
+Analyzing DBK.DE...
+  DEUTSCHE BANK AG              N
+  Sector: Financial Services
+  Price: $30.31
+  200-day MA: $29.67 (ABOVE)
+  RSI(14): 47.41
+  Trailing P/E: 9.11
+  Price/Book: 0.71
+  ROE: 9.0%
+  Revenue Growth: 2.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 47.4 >= 30, ROE 9.0% < 10% AND Growth 2.8% < 5%
+
+Analyzing AFX.DE...
+  Carl Zeiss Meditec AG         I
+  Sector: Healthcare
+  Price: $32.42
+  200-day MA: $29.01 (ABOVE)
+  RSI(14): 46.79
+  Trailing P/E: 23.34
+  Price/Book: 1.35
+  ROE: N/A
+  Revenue Growth: 2.4%
+  Debt/Equity: 28%
+  ❌ No signal (missed 2/5): RSI 46.8 >= 30, ROE N/A < 10% AND Growth 2.4% < 5%
+
+Analyzing PUM.DE...
+  PUMA SE                       I
+  Sector: Consumer Cyclical
+  Price: $23.58
+  200-day MA: $25.13 (BELOW)
+  RSI(14): 43.47
+  Trailing P/E: N/A
+  Price/Book: 1.90
+  ROE: -22.7%
+  Revenue Growth: -5.0%
+  Debt/Equity: 147%
+  ❌ No signal (missed 4/5): RSI 43.5 >= 30, No P/E data, ROE -22.7% < 10% AND Growth -5.0% < 5%, D/E 147% > 100%
+
+Analyzing LEG.DE...
+  LEG Immobilien SE             N
+  Sector: Real Estate
+  Price: $55.20
+  200-day MA: $52.48 (ABOVE)
+  RSI(14): 74.53
+  Trailing P/E: 6.21
+  Price/Book: 0.47
+  ROE: 8.2%
+  Revenue Growth: 0.6%
+  Debt/Equity: 107%
+  ❌ No signal (missed 3/5): RSI 74.5 >= 30, ROE 8.2% < 10% AND Growth 0.6% < 5%, D/E 107% > 100%
+
+Analyzing EVK.DE...
+  Evonik Industries AG          N
+  Sector: Basic Materials
+  Price: $19.17
+  200-day MA: $17.41 (ABOVE)
+  RSI(14): 43.53
+  Trailing P/E: 51.57
+  Price/Book: 1.15
+  ROE: 2.2%
+  Revenue Growth: 12.8%
+  Debt/Equity: 49%
+  ❌ No signal (missed 2/5): RSI 43.5 >= 30, P/E 51.6 > 25
+
+Analyzing FME.DE...
+  Fresenius Medical Care AG     I
+  Sector: Healthcare
+  Price: $38.32
+  200-day MA: $39.19 (BELOW)
+  RSI(14): 47.61
+  Trailing P/E: 12.78
+  Price/Book: 0.77
+  ROE: 7.8%
+  Revenue Growth: 1.1%
+  Debt/Equity: 79%
+  ❌ No signal (missed 2/5): RSI 47.6 >= 30, ROE 7.8% < 10% AND Growth 1.1% < 5%
+
+Analyzing TLX.DE...
+  Talanx AG                     N
+  Sector: Financial Services
+  Price: $138.40
+  200-day MA: $115.10 (ABOVE)
+  RSI(14): 64.77
+  Trailing P/E: 13.24
+  Price/Book: 2.41
+  ROE: 20.1%
+  Revenue Growth: 10.2%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 64.8 >= 30
+
+Analyzing GXI.DE...
+  Gerresheimer AG               I
+  Sector: Healthcare
+  Price: $34.96
+  200-day MA: $26.42 (ABOVE)
+  RSI(14): 63.10
+  Trailing P/E: N/A
+  Price/Book: 1.27
+  ROE: -35.8%
+  Revenue Growth: -5.3%
+  Debt/Equity: 252%
+  ❌ No signal (missed 4/5): RSI 63.1 >= 30, No P/E data, ROE -35.8% < 10% AND Growth -5.3% < 5%, D/E 252% > 100%
+
+Analyzing BOSS.DE...
+  HUGO BOSS AG                  N
+  Sector: Consumer Cyclical
+  Price: $38.03
+  200-day MA: $37.52 (ABOVE)
+  RSI(14): 46.95
+  Trailing P/E: 12.69
+  Price/Book: 1.56
+  ROE: 13.5%
+  Revenue Growth: -4.3%
+  Debt/Equity: 60%
+  ❌ No signal (missed 1/5): RSI 46.9 >= 30
+
+Analyzing RAA.DE...
+  RATIONAL AG                   I
+  Sector: Industrials
+  Price: $648.50
+  200-day MA: $633.06 (ABOVE)
+  RSI(14): 65.02
+  Trailing P/E: 26.20
+  Price/Book: 7.84
+  ROE: 30.5%
+  Revenue Growth: 6.5%
+  Debt/Equity: 2%
+  ❌ No signal (missed 3/5): RSI 65.0 >= 30, P/E 26.2 > 25, P/B 7.8 > 3
+
+Analyzing KGX.DE...
+  KION GROUP AG                 I
+  Sector: Industrials
+  Price: $31.16
+  200-day MA: $40.71 (BELOW)
+  RSI(14): 44.28
+  Trailing P/E: 11.21
+  Price/Book: 0.63
+  ROE: 6.1%
+  Revenue Growth: 4.8%
+  Debt/Equity: 118%
+  ❌ No signal (missed 3/5): RSI 44.3 >= 30, ROE 6.1% < 10% AND Growth 4.8% < 5%, D/E 118% > 100%
+
+Analyzing NDA.DE...
+  Aurubis AG                    I
+  Sector: Industrials
+  Price: $120.20
+  200-day MA: $168.95 (BELOW)
+  RSI(14): 41.17
+  Trailing P/E: 4.62
+  Price/Book: 0.86
+  ROE: 20.5%
+  Revenue Growth: 63.2%
+  Debt/Equity: 10%
+  ❌ No signal (missed 1/5): RSI 41.2 >= 30
+
+Analyzing WAF.DE...
+  Siltronic AG                  N
+  Sector: Technology
+  Price: $50.70
+  200-day MA: $73.58 (BELOW)
+  RSI(14): 42.72
+  Trailing P/E: N/A
+  Price/Book: 0.81 [exempt]
+  ROE: -11.1%
+  Revenue Growth: 18.3%
+  Debt/Equity: 67%
+  ❌ No signal (missed 2/4): RSI 42.7 >= 30, No P/E data
+
+Analyzing EVD.DE...
+  CTS Eventim AG & Co. KGaA     I
+  Sector: Communication Services
+  Price: $66.75
+  200-day MA: $58.00 (ABOVE)
+  RSI(14): 67.59
+  Trailing P/E: 21.13
+  Price/Book: 5.65 [exempt]
+  ROE: 27.9%
+  Revenue Growth: -5.3%
+  Debt/Equity: 9%
+  ❌ No signal (missed 1/4): RSI 67.6 >= 30
+
+Analyzing AIXA.DE...
+  AIXTRON SE                    N
+  Sector: Technology
+  Price: $27.94
+  200-day MA: $39.79 (BELOW)
+  RSI(14): 43.56
+  Trailing P/E: 39.01
+  Price/Book: 3.11 [exempt]
+  ROE: 8.5%
+  Revenue Growth: 53.6%
+  Debt/Equity: 35%
+  ❌ No signal (missed 2/4): RSI 43.6 >= 30, P/E 39.0 > 25
+
+Analyzing LXS.DE...
+  LANXESS AG                    I
+  Sector: Basic Materials
+  Price: $11.98
+  200-day MA: $14.98 (BELOW)
+  RSI(14): 50.46
+  Trailing P/E: N/A
+  Price/Book: 0.29
+  ROE: -17.9%
+  Revenue Growth: 9.6%
+  Debt/Equity: 85%
+  ❌ No signal (missed 2/5): RSI 50.5 >= 30, No P/E data
+
+Analyzing TEG.DE...
+  TAG Immobilien AG             I
+  Sector: Real Estate
+  Price: $12.18
+  200-day MA: $12.94 (BELOW)
+  RSI(14): 65.09
+  Trailing P/E: N/A
+  Price/Book: 0.69
+  ROE: -1.7%
+  Revenue Growth: 13.0%
+  Debt/Equity: 105%
+  ❌ No signal (missed 3/5): RSI 65.1 >= 30, No P/E data, D/E 105% > 100%
+
+Analyzing DEQ.DE...
+  Deutsche EuroShop SE          N
+  Sector: Real Estate
+  Price: $16.58
+  200-day MA: $18.02 (BELOW)
+  RSI(14): 51.32
+  Trailing P/E: 5.59
+  Price/Book: 0.64
+  ROE: 11.1%
+  Revenue Growth: 4.9%
+  Debt/Equity: 96%
+  ❌ No signal (missed 1/5): RSI 51.3 >= 30
+
+Analyzing HAG.DE...
+  HENSOLDT AG                   I
+  Sector: Industrials
+  Price: $90.54
+  200-day MA: $79.77 (ABOVE)
+  RSI(14): 65.67
+  Trailing P/E: 65.42
+  Price/Book: 9.09
+  ROE: 16.6%
+  Revenue Growth: 17.6%
+  Debt/Equity: 158%
+  ❌ No signal (missed 4/5): RSI 65.7 >= 30, P/E 65.4 > 25, P/B 9.1 > 3, D/E 158% > 100%
+
+Analyzing G1A.DE...
+  GEA Group AG                  I
+  Sector: Industrials
+  Price: $71.80
+  200-day MA: $62.89 (ABOVE)
+  RSI(14): 61.28
+  Trailing P/E: 26.36
+  Price/Book: 4.54
+  ROE: 18.0%
+  Revenue Growth: 7.0%
+  Debt/Equity: 11%
+  ❌ No signal (missed 3/5): RSI 61.3 >= 30, P/E 26.4 > 25, P/B 4.5 > 3
+
+Analyzing DUE.DE...
+  DUERR AG                      I
+  Sector: Industrials
+  Price: $16.44
+  200-day MA: $18.32 (BELOW)
+  RSI(14): 50.21
+  Trailing P/E: N/A
+  Price/Book: 0.78
+  ROE: -3.9%
+  Revenue Growth: 3.4%
+  Debt/Equity: 75%
+  ❌ No signal (missed 3/5): RSI 50.2 >= 30, No P/E data, ROE -3.9% < 10% AND Growth 3.4% < 5%
+
+Analyzing NEM.DE...
+  Nemetschek SE                 I
+  Sector: Technology
+  Price: $54.60
+  200-day MA: $62.39 (BELOW)
+  RSI(14): 38.58
+  Trailing P/E: 26.94
+  Price/Book: 2.99 [exempt]
+  ROE: 13.3%
+  Revenue Growth: 26.6%
+  Debt/Equity: 25%
+  ❌ No signal (missed 2/4): RSI 38.6 >= 30, P/E 26.9 > 25
+
+Analyzing BC8.DE...
+  BECHTLE AG                    I
+  Sector: Technology
+  Price: $33.34
+  200-day MA: $32.43 (ABOVE)
+  RSI(14): 48.58
+  Trailing P/E: 16.60
+  Price/Book: 1.96 [exempt]
+  ROE: 12.2%
+  Revenue Growth: 6.1%
+  Debt/Equity: 49%
+  ❌ No signal (missed 1/4): RSI 48.6 >= 30
+
+Analyzing FNTN.DE...
+  freenet AG                    N
+  Sector: Communication Services
+  Price: $25.70
+  200-day MA: $24.37 (ABOVE)
+  RSI(14): 69.59
+  Trailing P/E: 14.16
+  Price/Book: 2.10 [exempt]
+  ROE: 15.1%
+  Revenue Growth: 26.3%
+  Debt/Equity: 56%
+  ❌ No signal (missed 1/4): RSI 69.6 >= 30
+
+Analyzing JEN.DE...
+  JENOPTIK AG                   N
+  Sector: Technology
+  Price: $35.82
+  200-day MA: $37.65 (BELOW)
+  RSI(14): 48.73
+  Trailing P/E: 20.32
+  Price/Book: 1.94 [exempt]
+  ROE: 10.0%
+  Revenue Growth: 18.0%
+  Debt/Equity: 41%
+  ❌ No signal (missed 1/4): RSI 48.7 >= 30
+
+Analyzing SFQ.DE...
+  SAF-HOLLAND SE                I
+  Sector: Consumer Cyclical
+  Price: $24.55
+  200-day MA: $20.28 (ABOVE)
+  RSI(14): 68.07
+  Trailing P/E: 14.79
+  Price/Book: 2.09
+  ROE: 14.9%
+  Revenue Growth: 9.4%
+  Debt/Equity: 154%
+  ❌ No signal (missed 2/5): RSI 68.1 >= 30, D/E 154% > 100%
+
+Analyzing HHFA.DE...
+  Hamburger Hafen u. Logistik AGN
+  Sector: Industrials
+  Price: $21.60
+  200-day MA: $21.77 (BELOW)
+  RSI(14): 55.18
+  Trailing P/E: N/A
+  Price/Book: 1.89
+  ROE: -0.9%
+  Revenue Growth: 3.9%
+  Debt/Equity: 201%
+  ❌ No signal (missed 4/5): RSI 55.2 >= 30, No P/E data, ROE -0.9% < 10% AND Growth 3.9% < 5%, D/E 201% > 100%
+
+Analyzing DHER.DE...
+  Delivery Hero SE              N
+  Sector: Consumer Cyclical
+  Price: $37.49
+  200-day MA: $32.05 (ABOVE)
+  RSI(14): 59.39
+  Trailing P/E: N/A
+  Price/Book: 9.39
+  ROE: -37.8%
+  Revenue Growth: 12.7%
+  Debt/Equity: 388%
+  ❌ No signal (missed 4/5): RSI 59.4 >= 30, No P/E data, P/B 9.4 > 3, D/E 388% > 100%
+
+Analyzing S92.DE...
+  SMA Solar Technology AG       I
+  Sector: Technology
+  Price: $51.05
+  200-day MA: $52.88 (BELOW)
+  RSI(14): 54.19
+  Trailing P/E: 26.57
+  Price/Book: 3.64 [exempt]
+  ROE: 14.3%
+  Revenue Growth: 5.4%
+  Debt/Equity: 20%
+  ❌ No signal (missed 2/4): RSI 54.2 >= 30, P/E 26.6 > 25
+
+Analyzing BNR.DE...
+  Brenntag SE                   N
+  Sector: Basic Materials
+  Price: $56.84
+  200-day MA: $57.80 (BELOW)
+  RSI(14): 39.80
+  Trailing P/E: 21.57
+  Price/Book: 1.78
+  ROE: 8.7%
+  Revenue Growth: 14.7%
+  Debt/Equity: 84%
+  ❌ No signal (missed 1/5): RSI 39.8 >= 30
+
+Analyzing SZG.DE...
+  SALZGITTER AG                 I
+  Sector: Basic Materials
+  Price: $49.90
+  200-day MA: $50.30 (BELOW)
+  RSI(14): 57.37
+  Trailing P/E: 18.31
+  Price/Book: 0.51
+  ROE: 3.1%
+  Revenue Growth: 24.6%
+  Debt/Equity: 42%
+  ❌ No signal (missed 1/5): RSI 57.4 >= 30
+
+Analyzing OHB.DE...
+  OHB SE                        I
+  Sector: Industrials
+  Price: $205.50
+  200-day MA: $262.52 (BELOW)
+  RSI(14): 54.34
+  Trailing P/E: 86.80
+  Price/Book: 4.45
+  ROE: 6.5%
+  Revenue Growth: 10.1%
+  Debt/Equity: 12%
+  ❌ No signal (missed 3/5): RSI 54.3 >= 30, P/E 86.8 > 25, P/B 4.4 > 3
+
+Analyzing MC.PA...
+  LVMH
+  Sector: Consumer Cyclical
+  Price: $399.00
+  200-day MA: $442.69 (BELOW)
+  RSI(14): 55.22
+  Trailing P/E: 18.01
+  Price/Book: 2.86
+  ROE: 16.6%
+  Revenue Growth: -2.9%
+  Debt/Equity: 53%
+  ❌ No signal (missed 1/5): RSI 55.2 >= 30
+
+Analyzing OR.PA...
+  L'OREAL
+  Sector: Consumer Defensive
+  Price: $464.50
+  200-day MA: $384.77 (ABOVE)
+  RSI(14): 73.30
+  Trailing P/E: 39.46
+  Price/Book: 7.31
+  ROE: 19.4%
+  Revenue Growth: 5.8%
+  Debt/Equity: 49%
+  ❌ No signal (missed 3/5): RSI 73.3 >= 30, P/E 39.5 > 25, P/B 7.3 > 3
+
+Analyzing TTE.PA...
+  TOTALENERGIES
+  Sector: Energy
+  Price: $81.05
+  200-day MA: $75.22 (ABOVE)
+  RSI(14): 54.49
+  Trailing P/E: 9.17
+  Price/Book: 1.50
+  ROE: 17.8%
+  Revenue Growth: 41.1%
+  Debt/Equity: 46%
+  ❌ No signal (missed 1/5): RSI 54.5 >= 30
+
+Analyzing SAN.PA...
+  SANOFI
+  Sector: Healthcare
+  Price: $99.02
+  200-day MA: $77.07 (ABOVE)
+  RSI(14): 73.42
+  Trailing P/E: 28.56
+  Price/Book: 1.63
+  ROE: 5.7%
+  Revenue Growth: 15.7%
+  Debt/Equity: 27%
+  ❌ No signal (missed 2/5): RSI 73.4 >= 30, P/E 28.6 > 25
+
+Analyzing AI.PA...
+  AIR LIQUIDE
+  Sector: Basic Materials
+  Price: $195.00
+  200-day MA: $169.43 (ABOVE)
+  RSI(14): 73.38
+  Trailing P/E: 34.93
+  Price/Book: 4.65
+  ROE: 14.0%
+  Revenue Growth: 0.8%
+  Debt/Equity: 63%
+  ❌ No signal (missed 3/5): RSI 73.4 >= 30, P/E 34.9 > 25, P/B 4.7 > 3
+
+Analyzing SU.PA...
+  SCHNEIDER ELECTRIC SE
+  Sector: Industrials
+  Price: $228.05
+  200-day MA: $265.52 (BELOW)
+  RSI(14): 44.39
+  Trailing P/E: 27.27
+  Price/Book: 5.21
+  ROE: 18.6%
+  Revenue Growth: 9.8%
+  Debt/Equity: 84%
+  ❌ No signal (missed 3/5): RSI 44.4 >= 30, P/E 27.3 > 25, P/B 5.2 > 3
+
+Analyzing BN.PA...
+  DANONE
+  Sector: Consumer Defensive
+  Price: $68.82
+  200-day MA: $65.84 (ABOVE)
+  RSI(14): 57.03
+  Trailing P/E: 22.42
+  Price/Book: 2.47
+  ROE: 12.2%
+  Revenue Growth: 1.4%
+  Debt/Equity: 99%
+  ❌ No signal (missed 1/5): RSI 57.0 >= 30
+
+Analyzing KER.PA...
+  KERING
+  Sector: Consumer Cyclical
+  Price: $171.60
+  200-day MA: $236.82 (BELOW)
+  RSI(14): 34.99
+  Trailing P/E: N/A
+  Price/Book: 1.46
+  ROE: -1.6%
+  Revenue Growth: -2.9%
+  Debt/Equity: 117%
+  ❌ No signal (missed 4/5): RSI 35.0 >= 30, No P/E data, ROE -1.6% < 10% AND Growth -2.9% < 5%, D/E 117% > 100%
+
+Analyzing RMS.PA...
+  HERMES INTL
+  Sector: Consumer Cyclical
+  Price: $1268.50
+  200-day MA: $1547.52 (BELOW)
+  RSI(14): 43.80
+  Trailing P/E: 29.25
+  Price/Book: 6.92
+  ROE: 25.5%
+  Revenue Growth: 1.6%
+  Debt/Equity: 12%
+  ❌ No signal (missed 3/5): RSI 43.8 >= 30, P/E 29.3 > 25, P/B 6.9 > 3
+
+Analyzing AIR.PA...
+  AIRBUS SE
+  Sector: Industrials
+  Price: $198.46
+  200-day MA: $188.21 (ABOVE)
+  RSI(14): 51.10
+  Trailing P/E: 25.23
+  Price/Book: 5.81
+  ROE: 23.5%
+  Revenue Growth: -2.0%
+  Debt/Equity: 52%
+  ❌ No signal (missed 3/5): RSI 51.1 >= 30, P/E 25.2 > 25, P/B 5.8 > 3
+
+Analyzing CS.PA...
+  AXA
+  Sector: Financial Services
+  Price: $47.15
+  200-day MA: $41.97 (ABOVE)
+  RSI(14): 63.28
+  Trailing P/E: 12.82
+  Price/Book: 2.15
+  ROE: 14.9%
+  Revenue Growth: 4.5%
+  Debt/Equity: 119% [exempt]
+  ❌ No signal (missed 1/4): RSI 63.3 >= 30
+
+Analyzing BNP.PA...
+  BNP PARIBAS ACT.A
+  Sector: Financial Services
+  Price: $94.24
+  200-day MA: $92.48 (ABOVE)
+  RSI(14): 56.82
+  Trailing P/E: 8.21
+  Price/Book: 0.85
+  ROE: 10.9%
+  Revenue Growth: 9.7%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 56.8 >= 30
+
+Analyzing GLE.PA...
+  SOCIETE GENERALE
+  Sector: Financial Services
+  Price: $69.80
+  200-day MA: $69.64 (ABOVE)
+  RSI(14): 64.56
+  Trailing P/E: 8.33
+  Price/Book: 0.66
+  ROE: 9.6%
+  Revenue Growth: 7.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 64.6 >= 30
+
+Analyzing CA.PA...
+  CARREFOUR
+  Sector: Consumer Defensive
+  Price: $13.93
+  200-day MA: $15.38 (BELOW)
+  RSI(14): 49.38
+  Trailing P/E: 6.43
+  Price/Book: 0.88
+  ROE: 8.4%
+  Revenue Growth: 2.0%
+  Debt/Equity: 185%
+  ❌ No signal (missed 3/5): RSI 49.4 >= 30, ROE 8.4% < 10% AND Growth 2.0% < 5%, D/E 185% > 100%
+
+Analyzing CAP.PA...
+  CAPGEMINI
+  Sector: Technology
+  Price: $126.05
+  200-day MA: $105.20 (ABOVE)
+  RSI(14): 58.63
+  Trailing P/E: 16.44
+  Price/Book: 1.87 [exempt]
+  ROE: 12.2%
+  Revenue Growth: 8.8%
+  Debt/Equity: 88%
+  ❌ No signal (missed 1/4): RSI 58.6 >= 30
+
+Analyzing EN.PA...
+  BOUYGUES
+  Sector: Industrials
+  Price: $45.48
+  200-day MA: $46.58 (BELOW)
+  RSI(14): 66.22
+  Trailing P/E: 22.75
+  Price/Book: 1.40
+  ROE: 6.0%
+  Revenue Growth: 2.4%
+  Debt/Equity: 104%
+  ❌ No signal (missed 3/5): RSI 66.2 >= 30, ROE 6.0% < 10% AND Growth 2.4% < 5%, D/E 104% > 100%
+
+Analyzing RI.PA...
+  PERNOD RICARD
+  Sector: Consumer Defensive
+  Price: $72.10
+  200-day MA: $62.46 (ABOVE)
+  RSI(14): 65.18
+  Trailing P/E: 15.12
+  Price/Book: 1.17
+  ROE: 7.6%
+  Revenue Growth: -13.2%
+  Debt/Equity: 77%
+  ❌ No signal (missed 2/5): RSI 65.2 >= 30, ROE 7.6% < 10% AND Growth -13.2% < 5%
+
+Analyzing VIV.PA...
+  VIVENDI SE
+  Sector: Communication Services
+  Price: $1.62
+  200-day MA: $1.84 (BELOW)
+  RSI(14): 53.12
+  Trailing P/E: 81.60
+  Price/Book: 0.35 [exempt]
+  ROE: 0.3%
+  Revenue Growth: -3.4%
+  Debt/Equity: 39%
+  ❌ No signal (missed 3/4): RSI 53.1 >= 30, P/E 81.6 > 25, ROE 0.3% < 10% AND Growth -3.4% < 5%
+
+Analyzing ORA.PA...
+  ORANGE
+  Sector: Communication Services
+  Price: $15.38
+  200-day MA: $15.86 (BELOW)
+  RSI(14): 61.68
+  Trailing P/E: 3.81
+  Price/Book: 1.29 [exempt]
+  ROE: 14.2%
+  Revenue Growth: 5.5%
+  Debt/Equity: 161%
+  ❌ No signal (missed 2/4): RSI 61.7 >= 30, D/E 161% > 100%
+
+Analyzing PUB.PA...
+  PUBLICIS GROUPE SA
+  Sector: Communication Services
+  Price: $106.05
+  200-day MA: $88.50 (ABOVE)
+  RSI(14): 63.55
+  Trailing P/E: 16.85
+  Price/Book: 2.54 [exempt]
+  ROE: 16.2%
+  Revenue Growth: 3.0%
+  Debt/Equity: 52%
+  ❌ No signal (missed 1/4): RSI 63.5 >= 30
+
+Analyzing DSY.PA...
+  DASSAULT SYSTEMES
+  Sector: Technology
+  Price: $23.53
+  200-day MA: $20.32 (ABOVE)
+  RSI(14): 51.11
+  Trailing P/E: 23.85$STM.PA: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+  Price/Book: 3.23 [exempt]
+  ROE: 14.9%
+  Revenue Growth: 6.3%
+  Debt/Equity: 29%
+  ❌ No signal (missed 1/4): RSI 51.1 >= 30
+
+Analyzing STM.PA...
+  ⚠️  Insufficient price data for STM.PA
+
+Analyzing SGO.PA...
+  SAINT GOBAIN
+  Sector: Industrials
+  Price: $75.06
+  200-day MA: $74.12 (ABOVE)
+  RSI(14): 59.23
+  Trailing P/E: 13.86
+  Price/Book: 1.44
+  ROE: 11.0%
+  Revenue Growth: -1.1%
+  Debt/Equity: 66%
+  ❌ No signal (missed 1/5): RSI 59.2 >= 30
+
+Analyzing SHEL.L...
+  SHELL PLC ORD EUR0.07
+  Sector: Energy
+  Price: $3809.00
+  200-day MA: $3397.91 (ABOVE)
+  RSI(14): 59.36
+  Trailing P/E: 8.83
+  Price/Book: 1.47
+  ROE: 17.4%
+  Revenue Growth: 36.2%
+  Debt/Equity: 38%
+  ❌ No signal (missed 1/5): RSI 59.4 >= 30
+
+Analyzing AZN.L...
+  ASTRAZENECA PLC ORD SHS $0.25
+  Sector: Healthcare
+  Price: $14498.00
+  200-day MA: $13381.87 (ABOVE)
+  RSI(14): 66.85
+  Trailing P/E: 27.59
+  Price/Book: 5.84
+  ROE: 22.6%
+  Revenue Growth: 6.7%
+  Debt/Equity: 66%
+  ❌ No signal (missed 3/5): RSI 66.9 >= 30, P/E 27.6 > 25, P/B 5.8 > 3
+
+Analyzing HSBA.L...
+  HSBC HOLDINGS PLC ORD $0.50 (UK
+  Sector: Financial Services
+  Price: $1261.20
+  200-day MA: $1390.71 (BELOW)
+  RSI(14): 42.30
+  Trailing P/E: 10.92
+  Price/Book: 1.65
+  ROE: 14.2%
+  Revenue Growth: 6.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 42.3 >= 30
+
+Analyzing ULVR.L...
+  UNILEVER PLC ORD 3.5P
+  Sector: Consumer Defensive
+  Price: $5166.00
+  200-day MA: $4628.71 (ABOVE)
+  RSI(14): 64.25
+  Trailing P/E: 13.91
+  Price/Book: 8.14
+  ROE: 31.9%
+  Revenue Growth: 0.5%
+  Debt/Equity: 175%
+  ❌ No signal (missed 3/5): RSI 64.2 >= 30, P/B 8.1 > 3, D/E 175% > 100%
+
+Analyzing BP.L...
+  BP PLC $0.25
+  Sector: Energy
+  Price: $571.30
+  200-day MA: $546.44 (ABOVE)
+  RSI(14): 52.19
+  Trailing P/E: 22.68
+  Price/Book: 1.90
+  ROE: 13.4%
+  Revenue Growth: 41.4%
+  Debt/Equity: 87%
+  ❌ No signal (missed 1/5): RSI 52.2 >= 30
+
+Analyzing GSK.L...
+  GSK PLC ORD 31 1/4P
+  Sector: Healthcare
+  Price: $2003.00
+  200-day MA: $1935.57 (ABOVE)
+  RSI(14): 65.83
+  Trailing P/E: 18.98
+  Price/Book: 4.34
+  ROE: 28.3%
+  Revenue Growth: 4.0%
+  Debt/Equity: 130%
+  ❌ No signal (missed 3/5): RSI 65.8 >= 30, P/B 4.3 > 3, D/E 130% > 100%
+
+Analyzing RIO.L...
+  RIO TINTO PLC ORD 10P
+  Sector: Basic Materials
+  Price: $6131.00
+  200-day MA: $7054.42 (BELOW)
+  RSI(14): 51.84
+  Trailing P/E: 11.13
+  Price/Book: 2.04
+  ROE: 19.3%
+  Revenue Growth: 15.5%
+  Debt/Equity: 32%
+  ❌ No signal (missed 1/5): RSI 51.8 >= 30
+
+Analyzing DGE.L...
+  DIAGEO PLC ORD 28 101/108P
+  Sector: Consumer Defensive
+  Price: $2040.00
+  200-day MA: $1620.17 (ABOVE)
+  RSI(14): 71.38
+  Trailing P/E: 34.84
+  Price/Book: 5.54
+  ROE: 15.0%
+  Revenue Growth: -1.7%
+  Debt/Equity: 171%
+  ❌ No signal (missed 4/5): RSI 71.4 >= 30, P/E 34.8 > 25, P/B 5.5 > 3, D/E 171% > 100%
+
+Analyzing BATS.L...
+  BRITISH AMERICAN TOBACCO PLC OR
+  Sector: Consumer Defensive
+  Price: $4663.00
+  200-day MA: $4417.20 (ABOVE)
+  RSI(14): 58.55
+  Trailing P/E: 15.87
+  Price/Book: 2.15
+  ROE: 13.4%
+  Revenue Growth: 1.4%
+  Debt/Equity: 72%
+  ❌ No signal (missed 1/5): RSI 58.5 >= 30
+
+Analyzing REL.L...
+  RELX PLC ORD 14 51/116P
+  Sector: Industrials
+  Price: $3275.00
+  200-day MA: $2628.13 (ABOVE)
+  RSI(14): 71.15
+  Trailing P/E: 26.40
+  Price/Book: 46.61
+  ROE: 131.9%
+  Revenue Growth: 2.7%
+  Debt/Equity: 710%
+  ❌ No signal (missed 4/5): RSI 71.2 >= 30, P/E 26.4 > 25, P/B 46.6 > 3, D/E 710% > 100%
+
+Analyzing LSEG.L...
+  LONDON STOCK EXCHANGE GROUP PLC
+  Sector: Financial Services
+  Price: $10610.00
+  200-day MA: $8950.08 (ABOVE)
+  RSI(14): 68.76
+  Trailing P/E: 38.44
+  Price/Book: 2.84
+  ROE: 7.7%
+  Revenue Growth: 6.7%
+  Debt/Equity: 64% [exempt]
+  ❌ No signal (missed 2/4): RSI 68.8 >= 30, P/E 38.4 > 25
+
+Analyzing LLOY.L...
+  LLOYDS BANKING GROUP PLC ORD 10
+  Sector: Financial Services
+  Price: $94.50
+  200-day MA: $103.44 (BELOW)
+  RSI(14): 41.12
+  Trailing P/E: 9.42
+  Price/Book: 1.18
+  ROE: 13.7%
+  Revenue Growth: 9.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 41.1 >= 30
+
+Analyzing BARC.L...
+  BARCLAYS PLC ORD 25P
+  Sector: Financial Services
+  Price: $412.05
+  200-day MA: $454.79 (BELOW)
+  RSI(14): 46.57
+  Trailing P/E: 8.22
+  Price/Book: 0.86
+  ROE: 10.5%
+  Revenue Growth: 4.9%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 46.6 >= 30
+
+Analyzing VOD.L...
+  VODAFONE GROUP PLC ORD USD0.20 
+  Sector: Communication Services
+  Price: $108.45
+  200-day MA: $115.05 (BELOW)
+  RSI(14): 45.21
+  Trailing P/E: N/A
+  Price/Book: 0.70 [exempt]
+  ROE: -8.9%
+  Revenue Growth: 11.4%
+  Debt/Equity: 126%
+  ❌ No signal (missed 3/4): RSI 45.2 >= 30, No P/E data, D/E 126% > 100%
+
+Analyzing NG.L...
+  NATIONAL GRID PLC ORD 12 204/47
+  Sector: Utilities
+  Price: $1285.50
+  200-day MA: $1234.93 (ABOVE)
+  RSI(14): 63.90
+  Trailing P/E: 15.84
+  Price/Book: 1.59
+  ROE: 10.3%
+  Revenue Growth: 15.2%
+  Debt/Equity: 132%
+  ❌ No signal (missed 2/5): RSI 63.9 >= 30, D/E 132% > 100%
+
+Analyzing RKT.L...
+  RECKITT BENCKISER GROUP PLC ORD
+  Sector: Consumer Defensive
+  Price: $5746.00
+  200-day MA: $5146.73 (ABOVE)
+  RSI(14): 57.20
+  Trailing P/E: 12.81
+  Price/Book: 6.37
+  ROE: 48.0%
+  Revenue Growth: -8.2%
+  Debt/Equity: 180%
+  ❌ No signal (missed 3/5): RSI 57.2 >= 30, P/B 6.4 > 3, D/E 180% > 100%
+
+Analyzing PRU.L...
+  PRUDENTIAL PLC ORD 5P
+  Sector: Financial Services
+  Price: $964.40
+  200-day MA: $1025.47 (BELOW)
+  RSI(14): 54.82
+  Trailing P/E: 9.02
+  Price/Book: 1.64
+  ROE: 18.7%
+  Revenue Growth: -1.8%
+  Debt/Equity: 29% [exempt]
+  ❌ No signal (missed 1/4): RSI 54.8 >= 30
+
+Analyzing AAL.L...
+  ANGLO AMERICAN PLC ORD USD0.623
+  Sector: Basic Materials
+  Price: $3512.00
+  200-day MA: $3731.22 (BELOW)
+  RSI(14): 48.80
+  Trailing P/E: N/A
+  Price/Book: 2.96
+  ROE: -3.1%
+  Revenue Growth: 10.9%
+  Debt/Equity: 74%
+  ❌ No signal (missed 2/5): RSI 48.8 >= 30, No P/E data
+
+Analyzing BT-A.L...
+  BT GROUP PLC ORD 5P
+  Sector: Communication Services
+  Price: $214.00
+  200-day MA: $206.90 (ABOVE)
+  RSI(14): 56.79
+  Trailing P/E: 16.45
+  Price/Book: 1.65 [exempt]
+  ROE: 9.3%
+  Revenue Growth: 0.6%
+  Debt/Equity: 180%
+  ❌ No signal (missed 3/4): RSI 56.8 >= 30, ROE 9.3% < 10% AND Growth 0.6% < 5%, D/E 180% > 100%
+
+Analyzing BA.L...
+  BAE SYSTEMS PLC ORD 2.5P
+  Sector: Industrials
+  Price: $2073.00
+  200-day MA: $2017.89 (ABOVE)
+  RSI(14): 66.57
+  Trailing P/E: 30.04
+  Price/Book: 5.09
+  ROE: 18.6%
+  Revenue Growth: 7.7%
+  Debt/Equity: 73%
+  ❌ No signal (missed 3/5): RSI 66.6 >= 30, P/E 30.0 > 25, P/B 5.1 > 3
+
+Analyzing RR.L...
+  ROLLS-ROYCE HOLDINGS PLC ORD SH
+  Sector: Industrials
+  Price: $1376.00
+  200-day MA: $1344.06 (ABOVE)
+  RSI(14): 55.33
+  Trailing P/E: 38.45
+  Price/Book: 40.36
+  ROE: 114.5%
+  Revenue Growth: 20.6%
+  Debt/Equity: 152%
+  ❌ No signal (missed 4/5): RSI 55.3 >= 30, P/E 38.4 > 25, P/B 40.4 > 3, D/E 152% > 100%
+
+Analyzing IMB.L...
+  IMPERIAL BRANDS PLC ORD 10P
+  Sector: Consumer Defensive
+  Price: $3626.00
+  200-day MA: $2829.65 (ABOVE)
+  RSI(14): 80.03
+  Trailing P/E: 14.94
+  Price/Book: 6.78
+  ROE: 40.9%
+  Revenue Growth: 2.5%
+  Debt/Equity: 242%
+  ❌ No signal (missed 3/5): RSI 80.0 >= 30, P/B 6.8 > 3, D/E 242% > 100%
+
+Analyzing ANTO.L...
+  ANTOFAGASTA PLC ORD 5P
+  Sector: Basic Materials
+  Price: $2922.00
+  200-day MA: $3652.31 (BELOW)
+  RSI(14): 47.93
+  Trailing P/E: 23.65
+  Price/Book: 3.63
+  ROE: 17.8%
+  Revenue Growth: 17.9%
+  Debt/Equity: 54%
+  ❌ No signal (missed 2/5): RSI 47.9 >= 30, P/B 3.6 > 3
+
+Analyzing CPG.L...
+  COMPASS GROUP PLC ORD 11 1/20P
+  Sector: Consumer Cyclical
+  Price: $37.12
+  200-day MA: $31.34 (ABOVE)
+  RSI(14): 72.79
+  Trailing P/E: 27.83
+  Price/Book: 7.13
+  ROE: 27.2%
+  Revenue Growth: 10.1%
+  Debt/Equity: 94%
+  ❌ No signal (missed 3/5): RSI 72.8 >= 30, P/E 27.8 > 25, P/B 7.1 > 3
+
+Analyzing EXPN.L...
+  EXPERIAN PLC ORD USD0.10
+  Sector: Industrials
+  Price: $3256.00$DSM.AS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$ROG.SW: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$CSGN.SW: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+  200-day MA: $2750.47 (ABOVE)
+  RSI(14): 70.31
+  Trailing P/E: 25.76
+  Price/Book: 7.35
+  ROE: 29.1%
+  Revenue Growth: 9.3%
+  Debt/Equity: 118%
+  ❌ No signal (missed 4/5): RSI 70.3 >= 30, P/E 25.8 > 25, P/B 7.4 > 3, D/E 118% > 100%
+
+Analyzing ASML.AS...
+  ASML HOLDING
+  Sector: Technology
+  Price: $1222.60
+  200-day MA: $1397.07 (BELOW)
+  RSI(14): 44.13
+  Trailing P/E: 34.96
+  Price/Book: 21.24 [exempt]
+  ROE: 65.6%
+  Revenue Growth: 55.2%
+  Debt/Equity: 9%
+  ❌ No signal (missed 2/4): RSI 44.1 >= 30, P/E 35.0 > 25
+
+Analyzing SHELL.AS...
+  SHELL PLC
+  Sector: Energy
+  Price: $45.63
+  200-day MA: $39.18 (ABOVE)
+  RSI(14): 59.31
+  Trailing P/E: 9.16
+  Price/Book: 1.47
+  ROE: 17.4%
+  Revenue Growth: 36.2%
+  Debt/Equity: 38%
+  ❌ No signal (missed 1/5): RSI 59.3 >= 30
+
+Analyzing UNA.AS...
+  UNILEVER PLC
+  Sector: Consumer Defensive
+  Price: $61.92
+  200-day MA: $53.36 (ABOVE)
+  RSI(14): 65.43
+  Trailing P/E: 14.55
+  Price/Book: 8.20
+  ROE: 31.9%
+  Revenue Growth: 0.5%
+  Debt/Equity: 175%
+  ❌ No signal (missed 3/5): RSI 65.4 >= 30, P/B 8.2 > 3, D/E 175% > 100%
+
+Analyzing PRX.AS...
+  PROSUS
+  Sector: Consumer Cyclical
+  Price: $31.12
+  200-day MA: $38.04 (BELOW)
+  RSI(14): 41.12
+  Trailing P/E: 7.86
+  Price/Book: 1.28
+  ROE: 17.8%
+  Revenue Growth: 58.6%
+  Debt/Equity: 31%
+  ❌ No signal (missed 1/5): RSI 41.1 >= 30
+
+Analyzing HEIA.AS...
+  HEINEKEN
+  Sector: Consumer Defensive
+  Price: $88.04
+  200-day MA: $72.79 (ABOVE)
+  RSI(14): 75.29
+  Trailing P/E: 21.19
+  Price/Book: 2.49
+  ROE: 12.1%
+  Revenue Growth: 4.7%
+  Debt/Equity: 95%
+  ❌ No signal (missed 1/5): RSI 75.3 >= 30
+
+Analyzing INGA.AS...
+  ING GROEP N.V.
+  Sector: Financial Services
+  Price: $27.56
+  200-day MA: $27.32 (ABOVE)
+  RSI(14): 43.29
+  Trailing P/E: 11.77
+  Price/Book: 1.57
+  ROE: 17.8%
+  Revenue Growth: 4.5%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 43.3 >= 30
+
+Analyzing AD.AS...
+  KONINKLIJKE AHOLD DELHAIZE N.V.
+  Sector: Consumer Defensive
+  Price: $36.13
+  200-day MA: $35.24 (ABOVE)
+  RSI(14): 64.26
+  Trailing P/E: 13.91
+  Price/Book: 2.16
+  ROE: 16.1%
+  Revenue Growth: 2.6%
+  Debt/Equity: 137%
+  ❌ No signal (missed 2/5): RSI 64.3 >= 30, D/E 137% > 100%
+
+Analyzing DSM.AS...
+  ⚠️  Insufficient price data for DSM.AS
+
+Analyzing PHIA.AS...
+  KON.PHILIPS N.V.
+  Sector: Healthcare
+  Price: $27.90
+  200-day MA: $23.51 (ABOVE)
+  RSI(14): 70.25
+  Trailing P/E: 27.20
+  Price/Book: 2.27
+  ROE: 8.6%
+  Revenue Growth: 2.1%
+  Debt/Equity: 70%
+  ❌ No signal (missed 3/5): RSI 70.3 >= 30, P/E 27.2 > 25, ROE 8.6% < 10% AND Growth 2.1% < 5%
+
+Analyzing WKL.AS...
+  WOLTERS KLUWER
+  Sector: Industrials
+  Price: $92.50
+  200-day MA: $68.58 (ABOVE)
+  RSI(14): 64.35
+  Trailing P/E: 15.95
+  Price/Book: 22.16
+  ROE: 146.1%
+  Revenue Growth: -0.6%
+  Debt/Equity: 590%
+  ❌ No signal (missed 3/5): RSI 64.4 >= 30, P/B 22.2 > 3, D/E 590% > 100%
+
+Analyzing ASM.AS...
+  ASM International N.V.
+  Sector: Technology
+  Price: $624.60
+  200-day MA: $807.84 (BELOW)
+  RSI(14): 42.33
+  Trailing P/E: 30.83
+  Price/Book: 6.54 [exempt]
+  ROE: 23.5%
+  Revenue Growth: 44.9%
+  Debt/Equity: 2%
+  ❌ No signal (missed 2/4): RSI 42.3 >= 30, P/E 30.8 > 25
+
+Analyzing RAND.AS...
+  Randstad N.V.
+  Sector: Industrials
+  Price: $42.62
+  200-day MA: $32.05 (ABOVE)
+  RSI(14): 60.98
+  Trailing P/E: 22.05
+  Price/Book: 1.86
+  ROE: 8.8%
+  Revenue Growth: 5.3%
+  Debt/Equity: 46%
+  ❌ No signal (missed 1/5): RSI 61.0 >= 30
+
+Analyzing ABN.AS...
+  ABN AMRO BANK N.V.
+  Sector: Financial Services
+  Price: $38.92
+  200-day MA: $35.90 (ABOVE)
+  RSI(14): 43.73
+  Trailing P/E: 12.16
+  Price/Book: 1.15
+  ROE: 10.4%
+  Revenue Growth: 19.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 43.7 >= 30
+
+Analyzing KPN.AS...
+  KPN KON
+  Sector: Communication Services
+  Price: $4.49
+  200-day MA: $4.29 (ABOVE)
+  RSI(14): 63.63
+  Trailing P/E: 20.33
+  Price/Book: 5.22 [exempt]
+  ROE: 27.3%
+  Revenue Growth: 3.0%
+  Debt/Equity: 223%
+  ❌ No signal (missed 2/4): RSI 63.6 >= 30, D/E 223% > 100%
+
+Analyzing AKZA.AS...
+  AKZO NOBEL
+  Sector: Basic Materials
+  Price: $67.10
+  200-day MA: $56.76 (ABOVE)
+  RSI(14): 69.29
+  Trailing P/E: 17.62
+  Price/Book: 2.36
+  ROE: 14.9%
+  Revenue Growth: -0.4%
+  Debt/Equity: 130%
+  ❌ No signal (missed 2/5): RSI 69.3 >= 30, D/E 130% > 100%
+
+Analyzing NESN.SW...
+  NESTLE N
+  Sector: Consumer Defensive
+  Price: $87.60
+  200-day MA: $80.06 (ABOVE)
+  RSI(14): 58.32
+  Trailing P/E: 30.31
+  Price/Book: 7.71
+  ROE: 26.2%
+  Revenue Growth: -2.5%
+  Debt/Equity: 213%
+  ❌ No signal (missed 4/5): RSI 58.3 >= 30, P/E 30.3 > 25, P/B 7.7 > 3, D/E 213% > 100%
+
+Analyzing NOVN.SW...
+  NOVARTIS N
+  Sector: Healthcare
+  Price: $133.56
+  200-day MA: $122.75 (ABOVE)
+  RSI(14): 60.75
+  Trailing P/E: 31.95
+  Price/Book: 8.22
+  ROE: 24.3%
+  Revenue Growth: 4.7%
+  Debt/Equity: 129%
+  ❌ No signal (missed 4/5): RSI 60.8 >= 30, P/E 32.0 > 25, P/B 8.2 > 3, D/E 129% > 100%
+
+Analyzing ROG.SW...
+  ⚠️  Insufficient price data for ROG.SW
+
+Analyzing UBSG.SW...
+  UBS GROUP N
+  Sector: Financial Services
+  Price: $37.66
+  200-day MA: $38.13 (BELOW)
+  RSI(14): 42.63
+  Trailing P/E: 15.56
+  Price/Book: 1.56
+  ROE: 10.9%
+  Revenue Growth: 11.9%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 42.6 >= 30
+
+Analyzing CSGN.SW...
+  ⚠️  Insufficient price data for CSGN.SW
+
+Analyzing ABBN.SW...
+  ABB LTD N
+  Sector: Industrials
+  Price: $69.20
+  200-day MA: $76.49 (BELOW)
+  RSI(14): 49.34
+  Trailing P/E: 31.60
+  Price/Book: 9.15
+  ROE: 31.3%
+  Revenue Growth: 14.3%
+  Debt/Equity: 51%
+  ❌ No signal (missed 3/5): RSI 49.3 >= 30, P/E 31.6 > 25, P/B 9.1 > 3
+
+Analyzing ZURN.SW...
+  ZURICH INSURANCE N
+  Sector: Financial Services
+  Price: $670.20
+  200-day MA: $583.68 (ABOVE)
+  RSI(14): 69.19
+  Trailing P/E: 17.10
+  Price/Book: 3.82
+  ROE: 25.7%
+  Revenue Growth: 11.3%
+  Debt/Equity: 46% [exempt]
+  ❌ No signal (missed 2/4): RSI 69.2 >= 30, P/B 3.8 > 3
+
+Analyzing SREN.SW...
+  SWISS RE N
+  Sector: Financial Services
+  Price: $151.20
+  200-day MA: $134.58 (ABOVE)
+  RSI(14): 49.57
+  Trailing P/E: 11.40
+  Price/Book: 2.20
+  ROE: 19.8%
+  Revenue Growth: -2.4%
+  Debt/Equity: 36% [exempt]
+  ❌ No signal (missed 1/4): RSI 49.6 >= 30
+
+Analyzing LONN.SW...
+  LONZA N
+  Sector: Healthcare
+  Price: $709.00
+  200-day MA: $554.85 (ABOVE)
+  RSI(14): 79.97
+  Trailing P/E: 46.92
+  Price/Book: 6.09
+  ROE: 12.9%
+  Revenue Growth: 11.2%
+  Debt/Equity: 51%
+  ❌ No signal (missed 3/5): RSI 80.0 >= 30, P/E 46.9 > 25, P/B 6.1 > 3
+
+Analyzing GIVN.SW...
+  GIVAUDAN N
+  Sector: Basic Materials
+  Price: $4269.00
+  200-day MA: $3285.06 (ABOVE)
+  RSI(14): 74.11
+  Trailing P/E: 41.57
+  Price/Book: 8.95
+  ROE: 22.3%
+  Revenue Growth: -1.7%
+  Debt/Equity: 111%
+  ❌ No signal (missed 4/5): RSI 74.1 >= 30, P/E 41.6 > 25, P/B 9.0 > 3, D/E 111% > 100%
+
+Analyzing SIKA.SW...
+  SIKA N
+  Sector: Basic Materials
+  Price: $193.20
+  200-day MA: $166.40 (ABOVE)
+  RSI(14): 57.12
+  Trailing P/E: 30.05
+  Price/Book: 4.55
+  ROE: N/A
+  Revenue Growth: 7.6%
+  Debt/Equity: 89%
+  ❌ No signal (missed 3/5): RSI 57.1 >= 30, P/E 30.0 > 25, P/B 4.5 > 3
+
+Analyzing CFR.SW...
+  RICHEMONT N
+  Sector: Consumer Cyclical
+  Price: $173.50
+  200-day MA: $166.91 (ABOVE)
+  RSI(14): 49.06
+  Trailing P/E: 26.53
+  Price/Book: 4.71
+  ROE: 18.4%
+  Revenue Growth: 15.7%
+  Debt/Equity: 55%
+  ❌ No signal (missed 3/5): RSI 49.1 >= 30, P/E 26.5 > 25, P/B 4.7 > 3
+
+Analyzing GEBN.SW...
+  GEBERIT N
+  Sector: Industrials
+  Price: $583.80
+  200-day MA: $545.12 (ABOVE)
+  RSI(14): 52.51
+  Trailing P/E: 31.04
+  Price/Book: 17.04
+  ROE: N/A
+  Revenue Growth: 5.3%
+  Debt/Equity: 134%
+  ❌ No signal (missed 4/5): RSI 52.5 >= 30, P/E 31.0 > 25, P/B 17.0 > 3, D/E 134% > 100%
+
+Analyzing SLHN.SW...
+  SWISS LIFE HOLDING AG N
+  Sector: Financial Services
+  Price: $998.80
+  200-day MA: $899.66 (ABOVE)
+  RSI(14): 63.28
+  Trailing P/E: 21.61
+  Price/Book: 4.42
+  ROE: 19.4%
+  Revenue Growth: 3.4%
+  Debt/Equity: 258% [exempt]
+  ❌ No signal (missed 2/4): RSI 63.3 >= 30, P/B 4.4 > 3
+
+Analyzing SCMN.SW...
+  SWISSCOM N
+  Sector: Communication Services
+  Price: $692.50
+  200-day MA: $660.33 (ABOVE)
+  RSI(14): 47.91
+  Trailing P/E: 27.72
+  Price/Book: 2.97 [exempt]
+  ROE: 10.6%
+  Revenue Growth: -0.4%
+  Debt/Equity: 128%
+  ❌ No signal (missed 3/4): RSI 47.9 >= 30, P/E 27.7 > 25, D/E 128% > 100%
+
+Analyzing 7203.T...
+  TOYOTA MOTOR CORP
+  Sector: Consumer Cyclical
+  Price: $3368.00
+  200-day MA: $3084.25 (ABOVE)
+  RSI(14): 51.79
+  Trailing P/E: 9.94
+  Price/Book: 1.06
+  ROE: 11.6%
+  Revenue Growth: 8.6%
+  Debt/Equity: 113%
+  ❌ No signal (missed 2/5): RSI 51.8 >= 30, D/E 113% > 100%
+
+Analyzing 6758.T...
+  SONY GROUP CORPORATION
+  Sector: Technology
+  Price: $4200.00
+  200-day MA: $3618.77 (ABOVE)
+  RSI(14): 47.62
+  Trailing P/E: 20.14
+  Price/Book: 2.87 [exempt]
+  ROE: 15.0%
+  Revenue Growth: 10.3%
+  Debt/Equity: 23%
+  ❌ No signal (missed 1/4): RSI 47.6 >= 30
+
+Analyzing 9984.T...
+  SOFTBANK GROUP CORP
+  Sector: Communication Services
+  Price: $3300.00
+  200-day MA: $5160.80 (BELOW)
+  RSI(14): 44.50
+  Trailing P/E: 13.62
+  Price/Book: 1.15 [exempt]
+  ROE: 9.8%
+  Revenue Growth: 15.6%
+  Debt/Equity: 174%
+  ❌ No signal (missed 2/4): RSI 44.5 >= 30, D/E 174% > 100%
+
+Analyzing 6861.T...
+  KEYENCE CORP
+  Sector: Technology
+  Price: $15250.00
+  200-day MA: $14665.93 (ABOVE)
+  RSI(14): 51.44
+  Trailing P/E: 34.00
+  Price/Book: 4.99 [exempt]
+  ROE: 15.6%
+  Revenue Growth: 36.8%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/4): RSI 51.4 >= 30, P/E 34.0 > 25, No D/E data
+
+Analyzing 8306.T...
+  MITSUBISHI UFJ FINANCIAL GROUP 
+  Sector: Financial Services
+  Price: $3167.00
+  200-day MA: $3194.67 (BELOW)
+  RSI(14): 42.35
+  Trailing P/E: 13.15
+  Price/Book: 1.56
+  ROE: 9.6%
+  Revenue Growth: 21.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 42.3 >= 30
+
+Analyzing 6501.T...
+  HITACHI
+  Sector: Industrials
+  Price: $5562.00
+  200-day MA: $5067.99 (ABOVE)
+  RSI(14): 58.59
+  Trailing P/E: 34.05
+  Price/Book: 3.79
+  ROE: 12.3%
+  Revenue Growth: 14.8%
+  Debt/Equity: 15%
+  ❌ No signal (missed 3/5): RSI 58.6 >= 30, P/E 34.0 > 25, P/B 3.8 > 3
+
+Analyzing 7267.T...
+  HONDA MOTOR CO
+  Sector: Consumer Cyclical
+  Price: $1843.00
+  200-day MA: $1528.98 (ABOVE)
+  RSI(14): 55.89
+  Trailing P/E: N/A
+  Price/Book: 0.60
+  ROE: -1.2%
+  Revenue Growth: 12.9%
+  Debt/Equity: 117%
+  ❌ No signal (missed 3/5): RSI 55.9 >= 30, No P/E data, D/E 117% > 100%
+
+Analyzing 4502.T...
+  TAKEDA PHARMACEUTICAL CO LTD
+  Sector: Healthcare
+  Price: $7224.00
+  200-day MA: $5676.90 (ABOVE)
+  RSI(14): 59.88
+  Trailing P/E: 329.71
+  Price/Book: 1.56
+  ROE: 0.6%
+  Revenue Growth: 6.7%
+  Debt/Equity: 72%
+  ❌ No signal (missed 2/5): RSI 59.9 >= 30, P/E 329.7 > 25
+
+Analyzing 9433.T...
+  KDDI CORPORATION
+  Sector: Communication Services
+  Price: $2843.50
+  200-day MA: $2751.47 (ABOVE)
+  RSI(14): 50.48
+  Trailing P/E: 15.12
+  Price/Book: 2.10 [exempt]
+  ROE: 14.5%
+  Revenue Growth: 5.8%
+  Debt/Equity: 90%
+  ❌ No signal (missed 1/4): RSI 50.5 >= 30
+
+Analyzing 6902.T...
+  DENSO CORP
+  Sector: Consumer Cyclical
+  Price: $1961.50
+  200-day MA: $1903.15 (ABOVE)
+  RSI(14): 56.43
+  Trailing P/E: 12.68
+  Price/Book: 0.96
+  ROE: 8.9%
+  Revenue Growth: 5.1%
+  Debt/Equity: 23%
+  ❌ No signal (missed 1/5): RSI 56.4 >= 30
+
+Analyzing 6098.T...
+  RECRUIT HOLDINGS CO LTD
+  Sector: Communication Services
+  Price: $17685.00
+  200-day MA: $12429.74 (ABOVE)
+  RSI(14): 52.19
+  Trailing P/E: 37.71
+  Price/Book: 13.40 [exempt]
+  ROE: 39.7%
+  Revenue Growth: 19.7%
+  Debt/Equity: 9%
+  ❌ No signal (missed 2/4): RSI 52.2 >= 30, P/E 37.7 > 25
+
+Analyzing 4063.T...
+  SHIN-ETSU CHEMICAL CO
+  Sector: Basic Materials
+  Price: $5749.00
+  200-day MA: $6368.91 (BELOW)
+  RSI(14): 49.00
+  Trailing P/E: 20.91
+  Price/Book: 2.31
+  ROE: 11.7%
+  Revenue Growth: 15.6%
+  Debt/Equity: 9%
+  ❌ No signal (missed 1/5): RSI 49.0 >= 30
+
+Analyzing 8035.T...
+  TOKYO ELECTRON
+  Sector: Technology
+  Price: $8078.00
+  200-day MA: $10407.71 (BELOW)
+  RSI(14): 42.09
+  Trailing P/E: 43.03
+  Price/Book: 8.33 [exempt]
+  ROE: 33.8%
+  Revenue Growth: 48.4%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/4): RSI 42.1 >= 30, P/E 43.0 > 25, No D/E data
+
+Analyzing 6367.T...
+  DAIKIN INDUSTRIES
+  Sector: Industrials
+  Price: $23655.00
+  200-day MA: $21902.86 (ABOVE)
+  RSI(14): 55.92
+  Trailing P/E: 23.91
+  Price/Book: 2.21
+  ROE: 9.8%
+  Revenue Growth: 17.3%
+  Debt/Equity: 37%
+  ❌ No signal (missed 1/5): RSI 55.9 >= 30
+
+Analyzing 6954.T...
+  FANUC CORPORATION
+  Sector: Industrials
+  Price: $5622.00
+  200-day MA: $6337.84 (BELOW)
+  RSI(14): 52.85
+  Trailing P/E: 25.56
+  Price/Book: 2.75
+  ROE: 11.0%
+  Revenue Growth: 14.9%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/5): RSI 52.8 >= 30, P/E 25.6 > 25, No D/E data
+
+Analyzing 7741.T...
+  HOYA CORP
+  Sector: Healthcare
+  Price: $24795.00
+  200-day MA: $25867.23 (BELOW)
+  RSI(14): 52.27
+  Trailing P/E: 29.87
+  Price/Book: 8.14
+  ROE: 27.7%
+  Revenue Growth: 11.2%
+  Debt/Equity: 4%
+  ❌ No signal (missed 3/5): RSI 52.3 >= 30, P/E 29.9 > 25, P/B 8.1 > 3
+
+Analyzing 4519.T...
+  CHUGAI PHARMACEUTICAL CO
+  Sector: Healthcare
+  Price: $7316.00
+  200-day MA: $7583.61 (BELOW)
+  RSI(14): 55.56
+  Trailing P/E: 24.29
+  Price/Book: 5.76
+  ROE: 25.3%
+  Revenue Growth: 21.5%
+  Debt/Equity: N/A
+  ❌ No signal (missed 3/5): RSI 55.6 >= 30, P/B 5.8 > 3, No D/E data
+
+Analyzing 6273.T...
+  SMC CORP
+  Sector: Industrials
+  Price: $62370.00
+  200-day MA: $68163.74 (BELOW)
+  RSI(14): 52.34
+  Trailing P/E: 17.42
+  Price/Book: 1.81
+  ROE: 10.5%
+  Revenue Growth: 41.3%
+  Debt/Equity: N/A
+  ❌ No signal (missed 2/5): RSI 52.3 >= 30, No D/E data
+
+Analyzing 7751.T...
+  CANON INC
+  Sector: Technology
+  Price: $5052.00
+  200-day MA: $4478.21 (ABOVE)
+  RSI(14): 60.63
+  Trailing P/E: 12.75
+  Price/Book: 1.27 [exempt]
+  ROE: 11.0%
+  Revenue Growth: 4.9%
+  Debt/Equity: 41%
+  ❌ No signal (missed 1/4): RSI 60.6 >= 30
+
+Analyzing 4661.T...
+  ORIENTAL LAND CO
+  Sector: Consumer Cyclical
+  Price: $3632.00
+  200-day MA: $2838.53 (ABOVE)
+  RSI(14): 48.16
+  Trailing P/E: 43.97
+  Price/Book: 5.18
+  ROE: 12.4%
+  Revenue Growth: 10.2%
+  Debt/Equity: 27%
+  ❌ No signal (missed 3/5): RSI 48.2 >= 30, P/E 44.0 > 25, P/B 5.2 > 3
+
+Analyzing 9432.T...
+  NTT INC
+  Sector: Communication Services
+  Price: $175.70
+  200-day MA: $157.05 (ABOVE)
+  RSI(14): 63.65
+  Trailing P/E: 15.29
+  Price/Book: 1.43 [exempt]
+  ROE: 9.8%
+  Revenue Growth: 6.7%
+  Debt/Equity: 180%
+  ❌ No signal (missed 2/4): RSI 63.7 >= 30, D/E 180% > 100%
+
+Analyzing 6594.T...
+  NIDEC CORPORATION
+  Sector: Industrials
+  Price: $1714.00
+  200-day MA: $2350.17 (BELOW)
+  RSI(14): 50.88
+  Trailing P/E: N/A
+  Price/Book: 2.47
+  ROE: -61.3%
+  Revenue Growth: 8.5%
+  Debt/Equity: 146%
+  ❌ No signal (missed 3/5): RSI 50.9 >= 30, No P/E data, D/E 146% > 100%
+
+Analyzing 8001.T...
+  ITOCHU CORP
+  Sector: Industrials
+  Price: $2287.00
+  200-day MA: $2072.42 (ABOVE)
+  RSI(14): 46.72
+  Trailing P/E: 16.69
+  Price/Book: 2.32
+  ROE: 14.7%
+  Revenue Growth: 9.9%
+  Debt/Equity: 73%
+  ❌ No signal (missed 1/5): RSI 46.7 >= 30
+
+Analyzing 8058.T...
+  MITSUBISHI CORP
+  Sector: Industrials
+  Price: $5250.00
+  200-day MA: $4915.41 (ABOVE)
+  RSI(14): 54.38
+  Trailing P/E: 18.50
+  Price/Book: 1.96
+  ROE: 11.7%
+  Revenue Growth: 18.3%
+  Debt/Equity: 65%
+  ❌ No signal (missed 1/5): RSI 54.4 >= 30
+
+Analyzing 8031.T...
+  MITSUI & CO
+  Sector: Industrials
+  Price: $4649.00
+  200-day MA: $5163.08 (BELOW)
+  RSI(14): 43.21
+  Trailing P/E: 13.63
+  Price/Book: 1.46
+  ROE: 11.7%
+  Revenue Growth: 14.9%
+  Debt/Equity: 62%
+  ❌ No signal (missed 1/5): RSI 43.2 >= 30
+
+Analyzing 6981.T...
+  MURATA MANUFACTURING CO
+  Sector: Technology
+  Price: $5392.00
+  200-day MA: $6639.79 (BELOW)
+  RSI(14): 46.89
+  Trailing P/E: 33.84
+  Price/Book: 3.54 [exempt]
+  ROE: 10.7%
+  Revenue Growth: 20.9%
+  Debt/Equity: 2%
+  ❌ No signal (missed 2/4): RSI 46.9 >= 30, P/E 33.8 > 25
+
+Analyzing 7974.T...
+  NINTENDO CO LTD
+  Sector: Communication Services
+  Price: $8906.00
+  200-day MA: $8071.36 (ABOVE)
+  RSI(14): 54.91
+  Trailing P/E: 23.38
+  Price/Book: 3.44 [exempt]
+  ROE: 15.4%
+  Revenue Growth: -15.0%
+  Debt/Equity: N/A
+  ❌ No signal (missed 2/4): RSI 54.9 >= 30, No D/E data
+
+Analyzing 6762.T...
+  TDK CORP
+  Sector: Technology
+  Price: $2464.00
+  200-day MA: $2833.83 (BELOW)
+  RSI(14): 50.47
+  Trailing P/E: 12.30
+  Price/Book: 2.01 [exempt]
+  ROE: 12.4%
+  Revenue Growth: 26.6%
+  Debt/Equity: 31%
+  ❌ No signal (missed 1/4): RSI 50.5 >= 30
+
+Analyzing 4543.T...
+  TERUMO CORP
+  Sector: Healthcare
+  Price: $2498.00
+  200-day MA: $2263.47 (ABOVE)
+  RSI(14): 48.39
+  Trailing P/E: 33.03
+  Price/Book: 2.31
+  ROE: 7.5%
+  Revenue Growth: 13.7%
+  Debt/Equity: 20%
+  ❌ No signal (missed 2/5): RSI 48.4 >= 30, P/E 33.0 > 25
+
+Analyzing 6971.T...
+  KYOCERA CORP
+  Sector: Industrials
+  Price: $2873.00
+  200-day MA: $3197.87 (BELOW)
+  RSI(14): 41.57
+  Trailing P/E: 23.98
+  Price/Book: 1.12
+  ROE: 5.0%
+  Revenue Growth: 7.7%
+  Debt/Equity: 10%
+  ❌ No signal (missed 1/5): RSI 41.6 >= 30
+
+Analyzing 005930.KS...
+  SamsungElec
+  Sector: Technology
+  Price: $182400.00
+  200-day MA: $239655.50 (BELOW)
+  RSI(14): 42.03
+  Trailing P/E: N/A
+  Price/Book: N/A [exempt]
+  ROE: 41.6%
+  Revenue Growth: 126.9%
+  Debt/Equity: 3%
+  ❌ No signal (missed 2/4): RSI 42.0 >= 30, No P/E data
+
+Analyzing 000660.KS...
+  SK hynix
+  Sector: Technology
+  Price: $1229000.00
+  200-day MA: $1521806.26 (BELOW)
+  RSI(14): 49.68
+  Trailing P/E: N/A
+  Price/Book: N/A [exempt]
+  ROE: 92.5%
+  Revenue Growth: 327.9%
+  Debt/Equity: 6%
+  ❌ No signal (missed 2/4): RSI 49.7 >= 30, No P/E data
+
+Analyzing 207940.KS...
+  SAMSUNG BIOLOGICS
+  Sector: Healthcare
+  Price: $1430000.00
+  200-day MA: $1457943.06 (BELOW)
+  RSI(14): 58.43
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 16.7%
+  Revenue Growth: 18.5%
+  Debt/Equity: 12%
+  ❌ No signal (missed 3/5): RSI 58.4 >= 30, No P/E data, No P/B data
+
+Analyzing 005380.KS...
+  HyundaiMtr
+  Sector: Consumer Cyclical
+  Price: $274500.00
+  200-day MA: $441336.83 (BELOW)
+  RSI(14): 49.20
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 6.8%
+  Revenue Growth: -3.4%
+  Debt/Equity: 135%
+  ❌ No signal (missed 5/5): RSI 49.2 >= 30, No P/E data, No P/B data, ROE 6.8% < 10% AND Growth -3.4% < 5%, D/E 135% > 100%
+
+Analyzing 051910.KS...
+  LGCHEM
+  Sector: Basic Materials
+  Price: $258000.00
+  200-day MA: $294084.19 (BELOW)
+  RSI(14): 62.68
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: -8.3%
+  Revenue Growth: 34.0%
+  Debt/Equity: 82%
+  ❌ No signal (missed 3/5): RSI 62.7 >= 30, No P/E data, No P/B data
+
+Analyzing 006400.KS...
+  SAMSUNG SDI CO.,LTD.
+  Sector: Industrials
+  Price: $463000.00
+  200-day MA: $500067.50 (BELOW)
+  RSI(14): 49.54
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 4.0%
+  Revenue Growth: 52.6%
+  Debt/Equity: 35%
+  ❌ No signal (missed 3/5): RSI 49.5 >= 30, No P/E data, No P/B data
+
+Analyzing 035420.KS...
+  NAVER
+  Sector: Communication Services
+  Price: $163700.00
+  200-day MA: $205002.81 (BELOW)
+  RSI(14): 44.27
+  Trailing P/E: N/A
+  Price/Book: N/A [exempt]
+  ROE: 5.4%
+  Revenue Growth: 10.7%
+  Debt/Equity: 17%
+  ❌ No signal (missed 2/4): RSI 44.3 >= 30, No P/E data
+
+Analyzing 035720.KS...
+  Kakao
+  Sector: Communication Services
+  Price: $31200.00
+  200-day MA: $39423.76 (BELOW)
+  RSI(14): 50.11
+  Trailing P/E: N/A
+  Price/Book: N/A [exempt]
+  ROE: 3.7%
+  Revenue Growth: 6.3%
+  Debt/Equity: 21%
+  ❌ No signal (missed 2/4): RSI 50.1 >= 30, No P/E data
+
+Analyzing 068270.KS...
+  Celltrion
+  Sector: Healthcare
+  Price: $222000.00
+  200-day MA: $190921.17 (ABOVE)
+  RSI(14): 62.15
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 7.7%
+  Revenue Growth: 53.1%
+  Debt/Equity: 22%
+  ❌ No signal (missed 3/5): RSI 62.2 >= 30, No P/E data, No P/B data
+
+Analyzing 003670.KS...
+  POSCO FUTURE M
+  Sector: Industrials
+  Price: $184200.00
+  200-day MA: $191810.24 (BELOW)
+  RSI(14): 54.99
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 1.2%
+  Revenue Growth: -4.6%
+  Debt/Equity: 92%
+  ❌ No signal (missed 4/5): RSI 55.0 >= 30, No P/E data, No P/B data, ROE 1.2% < 10% AND Growth -4.6% < 5%
+
+Analyzing 105560.KS...
+  KBFinancialGroup
+  Sector: Financial Services
+  Price: $154100.00
+  200-day MA: $158429.31 (BELOW)
+  RSI(14): 53.09
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 10.4%
+  Revenue Growth: 2.2%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 3/4): RSI 53.1 >= 30, No P/E data, No P/B data
+
+Analyzing 055550.KS...
+  ShinhanGroup
+  Sector: Financial Services
+  Price: $92700.00
+  200-day MA: $96985.18 (BELOW)
+  RSI(14): 60.94
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 9.2%
+  Revenue Growth: 1.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 4/4): RSI 60.9 >= 30, No P/E data, No P/B data, ROE 9.2% < 10% AND Growth 1.0% < 5%
+
+Analyzing 012330.KS...
+  Mobis
+  Sector: Consumer Cyclical
+  Price: $376500.00
+  200-day MA: $448660.82 (BELOW)
+  RSI(14): 58.20
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 6.8%
+  Revenue Growth: 4.6%
+  Debt/Equity: 5%
+  ❌ No signal (missed 4/5): RSI 58.2 >= 30, No P/E data, No P/B data, ROE 6.8% < 10% AND Growth 4.6% < 5%
+
+Analyzing 028260.KS...
+  SAMSUNG C&T
+  Sector: Industrials
+  Price: $303500.00
+  200-day MA: $344070.00 (BELOW)
+  RSI(14): 56.23
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 6.0%
+  Revenue Growth: 18.3%
+  Debt/Equity: 4%
+  ❌ No signal (missed 3/5): RSI 56.2 >= 30, No P/E data, No P/B data
+
+Analyzing 000270.KS...
+  KIA CORP.
+  Sector: Consumer Cyclical
+  Price: $98000.00
+  200-day MA: $137014.92 (BELOW)
+  RSI(14): 49.32
+  Trailing P/E: N/A
+  Price/Book: N/A
+  ROE: 11.4%
+  Revenue Growth: 10.1%
+  Debt/Equity: 3%
+  ❌ No signal (missed 3/5): RSI 49.3 >= 30, No P/E data, No P/B data
+
+Analyzing BABA...
+  Alibaba Group Holding Limited
+  Sector: Consumer Cyclical
+  Price: $86.95
+  200-day MA: $116.45 (BELOW)
+  RSI(14): 39.71
+  Trailing P/E: 12.84
+  Price/Book: 1.18
+  ROE: 9.7%
+  Revenue Growth: 9.6%
+  Debt/Equity: 22%
+  ❌ No signal (missed 1/5): RSI 39.7 >= 30
+
+Analyzing JD...
+  JD.com, Inc.
+  Sector: Consumer Cyclical
+  Price: $26.14
+  200-day MA: $28.22 (BELOW)
+  RSI(14): 49.06
+  Trailing P/E: 15.84
+  Price/Book: 1.06
+  ROE: 6.9%
+  Revenue Growth: 3.5%
+  Debt/Equity: 38%
+  ❌ No signal (missed 2/5): RSI 49.1 >= 30, ROE 6.9% < 10% AND Growth 3.5% < 5%
+
+Analyzing PDD...
+  PDD Holdings Inc.
+  Sector: Consumer Cyclical
+  Price: $89.15
+  200-day MA: $88.37 (ABOVE)
+  RSI(14): 62.25
+  Trailing P/E: 9.56
+  Price/Book: 1.76
+  ROE: 21.3%
+  Revenue Growth: 0.1%
+  Debt/Equity: 1%
+  ❌ No signal (missed 1/5): RSI 62.3 >= 30
+
+Analyzing BIDU...
+  Baidu, Inc.
+  Sector: Communication Services
+  Price: $62.67
+  200-day MA: $104.50 (BELOW)
+  RSI(14): 31.92
+  Trailing P/E: 19.22
+  Price/Book: 0.52 [exempt]
+  ROE: 2.9%
+  Revenue Growth: -1.2%
+  Debt/Equity: 39%
+  ❌ No signal (missed 2/4): RSI 31.9 >= 30, ROE 2.9% < 10% AND Growth -1.2% < 5%
+
+Analyzing NIO...
+  NIO Inc.
+  Sector: Consumer Cyclical
+  Price: $2.32
+  200-day MA: $4.65 (BELOW)
+  RSI(14): 29.82
+  Trailing P/E: N/A
+  Price/Book: 8.50
+  ROE: -9.6%
+  Revenue Growth: 55.8%
+  Debt/Equity: 189%
+  ❌ No signal (missed 3/5): No P/E data, P/B 8.5 > 3, D/E 189% > 100%
+
+Analyzing XPEV...
+  XPeng Inc.
+  Sector: Consumer Cyclical
+  Price: $7.97
+  200-day MA: $13.29 (BELOW)
+  RSI(14): 35.36
+  Trailing P/E: N/A
+  Price/Book: 1.91
+  ROE: -12.2%
+  Revenue Growth: 19.1%
+  Debt/Equity: 95%
+  ❌ No signal (missed 2/5): RSI 35.4 >= 30, No P/E data
+
+Analyzing LI...
+  Li Auto Inc.
+  Sector: Consumer Cyclical
+  Price: $10.72
+  200-day MA: $14.06 (BELOW)
+  RSI(14): 39.30
+  Trailing P/E: N/A
+  Price/Book: 1.10
+  ROE: -6.2%
+  Revenue Growth: 5.4%
+  Debt/Equity: 28%
+  ❌ No signal (missed 2/5): RSI 39.3 >= 30, No P/E data$0011.HK: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+
+Analyzing NTES...
+  NetEase, Inc.
+  Sector: Communication Services
+  Price: $104.85
+  200-day MA: $118.08 (BELOW)
+  RSI(14): 39.29
+  Trailing P/E: 14.40
+  Price/Book: 12.91 [exempt]
+  ROE: 19.4%
+  Revenue Growth: -1.8%
+  Debt/Equity: 7%
+  ❌ No signal (missed 1/4): RSI 39.3 >= 30
+
+Analyzing TME...
+  Tencent Music Entertainment Gro
+  Sector: Communication Services
+  Price: $10.10
+  200-day MA: $9.33 (ABOVE)
+  RSI(14): 62.84
+  Trailing P/E: 12.17
+  Price/Book: 1.36 [exempt]
+  ROE: 11.1%
+  Revenue Growth: 5.6%
+  Debt/Equity: 27%
+  ❌ No signal (missed 1/4): RSI 62.8 >= 30
+
+Analyzing BILI...
+  Bilibili Inc.
+  Sector: Communication Services
+  Price: $12.36
+  200-day MA: $18.19 (BELOW)
+  RSI(14): 49.50
+  Trailing P/E: 23.32
+  Price/Book: 2.35 [exempt]
+  ROE: 10.6%
+  Revenue Growth: 8.2%
+  Debt/Equity: 97%
+  ❌ No signal (missed 1/4): RSI 49.5 >= 30
+
+Analyzing TAL...
+  TAL Education Group
+  Sector: Consumer Defensive
+  Price: $9.75
+  200-day MA: $10.79 (BELOW)
+  RSI(14): 45.67
+  Trailing P/E: 7.17
+  Price/Book: 1.29
+  ROE: 19.3%
+  Revenue Growth: 15.5%
+  Debt/Equity: 10%
+  ❌ No signal (missed 1/5): RSI 45.7 >= 30
+
+Analyzing ZTO...
+  ZTO Express (Cayman) Inc.
+  Sector: Industrials
+  Price: $20.13
+  200-day MA: $22.42 (BELOW)
+  RSI(14): 48.84
+  Trailing P/E: 10.32
+  Price/Book: 1.56
+  ROE: 16.1%
+  Revenue Growth: 21.0%
+  Debt/Equity: 30%
+  ❌ No signal (missed 1/5): RSI 48.8 >= 30
+
+Analyzing YUMC...
+  Yum China Holdings, Inc.
+  Sector: Consumer Cyclical
+  Price: $51.71
+  200-day MA: $46.07 (ABOVE)
+  RSI(14): 58.99
+  Trailing P/E: 18.40
+  Price/Book: 3.27
+  ROE: 17.4%
+  Revenue Growth: 8.5%
+  Debt/Equity: 61%
+  ❌ No signal (missed 2/5): RSI 59.0 >= 30, P/B 3.3 > 3
+
+Analyzing MNSO...
+  MINISO Group Holding Limited
+  Sector: Consumer Cyclical
+  Price: $9.66
+  200-day MA: $12.45 (BELOW)
+  RSI(14): 42.41
+  Trailing P/E: 18.23
+  Price/Book: 1.89
+  ROE: 10.5%
+  Revenue Growth: 14.3%
+  Debt/Equity: 139%
+  ❌ No signal (missed 2/5): RSI 42.4 >= 30, D/E 139% > 100%
+
+Analyzing FUTU...
+  Futu Holdings Limited
+  Sector: Financial Services
+  Price: $91.50
+  200-day MA: $116.42 (BELOW)
+  RSI(14): 46.68
+  Trailing P/E: 25.92
+  Price/Book: 2.32
+  ROE: 27.8%
+  Revenue Growth: 3.0%
+  Debt/Equity: 38% [exempt]
+  ❌ No signal (missed 2/4): RSI 46.7 >= 30, P/E 25.9 > 25
+
+Analyzing 0700.HK...
+  TENCENT
+  Sector: Communication Services
+  Price: $348.00
+  200-day MA: $447.34 (BELOW)
+  RSI(14): 40.82
+  Trailing P/E: 11.89
+  Price/Book: 2.20 [exempt]
+  ROE: 18.9%
+  Revenue Growth: 7.5%
+  Debt/Equity: 43%
+  ❌ No signal (missed 1/4): RSI 40.8 >= 30
+
+Analyzing 9988.HK...
+  BABA-W
+  Sector: Consumer Cyclical
+  Price: $85.70
+  200-day MA: $114.46 (BELOW)
+  RSI(14): 41.74
+  Trailing P/E: 12.83
+  Price/Book: 1.19
+  ROE: 9.7%
+  Revenue Growth: 9.6%
+  Debt/Equity: 22%
+  ❌ No signal (missed 1/5): RSI 41.7 >= 30
+
+Analyzing 3690.HK...
+  MEITUAN-W
+  Sector: Consumer Cyclical
+  Price: $67.05
+  200-day MA: $78.40 (BELOW)
+  RSI(14): 46.96
+  Trailing P/E: N/A
+  Price/Book: 2.31
+  ROE: -10.7%
+  Revenue Growth: 21.6%
+  Debt/Equity: 54%
+  ❌ No signal (missed 2/5): RSI 47.0 >= 30, No P/E data
+
+Analyzing 1211.HK...
+  BYD COMPANY
+  Sector: Consumer Cyclical
+  Price: $53.25
+  200-day MA: $86.09 (BELOW)
+  RSI(14): 26.51
+  Trailing P/E: 13.52
+  Price/Book: 1.65
+  ROE: 11.9%
+  Revenue Growth: 13.6%
+  Debt/Equity: 38%
+  ✅ SIGNAL TRIGGERED! Missed: 0/5
+
+Analyzing 2318.HK...
+  PING AN
+  Sector: Financial Services
+  Price: $51.50
+  200-day MA: $55.30 (BELOW)
+  RSI(14): 49.42
+  Trailing P/E: 9.04
+  Price/Book: 0.76
+  ROE: 8.6%
+  Revenue Growth: -30.7%
+  Debt/Equity: 168% [exempt]
+  ❌ No signal (missed 2/4): RSI 49.4 >= 30, ROE 8.6% < 10% AND Growth -30.7% < 5%
+
+Analyzing 0941.HK...
+  CHINA MOBILE
+  Sector: Communication Services
+  Price: $77.45
+  200-day MA: $78.02 (BELOW)
+  RSI(14): 37.66
+  Trailing P/E: 11.47
+  Price/Book: 1.02 [exempt]
+  ROE: 9.3%
+  Revenue Growth: -3.4%
+  Debt/Equity: 7%
+  ❌ No signal (missed 2/4): RSI 37.7 >= 30, ROE 9.3% < 10% AND Growth -3.4% < 5%
+
+Analyzing 1398.HK...
+  ICBC
+  Sector: Financial Services
+  Price: $7.47
+  200-day MA: $7.00 (ABOVE)
+  RSI(14): 38.07
+  Trailing P/E: 6.33
+  Price/Book: 0.57
+  ROE: 9.0%
+  Revenue Growth: 9.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 38.1 >= 30
+
+Analyzing 3988.HK...
+  BANK OF CHINA
+  Sector: Financial Services
+  Price: $5.64
+  200-day MA: $5.28 (ABOVE)
+  RSI(14): 31.45
+  Trailing P/E: 6.80
+  Price/Book: 0.55
+  ROE: 8.2%
+  Revenue Growth: 1.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 31.4 >= 30, ROE 8.2% < 10% AND Growth 1.6% < 5%
+
+Analyzing 0939.HK...
+  CCB
+  Sector: Financial Services
+  Price: $9.77
+  200-day MA: $8.77 (ABOVE)
+  RSI(14): 41.42
+  Trailing P/E: 6.51
+  Price/Book: 0.59
+  ROE: 9.4%
+  Revenue Growth: 11.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 41.4 >= 30
+
+Analyzing 2628.HK...
+  CHINA LIFE
+  Sector: Financial Services
+  Price: $22.92
+  200-day MA: $26.85 (BELOW)
+  RSI(14): 46.20
+  Trailing P/E: 7.49
+  Price/Book: 0.85
+  ROE: 12.0%
+  Revenue Growth: N/A
+  Debt/Equity: 34% [exempt]
+  ❌ No signal (missed 1/4): RSI 46.2 >= 30
+
+Analyzing 0883.HK...
+  CNOOC
+  Sector: Energy
+  Price: $21.44
+  200-day MA: $23.96 (BELOW)
+  RSI(14): 40.20
+  Trailing P/E: 6.56
+  Price/Book: 1.02
+  ROE: 17.0%
+  Revenue Growth: 7.6%
+  Debt/Equity: 8%
+  ❌ No signal (missed 1/5): RSI 40.2 >= 30
+
+Analyzing 1810.HK...
+  XIAOMI-W
+  Sector: Technology
+  Price: $24.72
+  200-day MA: $28.42 (BELOW)
+  RSI(14): 38.48
+  Trailing P/E: 18.18
+  Price/Book: 1.98 [exempt]
+  ROE: 9.2%
+  Revenue Growth: -5.2%
+  Debt/Equity: 17%
+  ❌ No signal (missed 2/4): RSI 38.5 >= 30, ROE 9.2% < 10% AND Growth -5.2% < 5%
+
+Analyzing 9618.HK...
+  JD-SW
+  Sector: Consumer Cyclical
+  Price: $103.20
+  200-day MA: $110.79 (BELOW)
+  RSI(14): 50.96
+  Trailing P/E: 16.10
+  Price/Book: 1.07
+  ROE: 6.9%
+  Revenue Growth: 3.5%
+  Debt/Equity: 38%
+  ❌ No signal (missed 2/5): RSI 51.0 >= 30, ROE 6.9% < 10% AND Growth 3.5% < 5%
+
+Analyzing 9999.HK...
+  NTES
+  Sector: Communication Services
+  Price: $166.30
+  200-day MA: $186.71 (BELOW)
+  RSI(14): 43.03
+  Trailing P/E: 14.32
+  Price/Book: 2.61 [exempt]
+  ROE: 19.4%
+  Revenue Growth: -1.8%
+  Debt/Equity: 7%
+  ❌ No signal (missed 1/4): RSI 43.0 >= 30
+
+Analyzing 2020.HK...
+  ANTA SPORTS
+  Sector: Consumer Cyclical
+  Price: $80.35
+  200-day MA: $75.47 (ABOVE)
+  RSI(14): 51.31
+  Trailing P/E: 12.79
+  Price/Book: 2.67
+  ROE: 24.8%
+  Revenue Growth: 12.9%
+  Debt/Equity: 39%
+  ❌ No signal (missed 1/5): RSI 51.3 >= 30
+
+Analyzing 9888.HK...
+  BIDU-W
+  Sector: Communication Services
+  Price: $61.85
+  200-day MA: $102.29 (BELOW)
+  RSI(14): 32.88
+  Trailing P/E: 19.57
+  Price/Book: 0.52 [exempt]
+  ROE: 2.9%
+  Revenue Growth: -1.2%
+  Debt/Equity: 39%
+  ❌ No signal (missed 2/4): RSI 32.9 >= 30, ROE 2.9% < 10% AND Growth -1.2% < 5%
+
+Analyzing 1024.HK...
+  KUAISHOU-W
+  Sector: Communication Services
+  Price: $20.48
+  200-day MA: $39.82 (BELOW)
+  RSI(14): 30.80
+  Trailing P/E: 5.09
+  Price/Book: 0.93 [exempt]
+  ROE: 13.3%
+  Revenue Growth: -11.1%
+  Debt/Equity: 49%
+  ❌ No signal (missed 1/4): RSI 30.8 >= 30
+
+Analyzing 0388.HK...
+  HKEX
+  Sector: Financial Services
+  Price: $367.80
+  200-day MA: $389.45 (BELOW)
+  RSI(14): 49.29
+  Trailing P/E: 23.25
+  Price/Book: 8.34
+  ROE: 35.8%
+  Revenue Growth: 1.0%
+  Debt/Equity: 2% [exempt]
+  ❌ No signal (missed 2/4): RSI 49.3 >= 30, P/B 8.3 > 3
+
+Analyzing 0005.HK...
+  HSBC HOLDINGS
+  Sector: Financial Services
+  Price: $126.90
+  200-day MA: $144.67 (BELOW)
+  RSI(14): 34.05
+  Trailing P/E: 10.57
+  Price/Book: 1.60
+  ROE: 14.2%
+  Revenue Growth: 6.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 34.1 >= 30
+
+Analyzing 0011.HK...
+  ⚠️  Insufficient price data for 0011.HK
+
+Analyzing BHP.AX...
+  BHP GROUP FPO [BHP]
+  Sector: Basic Materials
+  Price: $57.80
+  200-day MA: $57.75 (ABOVE)$TTM: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$VEDL: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$WNS: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+  RSI(14): 55.47
+  Trailing P/E: 20.28
+  Price/Book: 4.05
+  ROE: 24.0%
+  Revenue Growth: 18.3%
+  Debt/Equity: 50%
+  ❌ No signal (missed 2/5): RSI 55.5 >= 30, P/B 4.1 > 3
+
+Analyzing CBA.AX...
+  CWLTH BANK FPO [CBA]
+  Sector: Financial Services
+  Price: $172.74
+  200-day MA: $164.72 (ABOVE)
+  RSI(14): 57.33
+  Trailing P/E: 26.49
+  Price/Book: 3.67
+  ROE: 13.9%
+  Revenue Growth: 6.5%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 3/4): RSI 57.3 >= 30, P/E 26.5 > 25, P/B 3.7 > 3
+
+Analyzing CSL.AX...
+  CSL FPO [CSL]
+  Sector: Healthcare
+  Price: $199.00
+  200-day MA: $148.38 (ABOVE)
+  RSI(14): 48.83
+  Trailing P/E: N/A
+  Price/Book: 4.53
+  ROE: -15.8%
+  Revenue Growth: 5.5%
+  Debt/Equity: 67%
+  ❌ No signal (missed 3/5): RSI 48.8 >= 30, No P/E data, P/B 4.5 > 3
+
+Analyzing NAB.AX...
+  NAT. BANK FPO [NAB]
+  Sector: Financial Services
+  Price: $38.30
+  200-day MA: $38.87 (BELOW)
+  RSI(14): 53.04
+  Trailing P/E: 19.34
+  Price/Book: 1.90
+  ROE: 9.7%
+  Revenue Growth: -3.1%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 53.0 >= 30, ROE 9.7% < 10% AND Growth -3.1% < 5%
+
+Analyzing WBC.AX...
+  WESTPAC FPO [WBC]
+  Sector: Financial Services
+  Price: $36.97
+  200-day MA: $36.00 (ABOVE)
+  RSI(14): 54.85
+  Trailing P/E: 18.58
+  Price/Book: 1.78
+  ROE: 9.5%
+  Revenue Growth: -6.4%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 54.9 >= 30, ROE 9.5% < 10% AND Growth -6.4% < 5%
+
+Analyzing ANZ.AX...
+  ANZ GROUP FPO [ANZ]
+  Sector: Financial Services
+  Price: $40.20
+  200-day MA: $36.36 (ABOVE)
+  RSI(14): 57.69
+  Trailing P/E: 16.82
+  Price/Book: 1.70
+  ROE: 10.2%
+  Revenue Growth: 0.2%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 57.7 >= 30
+
+Analyzing WES.AX...
+  WESFARMER FPO [WES]
+  Sector: Consumer Cyclical
+  Price: $75.33
+  200-day MA: $78.65 (BELOW)
+  RSI(14): 37.86
+  Trailing P/E: 29.77
+  Price/Book: 10.72
+  ROE: 33.5%
+  Revenue Growth: 3.8%
+  Debt/Equity: 159%
+  ❌ No signal (missed 4/5): RSI 37.9 >= 30, P/E 29.8 > 25, P/B 10.7 > 3, D/E 159% > 100%
+
+Analyzing MQG.AX...
+  MACQ GROUP FPO [MQG]
+  Sector: Financial Services
+  Price: $237.97
+  200-day MA: $235.73 (ABOVE)
+  RSI(14): 49.46
+  Trailing P/E: 24.51
+  Price/Book: 2.52
+  ROE: 11.2%
+  Revenue Growth: 5.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 49.5 >= 30
+
+Analyzing WDS.AX...
+  WOODSIDE FPO [WDS]
+  Sector: Energy
+  Price: $33.99
+  200-day MA: $31.24 (ABOVE)
+  RSI(14): 67.00
+  Trailing P/E: 14.34
+  Price/Book: 1.26
+  ROE: 7.7%
+  Revenue Growth: 13.0%
+  Debt/Equity: 33%
+  ❌ No signal (missed 1/5): RSI 67.0 >= 30
+
+Analyzing TLS.AX...
+  TELSTRA FPO [TLS]
+  Sector: Communication Services
+  Price: $5.24
+  200-day MA: $5.00 (ABOVE)
+  RSI(14): 59.15
+  Trailing P/E: 26.20
+  Price/Book: 4.64 [exempt]
+  ROE: 15.4%
+  Revenue Growth: -2.0%
+  Debt/Equity: 126%
+  ❌ No signal (missed 3/4): RSI 59.2 >= 30, P/E 26.2 > 25, D/E 126% > 100%
+
+Analyzing RIO.AX...
+  RIO TINTO FPO [RIO]
+  Sector: Basic Materials
+  Price: $149.83
+  200-day MA: $164.32 (BELOW)
+  RSI(14): 55.59
+  Trailing P/E: 13.75
+  Price/Book: 2.62
+  ROE: 19.3%
+  Revenue Growth: 15.5%
+  Debt/Equity: 32%
+  ❌ No signal (missed 1/5): RSI 55.6 >= 30
+
+Analyzing FMG.AX...
+  FORTESCUE FPO [FMG]
+  Sector: Basic Materials
+  Price: $14.22
+  200-day MA: $17.85 (BELOW)
+  RSI(14): 47.15
+  Trailing P/E: 10.38
+  Price/Book: 1.52
+  ROE: 14.2%
+  Revenue Growth: 7.9%
+  Debt/Equity: 29%
+  ❌ No signal (missed 1/5): RSI 47.2 >= 30
+
+Analyzing WOW.AX...
+  WOOLWORTHS FPO [WOW]
+  Sector: Consumer Defensive
+  Price: $39.22
+  200-day MA: $38.16 (ABOVE)
+  RSI(14): 31.05
+  Trailing P/E: 42.63
+  Price/Book: 9.97
+  ROE: 23.3%
+  Revenue Growth: 3.8%
+  Debt/Equity: 336%
+  ❌ No signal (missed 4/5): RSI 31.1 >= 30, P/E 42.6 > 25, P/B 10.0 > 3, D/E 336% > 100%
+
+Analyzing ALL.AX...
+  ARISTOCRAT FPO [ALL]
+  Sector: Consumer Cyclical
+  Price: $67.97
+  200-day MA: $56.64 (ABOVE)
+  RSI(14): 68.25
+  Trailing P/E: 30.34
+  Price/Book: 7.08
+  ROE: 22.3%
+  Revenue Growth: -6.1%
+  Debt/Equity: 32%
+  ❌ No signal (missed 3/5): RSI 68.2 >= 30, P/E 30.3 > 25, P/B 7.1 > 3
+
+Analyzing TCL.AX...
+  TRANSURBAN STAPLED [TCL]
+  Sector: Industrials
+  Price: $15.13
+  200-day MA: $14.14 (ABOVE)
+  RSI(14): 57.39
+  Trailing P/E: 126.08
+  Price/Book: 6.11
+  ROE: 5.0%
+  Revenue Growth: -9.8%
+  Debt/Equity: 271%
+  ❌ No signal (missed 5/5): RSI 57.4 >= 30, P/E 126.1 > 25, P/B 6.1 > 3, ROE 5.0% < 10% AND Growth -9.8% < 5%, D/E 271% > 100%
+
+Analyzing INFY...
+  Infosys Limited
+  Sector: Technology
+  Price: $13.54
+  200-day MA: $12.16 (ABOVE)
+  RSI(14): 68.74
+  Trailing P/E: 16.31
+  Price/Book: 10.62 [exempt]
+  ROE: 30.0%
+  Revenue Growth: 1.4%
+  Debt/Equity: 9%
+  ❌ No signal (missed 1/4): RSI 68.7 >= 30
+
+Analyzing WIT...
+  Wipro Limited
+  Sector: Technology
+  Price: $2.28
+  200-day MA: $2.01 (ABOVE)
+  RSI(14): 71.03
+  Trailing P/E: 16.29
+  Price/Book: 2.68 [exempt]
+  ROE: 15.9%
+  Revenue Growth: 9.1%
+  Debt/Equity: 28%
+  ❌ No signal (missed 1/4): RSI 71.0 >= 30
+
+Analyzing HDB...
+  HDFC Bank Limited
+  Sector: Financial Services
+  Price: $28.60
+  200-day MA: $24.99 (ABOVE)
+  RSI(14): 70.24
+  Trailing P/E: 18.33
+  Price/Book: 11.39
+  ROE: 11.0%
+  Revenue Growth: 80.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 70.2 >= 30, P/B 11.4 > 3
+
+Analyzing IBN...
+  ICICI Bank Limited
+  Sector: Financial Services
+  Price: $37.89
+  200-day MA: $28.98 (ABOVE)
+  RSI(14): 77.64
+  Trailing P/E: 21.53
+  Price/Book: 3.28
+  ROE: 16.5%
+  Revenue Growth: 15.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 2/4): RSI 77.6 >= 30, P/B 3.3 > 3
+
+Analyzing SIFY...
+  Sify Technologies Limited - Ame
+  Sector: Communication Services
+  Price: $12.25
+  200-day MA: $14.27 (BELOW)
+  RSI(14): 47.77
+  Trailing P/E: N/A
+  Price/Book: 4.36 [exempt]
+  ROE: -3.1%
+  Revenue Growth: 31.0%
+  Debt/Equity: 335%
+  ❌ No signal (missed 3/4): RSI 47.8 >= 30, No P/E data, D/E 335% > 100%
+
+Analyzing TTM...
+  ⚠️  Insufficient price data for TTM
+
+Analyzing RDY...
+  Dr. Reddy's Laboratories Ltd
+  Sector: Healthcare
+  Price: $15.68
+  200-day MA: $13.31 (ABOVE)
+  RSI(14): 71.79
+  Trailing P/E: 43.56
+  Price/Book: 19.10
+  ROE: 7.3%
+  Revenue Growth: -1.5%
+  Debt/Equity: 19%
+  ❌ No signal (missed 4/5): RSI 71.8 >= 30, P/E 43.6 > 25, P/B 19.1 > 3, ROE 7.3% < 10% AND Growth -1.5% < 5%
+
+Analyzing VEDL...
+  ⚠️  Insufficient price data for VEDL
+
+Analyzing WNS...
+  ⚠️  Insufficient price data for WNS
+
+Analyzing ERIC-B.ST...
+  Ericsson, Telefonab. L M ser. B
+  Sector: Technology
+  Price: $108.10
+  200-day MA: $103.40 (ABOVE)
+  RSI(14): 58.87
+  Trailing P/E: 18.61
+  Price/Book: 3.19 [exempt]
+  ROE: 18.1%
+  Revenue Growth: 5.8%
+  Debt/Equity: 41%
+  ❌ No signal (missed 1/4): RSI 58.9 >= 30
+
+Analyzing VOLV-B.ST...
+  Volvo, AB ser. B
+  Sector: Industrials
+  Price: $346.10
+  200-day MA: $325.89 (ABOVE)
+  RSI(14): 69.05
+  Trailing P/E: 17.87
+  Price/Book: 3.65
+  ROE: 21.5%
+  Revenue Growth: 8.0%
+  Debt/Equity: 141%
+  ❌ No signal (missed 3/5): RSI 69.1 >= 30, P/B 3.6 > 3, D/E 141% > 100%
+
+Analyzing ATCO-B.ST...
+  Atlas Copco AB ser. B
+  Sector: Industrials
+  Price: $167.70
+  200-day MA: $164.75 (ABOVE)
+  RSI(14): 51.69
+  Trailing P/E: 29.54
+  Price/Book: 6.89
+  ROE: 24.5%
+  Revenue Growth: 15.1%
+  Debt/Equity: 32%
+  ❌ No signal (missed 3/5): RSI 51.7 >= 30, P/E 29.5 > 25, P/B 6.9 > 3
+
+Analyzing INVE-B.ST...
+  Investor AB ser. B
+  Sector: Financial Services
+  Price: $419.55
+  200-day MA: $392.43 (ABOVE)
+  RSI(14): 49.37
+  Trailing P/E: 5.99
+  Price/Book: 1.17
+  ROE: 21.5%
+  Revenue Growth: -60.8%
+  Debt/Equity: 12% [exempt]
+  ❌ No signal (missed 1/4): RSI 49.4 >= 30
+
+Analyzing SEB-A.ST...
+  Skandinaviska Enskilda Banken s
+  Sector: Financial Services
+  Price: $211.50
+  200-day MA: $202.40 (ABOVE)
+  RSI(14): 44.53
+  Trailing P/E: 13.50
+  Price/Book: 1.75
+  ROE: 13.5%
+  Revenue Growth: -0.1%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 44.5 >= 30
+
+Analyzing SAND.ST...
+  Sandvik AB
+  Sector: Industrials
+  Price: $343.70
+  200-day MA: $369.29 (BELOW)
+  RSI(14): 48.85
+  Trailing P/E: 22.68
+  Price/Book: 3.95
+  ROE: 19.0%
+  Revenue Growth: 29.1%
+  Debt/Equity: 40%
+  ❌ No signal (missed 2/5): RSI 48.8 >= 30, P/B 3.9 > 3
+
+Analyzing HM-B.ST...
+  Hennes & Mauritz AB, H & M ser.
+  Sector: Consumer Cyclical
+  Price: $179.70
+  200-day MA: $167.87 (ABOVE)
+  RSI(14): 52.42
+  Trailing P/E: 21.42
+  Price/Book: 7.15
+  ROE: 33.3%
+  Revenue Growth: 0.3%
+  Debt/Equity: 201%
+  ❌ No signal (missed 3/5): RSI 52.4 >= 30, P/B 7.1 > 3, D/E 201% > 100%
+
+Analyzing ABB.ST...
+  ABB Ltd
+  Sector: Industrials
+  Price: $843.60
+  200-day MA: $911.62 (BELOW)
+  RSI(14): 50.08
+  Trailing P/E: 32.29
+  Price/Book: 91.27
+  ROE: 31.3%
+  Revenue Growth: 14.3%
+  Debt/Equity: 51%
+  ❌ No signal (missed 3/5): RSI 50.1 >= 30, P/E 32.3 > 25, P/B 91.3 > 3
+
+Analyzing SWED-A.ST...
+  Swedbank AB ser A
+  Sector: Financial Services
+  Price: $411.30
+  200-day MA: $363.07 (ABOVE)
+  RSI(14): 53.56
+  Trailing P/E: 15.01
+  Price/Book: 2.14
+  ROE: 14.3%
+  Revenue Growth: 6.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 53.6 >= 30
+
+Analyzing ALFA.ST...
+  Alfa Laval AB
+  Sector: Industrials
+  Price: $552.20
+  200-day MA: $546.62 (ABOVE)
+  RSI(14): 54.59
+  Trailing P/E: 28.28
+  Price/Book: 4.65
+  ROE: 17.7%
+  Revenue Growth: 7.8%
+  Debt/Equity: 42%
+  ❌ No signal (missed 3/5): RSI 54.6 >= 30, P/E 28.3 > 25, P/B 4.6 > 3
+
+Analyzing NOVO-B.CO...
+  Novo Nordisk B A/S
+  Sector: Healthcare
+  Price: $282.75
+  200-day MA: $275.18 (ABOVE)
+  RSI(14): 57.59
+  Trailing P/E: 11.06
+  Price/Book: 5.70
+  ROE: 58.4%
+  Revenue Growth: 5.6%
+  Debt/Equity: 62%
+  ❌ No signal (missed 2/5): RSI 57.6 >= 30, P/B 5.7 > 3
+
+Analyzing MAERSK-B.CO...
+  A.P. Møller - Mærsk B A/S
+  Sector: Industrials
+  Price: $21580.00
+  200-day MA: $18592.81 (ABOVE)
+  RSI(14): 57.89
+  Trailing P/E: 11.43
+  Price/Book: 0.86
+  ROE: 7.6%
+  Revenue Growth: 27.4%
+  Debt/Equity: 30%
+  ❌ No signal (missed 1/5): RSI 57.9 >= 30
+
+Analyzing DSV.CO...
+  DSV A/S
+  Sector: Industrials
+  Price: $1452.00
+  200-day MA: $1473.88 (BELOW)
+  RSI(14): 55.84
+  Trailing P/E: 43.32
+  Price/Book: 2.68
+  ROE: 6.9%
+  Revenue Growth: 12.1%
+  Debt/Equity: 73%
+  ❌ No signal (missed 2/5): RSI 55.8 >= 30, P/E 43.3 > 25
+
+Analyzing CARL-B.CO...
+  Carlsberg B A/S
+  Sector: Consumer Defensive
+  Price: $1024.00
+  200-day MA: $896.69 (ABOVE)
+  RSI(14): 62.58
+  Trailing P/E: 21.10
+  Price/Book: 4.72
+  ROE: 20.4%
+  Revenue Growth: 2.6%
+  Debt/Equity: 134%
+  ❌ No signal (missed 3/5): RSI 62.6 >= 30, P/B 4.7 > 3, D/E 134% > 100%
+
+Analyzing VWS.CO...
+  Vestas Wind Systems A/S
+  Sector: Industrials
+  Price: $151.80
+  200-day MA: $185.48 (BELOW)
+  RSI(14): 33.71
+  Trailing P/E: 17.99
+  Price/Book: 4.86
+  ROE: 29.6%
+  Revenue Growth: 6.3%
+  Debt/Equity: 86%
+  ❌ No signal (missed 2/5): RSI 33.7 >= 30, P/B 4.9 > 3
+
+Analyzing ORSTED.CO...
+  Ørsted A/S
+  Sector: Utilities
+  Price: $146.65
+  200-day MA: $146.78 (BELOW)
+  RSI(14): 59.03
+  Trailing P/E: N/A
+  Price/Book: 1.59
+  ROE: -0.7%
+  Revenue Growth: 72.6%
+  Debt/Equity: 77%
+  ❌ No signal (missed 2/5): RSI 59.0 >= 30, No P/E data
+
+Analyzing COLO-B.CO...
+  Coloplast B A/S
+  Sector: Healthcare
+  Price: $496.20
+  200-day MA: $419.67 (ABOVE)
+  RSI(14): 61.06
+  Trailing P/E: 35.67
+  Price/Book: 7.67
+  ROE: 20.2%
+  Revenue Growth: 7.2%
+  Debt/Equity: 151%
+  ❌ No signal (missed 4/5): RSI 61.1 >= 30, P/E 35.7 > 25, P/B 7.7 > 3, D/E 151% > 100%
+
+Analyzing DEMANT.CO...
+  Demant A/S
+  Sector: Healthcare
+  Price: $364.60
+  200-day MA: $272.65 (ABOVE)
+  RSI(14): 61.39
+  Trailing P/E: 31.90
+  Price/Book: 6.87
+  ROE: 23.3%
+  Revenue Growth: 14.8%
+  Debt/Equity: 179%
+  ❌ No signal (missed 4/5): RSI 61.4 >= 30, P/E 31.9 > 25, P/B 6.9 > 3, D/E 179% > 100%
+
+Analyzing EQNR.OL...
+  EQUINOR
+  Sector: Energy
+  Price: $394.70
+  200-day MA: $367.60 (ABOVE)
+  RSI(14): 48.88
+  Trailing P/E: 8.34
+  Price/Book: 2.20
+  ROE: 27.6%
+  Revenue Growth: 26.6%
+  Debt/Equity: 66%
+  ❌ No signal (missed 1/5): RSI 48.9 >= 30
+
+Analyzing DNB.OL...
+  DNB BANK ASA
+  Sector: Financial Services
+  Price: $329.10
+  200-day MA: $300.48 (ABOVE)
+  RSI(14): 58.30
+  Trailing P/E: 12.13
+  Price/Book: 1.81
+  ROE: 14.4%
+  Revenue Growth: -3.1%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 58.3 >= 30
+
+Analyzing TEL.OL...
+  TELENOR
+  Sector: Communication Services
+  Price: $134.70
+  200-day MA: $138.84 (BELOW)
+  RSI(14): 56.22
+  Trailing P/E: 7.91
+  Price/Book: 2.55 [exempt]
+  ROE: 32.9%
+  Revenue Growth: -2.9%
+  Debt/Equity: 110%
+  ❌ No signal (missed 2/4): RSI 56.2 >= 30, D/E 110% > 100%
+
+Analyzing MOWI.OL...
+  MOWI
+  Sector: Consumer Defensive
+  Price: $231.00
+  200-day MA: $203.07 (ABOVE)
+  RSI(14): 62.50
+  Trailing P/E: 15.28
+  Price/Book: 2.67
+  ROE: 16.9%
+  Revenue Growth: 24.5%
+  Debt/Equity: 82%
+  ❌ No signal (missed 1/5): RSI 62.5 >= 30
+
+Analyzing YAR.OL...
+  YARA INTERNATIONAL
+  Sector: Basic Materials
+  Price: $390.60
+  200-day MA: $455.95 (BELOW)
+  RSI(14): 48.34
+  Trailing P/E: 7.20
+  Price/Book: 1.13
+  ROE: 15.9%
+  Revenue Growth: 8.4%
+  Debt/Equity: 41%
+  ❌ No signal (missed 1/5): RSI 48.3 >= 30
+
+Analyzing NOKIA.HE...
+  Nokia Corporation
+  Sector: Technology
+  Price: $7.21
+  200-day MA: $9.04 (BELOW)
+  RSI(14): 48.16
+  Trailing P/E: 51.51
+  Price/Book: 1.92 [exempt]
+  ROE: 3.9%
+  Revenue Growth: 9.7%
+  Debt/Equity: 16%
+  ❌ No signal (missed 2/4): RSI 48.2 >= 30, P/E 51.5 > 25
+
+Analyzing FORTUM.HE...
+  Fortum Corporation
+  Sector: Utilities
+  Price: $22.96
+  200-day MA: $21.33 (ABOVE)
+  RSI(14): 51.82
+  Trailing P/E: 24.99
+  Price/Book: 2.56
+  ROE: 10.0%
+  Revenue Growth: 19.9%
+  Debt/Equity: 53%
+  ❌ No signal (missed 1/5): RSI 51.8 >= 30
+
+Analyzing NESTE.HE...
+  Neste Corporation
+  Sector: Energy
+  Price: $24.42
+  200-day MA: $28.78 (BELOW)
+  RSI(14): 34.06
+  Trailing P/E: 7.43
+  Price/Book: 1.88
+  ROE: 29.3%
+  Revenue Growth: 44.5%
+  Debt/Equity: 49%
+  ❌ No signal (missed 1/5): RSI 34.1 >= 30
+
+Analyzing UPM.HE...
+  UPM-Kymmene Corporation
+  Sector: Basic Materials
+  Price: $21.40
+  200-day MA: $23.60 (BELOW)
+  RSI(14): 40.97
+  Trailing P/E: 16.38
+  Price/Book: 1.09
+  ROE: 6.8%
+  Revenue Growth: -1.1%
+  Debt/Equity: 36%
+  ❌ No signal (missed 2/5): RSI 41.0 >= 30, ROE 6.8% < 10% AND Growth -1.1% < 5%
+
+Analyzing STERV.HE...
+  Stora Enso Oyj R
+  Sector: Consumer Cyclical
+  Price: $9.04
+  200-day MA: $9.77 (BELOW)
+  RSI(14): 38.17
+  Trailing P/E: 18.53
+  Price/Book: 0.66
+  ROE: 3.7%
+  Revenue Growth: -1.9%
+  Debt/Equity: 30%
+  ❌ No signal (missed 2/5): RSI 38.2 >= 30, ROE 3.7% < 10% AND Growth -1.9% < 5%
+
+Analyzing SAN.MC...
+  BANCO SANTANDER S.A.
+  Sector: Financial Services
+  Price: $10.61
+  200-day MA: $11.15 (BELOW)
+  RSI(14): 45.11
+  Trailing P/E: 11.66
+  Price/Book: 1.35
+  ROE: 13.1%
+  Revenue Growth: 8.8%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 45.1 >= 30
+
+Analyzing BBVA.MC...
+  BANCO BILBAO VIZCAYA ARGENTARIA
+  Sector: Financial Services
+  Price: $21.88
+  200-day MA: $21.38 (ABOVE)
+  RSI(14): 43.50
+  Trailing P/E: 11.14
+  Price/Book: 2.07
+  ROE: 19.8%
+  Revenue Growth: 18.4%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 43.5 >= 30
+
+Analyzing ITX.MC...
+  INDUSTRIA DE DISE...O TEXTIL S.
+  Sector: Consumer Cyclical
+  Price: $59.80
+  200-day MA: $53.88 (ABOVE)
+  RSI(14): 60.05
+  Trailing P/E: 28.92
+  Price/Book: 9.32
+  ROE: 34.0%
+  Revenue Growth: 9.7%
+  Debt/Equity: 31%
+  ❌ No signal (missed 3/5): RSI 60.1 >= 30, P/E 28.9 > 25, P/B 9.3 > 3
+
+Analyzing IBE.MC...
+  ACCIONES IBERDROLA
+  Sector: Utilities
+  Price: $23.52
+  200-day MA: $20.54 (ABOVE)
+  RSI(14): 60.48
+  Trailing P/E: 31.78
+  Price/Book: 3.04
+  ROE: 9.5%
+  Revenue Growth: 15.9%
+  Debt/Equity: 102%
+  ❌ No signal (missed 4/5): RSI 60.5 >= 30, P/E 31.8 > 25, P/B 3.0 > 3, D/E 102% > 100%
+
+Analyzing TEF.MC...$STM.MI: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$LUX.MI: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+  TELEFONICA,S.A.
+  Sector: Communication Services
+  Price: $3.42
+  200-day MA: $3.58 (BELOW)
+  RSI(14): 51.81
+  Trailing P/E: N/A
+  Price/Book: 1.26 [exempt]
+  ROE: -7.3%
+  Revenue Growth: -5.9%
+  Debt/Equity: 222%
+  ❌ No signal (missed 4/4): RSI 51.8 >= 30, No P/E data, ROE -7.3% < 10% AND Growth -5.9% < 5%, D/E 222% > 100%
+
+Analyzing REP.MC...
+  REPSOL,  S.A.
+  Sector: Energy
+  Price: $28.61
+  200-day MA: $25.12 (ABOVE)
+  RSI(14): 47.63
+  Trailing P/E: 5.08
+  Price/Book: 1.24
+  ROE: 21.1%
+  Revenue Growth: 51.8%
+  Debt/Equity: 43%
+  ❌ No signal (missed 1/5): RSI 47.6 >= 30
+
+Analyzing CABK.MC...
+  CAIXABANK, S.A.
+  Sector: Financial Services
+  Price: $11.23
+  200-day MA: $11.57 (BELOW)
+  RSI(14): 41.58
+  Trailing P/E: 12.18
+  Price/Book: 1.96
+  ROE: 16.5%
+  Revenue Growth: 7.7%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 41.6 >= 30
+
+Analyzing FER.MC...
+  FERROVIAL N.V.
+  Sector: Industrials
+  Price: $55.62
+  200-day MA: $53.90 (ABOVE)
+  RSI(14): 58.53
+  Trailing P/E: 35.88
+  Price/Book: 7.01
+  ROE: 11.6%
+  Revenue Growth: 5.2%
+  Debt/Equity: 144%
+  ❌ No signal (missed 4/5): RSI 58.5 >= 30, P/E 35.9 > 25, P/B 7.0 > 3, D/E 144% > 100%
+
+Analyzing ENI.MI...
+  ENI
+  Sector: Energy
+  Price: $24.50
+  200-day MA: $22.50 (ABOVE)
+  RSI(14): 51.81
+  Trailing P/E: 16.79
+  Price/Book: 1.30
+  ROE: 13.1%
+  Revenue Growth: 26.7%
+  Debt/Equity: 69%
+  ❌ No signal (missed 1/5): RSI 51.8 >= 30
+
+Analyzing ENEL.MI...
+  ENEL
+  Sector: Utilities
+  Price: $9.97
+  200-day MA: $9.45 (ABOVE)
+  RSI(14): 67.48
+  Trailing P/E: 22.48
+  Price/Book: 4.33
+  ROE: 12.4%
+  Revenue Growth: 27.6%
+  Debt/Equity: 154%
+  ❌ No signal (missed 3/5): RSI 67.5 >= 30, P/B 4.3 > 3, D/E 154% > 100%
+
+Analyzing ISP.MI...
+  INTESA SANPAOLO
+  Sector: Financial Services
+  Price: $5.70
+  200-day MA: $5.79 (BELOW)
+  RSI(14): 44.34
+  Trailing P/E: 9.97
+  Price/Book: 1.45
+  ROE: 14.7%
+  Revenue Growth: 5.5%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 44.3 >= 30
+
+Analyzing UCG.MI...
+  UNICREDIT
+  Sector: Financial Services
+  Price: $77.51
+  200-day MA: $72.88 (ABOVE)
+  RSI(14): 52.36
+  Trailing P/E: 10.51
+  Price/Book: 1.59
+  ROE: 16.1%
+  Revenue Growth: 11.6%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 52.4 >= 30
+
+Analyzing G.MI...
+  GENERALI
+  Sector: Financial Services
+  Price: $44.76
+  200-day MA: $40.54 (ABOVE)
+  RSI(14): 58.45
+  Trailing P/E: 15.24
+  Price/Book: 2.12
+  ROE: 15.1%
+  Revenue Growth: 5.4%
+  Debt/Equity: 119% [exempt]
+  ❌ No signal (missed 1/4): RSI 58.4 >= 30
+
+Analyzing STM.MI...
+  ⚠️  Insufficient price data for STM.MI
+
+Analyzing RACE.MI...
+  FERRARI
+  Sector: Consumer Cyclical
+  Price: $379.10
+  200-day MA: $328.99 (ABOVE)
+  RSI(14): 59.14
+  Trailing P/E: 39.56
+  Price/Book: 16.91
+  ROE: 43.8%
+  Revenue Growth: 7.4%
+  Debt/Equity: 80%
+  ❌ No signal (missed 3/5): RSI 59.1 >= 30, P/E 39.6 > 25, P/B 16.9 > 3
+
+Analyzing LUX.MI...
+  ⚠️  Insufficient price data for LUX.MI
+
+Analyzing RY.TO...
+  ROYAL BANK OF CANADA
+  Sector: Financial Services
+  Price: $269.97
+  200-day MA: $266.27 (ABOVE)
+  RSI(14): 44.14
+  Trailing P/E: 16.69
+  Price/Book: 2.78
+  ROE: 16.2%
+  Revenue Growth: 7.0%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 44.1 >= 30
+
+Analyzing TD.TO...
+  TORONTO-DOMINION BANK
+  Sector: Financial Services
+  Price: $161.51
+  200-day MA: $157.29 (ABOVE)
+  RSI(14): 39.28
+  Trailing P/E: 16.25
+  Price/Book: 2.15
+  ROE: 13.5%
+  Revenue Growth: 8.1%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 39.3 >= 30
+
+Analyzing BNS.TO...
+  BANK OF NOVA SCOTIA
+  Sector: Financial Services
+  Price: $119.19
+  200-day MA: $115.97 (ABOVE)
+  RSI(14): 35.91
+  Trailing P/E: 14.64
+  Price/Book: 1.66
+  ROE: 12.1%
+  Revenue Growth: 6.3%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 35.9 >= 30
+
+Analyzing ENB.TO...
+  ENBRIDGE INC
+  Sector: Energy
+  Price: $69.38
+  200-day MA: $70.70 (BELOW)
+  RSI(14): 64.67
+  Trailing P/E: 24.09
+  Price/Book: 2.55
+  ROE: 9.8%
+  Revenue Growth: 44.0%
+  Debt/Equity: 161%
+  ❌ No signal (missed 2/5): RSI 64.7 >= 30, D/E 161% > 100%
+
+Analyzing CNR.TO...
+  CANADIAN NATIONAL RAILWAY CO.
+  Sector: Industrials
+  Price: $178.13
+  200-day MA: $164.73 (ABOVE)
+  RSI(14): 46.84
+  Trailing P/E: 22.38
+  Price/Book: 4.88
+  ROE: 22.4%
+  Revenue Growth: 14.6%
+  Debt/Equity: 109%
+  ❌ No signal (missed 3/5): RSI 46.8 >= 30, P/B 4.9 > 3, D/E 109% > 100%
+
+Analyzing CP.TO...
+  CANADIAN PACIFIC KANSAS CITY LI
+  Sector: Industrials
+  Price: $131.38
+  200-day MA: $122.62 (ABOVE)
+  RSI(14): 47.49
+  Trailing P/E: 30.34
+  Price/Book: 2.50
+  ROE: 8.3%
+  Revenue Growth: 15.2%
+  Debt/Equity: 55%
+  ❌ No signal (missed 2/5): RSI 47.5 >= 30, P/E 30.3 > 25
+
+Analyzing BMO.TO...
+  BANK OF MONTREAL
+  Sector: Financial Services
+  Price: $227.68
+  200-day MA: $225.61 (ABOVE)
+  RSI(14): 43.24
+  Trailing P/E: 17.93
+  Price/Book: 1.85
+  ROE: 10.8%
+  Revenue Growth: 4.3%
+  Debt/Equity: N/A [exempt]
+  ❌ No signal (missed 1/4): RSI 43.2 >= 30
+
+Analyzing SU.TO...
+  SUNCOR ENERGY INC.
+  Sector: Energy
+  Price: $97.63
+  200-day MA: $89.90 (ABOVE)
+  RSI(14): 54.06
+  Trailing P/E: 10.38
+  Price/Book: 2.28
+  ROE: 23.5%
+  Revenue Growth: 50.4%
+  Debt/Equity: 29%
+  ❌ No signal (missed 1/5): RSI 54.1 >= 30
+
+Analyzing TRP.TO...
+  TC ENERGY CORP.
+  Sector: Energy
+  Price: $95.35
+  200-day MA: $88.77 (ABOVE)
+  RSI(14): 68.82
+  Trailing P/E: 25.70
+  Price/Book: 3.88
+  ROE: 12.1%
+  Revenue Growth: 8.8%
+  Debt/Equity: 168%
+  ❌ No signal (missed 4/5): RSI 68.8 >= 30, P/E 25.7 > 25, P/B 3.9 > 3, D/E 168% > 100%
+
+Analyzing BCE.TO...
+  BCE INC.
+  Sector: Communication Services
+  Price: $30.67
+  200-day MA: $31.52 (BELOW)
+  RSI(14): 52.43
+  Trailing P/E: 11.93
+  Price/Book: 1.37 [exempt]
+  ROE: 11.1%
+  Revenue Growth: 2.2%
+  Debt/Equity: 170%
+  ❌ No signal (missed 2/4): RSI 52.4 >= 30, D/E 170% > 100%
+
+Analyzing CNQ.TO...
+  CDN NATURAL RES
+  Sector: Energy
+  Price: $67.37
+  200-day MA: $65.11 (ABOVE)
+  RSI(14): 47.22
+  Trailing P/E: 9.94
+  Price/Book: 2.94
+  ROE: 32.4%
+  Revenue Growth: 34.4%
+  Debt/Equity: 42%
+  ❌ No signal (missed 1/5): RSI 47.2 >= 30
+
+Analyzing SHOP.TO...
+  SHOPIFY INC
+  Sector: Technology
+  Price: $215.07
+  200-day MA: $183.71 (ABOVE)
+  RSI(14): 56.73
+  Trailing P/E: 95.16
+  Price/Book: 15.45 [exempt]
+  ROE: 16.8%
+  Revenue Growth: 31.6%
+  Debt/Equity: 1%
+  ❌ No signal (missed 2/4): RSI 56.7 >= 30, P/E 95.2 > 25
+
+Analyzing MFC.TO...
+  MANULIFE FIN
+  Sector: Financial Services
+  Price: $60.68
+  200-day MA: $56.04 (ABOVE)
+  RSI(14): 49.12
+  Trailing P/E: 17.39
+  Price/Book: 1.94
+  ROE: 12.2%
+  Revenue Growth: 7.3%
+  Debt/Equity: 51% [exempt]
+  ❌ No signal (missed 1/4): RSI 49.1 >= 30
+
+Analyzing ATD.TO...
+  ALIMENTATION COUCHE-TARD INC
+  Sector: Consumer Cyclical
+  Price: $84.04
+  200-day MA: $82.44 (ABOVE)
+  RSI(14): 52.39
+  Trailing P/E: 17.73
+  Price/Book: 3.21
+  ROE: 19.2%
+  Revenue Growth: 26.2%
+  Debt/Equity: 89%
+  ❌ No signal (missed 2/5): RSI 52.4 >= 30, P/B 3.2 > 3
+
+Analyzing NTR.TO...
+  NUTRIEN LTD
+  Sector: Basic Materials
+  Price: $94.50
+  200-day MA: $97.89 (BELOW)
+  RSI(14): 41.19
+  Trailing P/E: 14.86
+  Price/Book: 1.24
+  ROE: 8.8%
+  Revenue Growth: 1.2%
+  Debt/Equity: 55%
+  ❌ No signal (missed 2/5): RSI 41.2 >= 30, ROE 8.8% < 10% AND Growth 1.2% < 5%
+
+============================================================
+SUMMARY: 3 signal(s) out of 421 stocks
+============================================================
+
+🚨 SIGNALS TRIGGERED (missed 0):
+   • PARA @ $2.61 [missed 0/4]
+     200d MA: BELOW | RSI: 25.0 | P/E: 0.0 | P/B: 0.1
+     ROE: -250.1% | Growth: 64.7% | D/E: 98%
+   • CBK.DE @ $30.95 [missed 0/4]
+     200d MA: BELOW | RSI: 24.2 | P/E: 10.9 | P/B: 1.3
+     ROE: 10.3% | Growth: 8.5% | D/E: N/A
+   • 1211.HK @ $53.25 [missed 0/5]
+     200d MA: BELOW | RSI: 26.5 | P/E: 13.5 | P/B: 1.7
+     ROE: 11.9% | Growth: 13.6% | D/E: 38%
+⚠️  Email credentials not configured. Skipping email notification.
+   Set EMAIL_SENDER, EMAIL_PASSWORD, and EMAIL_RECEIVER environment variables.
+
+👀 NEAR MISSES (139 stocks missed 1 criterion):
+   • MSFT @ $476.88 [missed 1/4]
+     Failed: RSI 42.4 >= 30
+   • GOOGL @ $284.55 [missed 1/4]
+     Failed: RSI 45.4 >= 30
+   • META @ $660.62 [missed 1/4]
+     Failed: RSI 57.4 >= 30
+   • NVDA @ $129.86 [missed 1/4]
+     Failed: RSI 31.5 >= 30
+   • ADBE @ $220.58 [missed 1/4]
+     Failed: RSI 40.6 >= 30
+   • QCOM @ $156.70 [missed 1/4]
+     Failed: RSI 42.4 >= 30
+   • INTU @ $283.00 [missed 1/4]
+     Failed: RSI 41.2 >= 30
+   • AMAT @ $316.38 [missed 1/4]
+     Failed: RSI 41.3 >= 30
+   • BRK-B @ $577.37 [missed 1/4]
+     Failed: RSI 57.0 >= 30
+   • JPM @ $311.53 [missed 1/4]
+     Failed: RSI 35.0 >= 30
+   • BAC @ $46.54 [missed 1/4]
+     Failed: RSI 32.1 >= 30
+   • WFC @ $79.40 [missed 1/4]
+     Failed: RSI 38.7 >= 30
+   • GS @ $806.23 [missed 1/4]
+     Failed: RSI 39.6 >= 30
+   • MS @ $168.50 [missed 1/4]
+     Failed: RSI 38.9 >= 30
+   • C @ $113.36 [missed 1/4]
+     Failed: RSI 38.2 >= 30
+   • USB @ $56.01 [missed 1/4]
+     Failed: RSI 36.9 >= 30
+   • PNC @ $209.59 [missed 1/4]
+     Failed: RSI 33.5 >= 30
+   • MDT @ $93.70 [missed 1/5]
+     Failed: RSI 40.5 >= 30
+   • CI @ $267.60 [missed 1/5]
+     Failed: RSI 38.2 >= 30
+   • ELV @ $383.02 [missed 1/5]
+     Failed: RSI 40.8 >= 30
+   • FDX @ $308.09 [missed 1/5]
+     Failed: RSI 44.7 >= 30
+   • XOM @ $162.74 [missed 1/5]
+     Failed: RSI 46.6 >= 30
+   • CVX @ $212.45 [missed 1/5]
+     Failed: RSI 48.8 >= 30
+   • COP @ $136.75 [missed 1/5]
+     Failed: RSI 47.9 >= 30
+   • SLB @ $48.12 [missed 1/5]
+     Failed: RSI 45.3 >= 30
+   • EOG @ $149.72 [missed 1/5]
+     Failed: RSI 47.0 >= 30
+   • PSX @ $247.11 [missed 1/5]
+     Failed: RSI 44.2 >= 30
+   • OXY @ $54.42 [missed 1/5]
+     Failed: RSI 40.3 >= 30
+   • HAL @ $31.54 [missed 1/5]
+     Failed: RSI 45.3 >= 30
+   • DIS @ $133.07 [missed 1/4]
+     Failed: RSI 74.9 >= 30
+   • NFLX @ $59.46 [missed 1/4]
+     Failed: RSI 42.7 >= 30
+   • CMCSA @ $27.31 [missed 1/4]
+     Failed: RSI 69.3 >= 30
+   • SIE.DE @ $265.05 [missed 1/5]
+     Failed: RSI 50.9 >= 30
+   • ALV.DE @ $471.60 [missed 1/4]
+     Failed: RSI 61.4 >= 30
+   • BAS.DE @ $51.62 [missed 1/5]
+     Failed: RSI 50.2 >= 30
+   • MUV2.DE @ $582.60 [missed 1/4]
+     Failed: RSI 54.9 >= 30
+   • SHL.DE @ $44.81 [missed 1/5]
+     Failed: RSI 65.1 >= 30
+   • HEI.DE @ $188.20 [missed 1/5]
+     Failed: RSI 69.6 >= 30
+   • FRE.DE @ $53.09 [missed 1/5]
+     Failed: RSI 61.8 >= 30
+   • BEI.DE @ $82.80 [missed 1/5]
+     Failed: RSI 54.2 >= 30
+   • HNR1.DE @ $299.40 [missed 1/4]
+     Failed: RSI 59.1 >= 30
+   • TLX.DE @ $138.40 [missed 1/4]
+     Failed: RSI 64.8 >= 30
+   • BOSS.DE @ $38.03 [missed 1/5]
+     Failed: RSI 46.9 >= 30
+   • NDA.DE @ $120.20 [missed 1/5]
+     Failed: RSI 41.2 >= 30
+   • EVD.DE @ $66.75 [missed 1/4]
+     Failed: RSI 67.6 >= 30
+   • DEQ.DE @ $16.58 [missed 1/5]
+     Failed: RSI 51.3 >= 30
+   • BC8.DE @ $33.34 [missed 1/4]
+     Failed: RSI 48.6 >= 30
+   • FNTN.DE @ $25.70 [missed 1/4]
+     Failed: RSI 69.6 >= 30
+   • JEN.DE @ $35.82 [missed 1/4]
+     Failed: RSI 48.7 >= 30
+   • BNR.DE @ $56.84 [missed 1/5]
+     Failed: RSI 39.8 >= 30
+   • SZG.DE @ $49.90 [missed 1/5]
+     Failed: RSI 57.4 >= 30
+   • MC.PA @ $399.00 [missed 1/5]
+     Failed: RSI 55.2 >= 30
+   • TTE.PA @ $81.05 [missed 1/5]
+     Failed: RSI 54.5 >= 30
+   • BN.PA @ $68.82 [missed 1/5]
+     Failed: RSI 57.0 >= 30
+   • CS.PA @ $47.15 [missed 1/4]
+     Failed: RSI 63.3 >= 30
+   • BNP.PA @ $94.24 [missed 1/4]
+     Failed: RSI 56.8 >= 30
+   • GLE.PA @ $69.80 [missed 1/4]
+     Failed: RSI 64.6 >= 30
+   • CAP.PA @ $126.05 [missed 1/4]
+     Failed: RSI 58.6 >= 30
+   • PUB.PA @ $106.05 [missed 1/4]
+     Failed: RSI 63.5 >= 30
+   • DSY.PA @ $23.53 [missed 1/4]
+     Failed: RSI 51.1 >= 30
+   • SGO.PA @ $75.06 [missed 1/5]
+     Failed: RSI 59.2 >= 30
+   • SHEL.L @ $3809.00 [missed 1/5]
+     Failed: RSI 59.4 >= 30
+   • HSBA.L @ $1261.20 [missed 1/4]
+     Failed: RSI 42.3 >= 30
+   • BP.L @ $571.30 [missed 1/5]
+     Failed: RSI 52.2 >= 30
+   • RIO.L @ $6131.00 [missed 1/5]
+     Failed: RSI 51.8 >= 30
+   • BATS.L @ $4663.00 [missed 1/5]
+     Failed: RSI 58.5 >= 30
+   • LLOY.L @ $94.50 [missed 1/4]
+     Failed: RSI 41.1 >= 30
+   • BARC.L @ $412.05 [missed 1/4]
+     Failed: RSI 46.6 >= 30
+   • PRU.L @ $964.40 [missed 1/4]
+     Failed: RSI 54.8 >= 30
+   • SHELL.AS @ $45.63 [missed 1/5]
+     Failed: RSI 59.3 >= 30
+   • PRX.AS @ $31.12 [missed 1/5]
+     Failed: RSI 41.1 >= 30
+   • HEIA.AS @ $88.04 [missed 1/5]
+     Failed: RSI 75.3 >= 30
+   • INGA.AS @ $27.56 [missed 1/4]
+     Failed: RSI 43.3 >= 30
+   • RAND.AS @ $42.62 [missed 1/5]
+     Failed: RSI 61.0 >= 30
+   • ABN.AS @ $38.92 [missed 1/4]
+     Failed: RSI 43.7 >= 30
+   • UBSG.SW @ $37.66 [missed 1/4]
+     Failed: RSI 42.6 >= 30
+   • SREN.SW @ $151.20 [missed 1/4]
+     Failed: RSI 49.6 >= 30
+   • 6758.T @ $4200.00 [missed 1/4]
+     Failed: RSI 47.6 >= 30
+   • 8306.T @ $3167.00 [missed 1/4]
+     Failed: RSI 42.3 >= 30
+   • 9433.T @ $2843.50 [missed 1/4]
+     Failed: RSI 50.5 >= 30
+   • 6902.T @ $1961.50 [missed 1/5]
+     Failed: RSI 56.4 >= 30
+   • 4063.T @ $5749.00 [missed 1/5]
+     Failed: RSI 49.0 >= 30
+   • 6367.T @ $23655.00 [missed 1/5]
+     Failed: RSI 55.9 >= 30
+   • 7751.T @ $5052.00 [missed 1/4]
+     Failed: RSI 60.6 >= 30
+   • 8001.T @ $2287.00 [missed 1/5]
+     Failed: RSI 46.7 >= 30
+   • 8058.T @ $5250.00 [missed 1/5]
+     Failed: RSI 54.4 >= 30
+   • 8031.T @ $4649.00 [missed 1/5]
+     Failed: RSI 43.2 >= 30
+   • 6762.T @ $2464.00 [missed 1/4]
+     Failed: RSI 50.5 >= 30
+   • 6971.T @ $2873.00 [missed 1/5]
+     Failed: RSI 41.6 >= 30
+   • BABA @ $86.95 [missed 1/5]
+     Failed: RSI 39.7 >= 30
+   • PDD @ $89.15 [missed 1/5]
+     Failed: RSI 62.3 >= 30
+   • NTES @ $104.85 [missed 1/4]
+     Failed: RSI 39.3 >= 30
+   • TME @ $10.10 [missed 1/4]
+     Failed: RSI 62.8 >= 30
+   • BILI @ $12.36 [missed 1/4]
+     Failed: RSI 49.5 >= 30
+   • TAL @ $9.75 [missed 1/5]
+     Failed: RSI 45.7 >= 30
+   • ZTO @ $20.13 [missed 1/5]
+     Failed: RSI 48.8 >= 30
+   • 0700.HK @ $348.00 [missed 1/4]
+     Failed: RSI 40.8 >= 30
+   • 9988.HK @ $85.70 [missed 1/5]
+     Failed: RSI 41.7 >= 30
+   • 1398.HK @ $7.47 [missed 1/4]
+     Failed: RSI 38.1 >= 30
+   • 0939.HK @ $9.77 [missed 1/4]
+     Failed: RSI 41.4 >= 30
+   • 2628.HK @ $22.92 [missed 1/4]
+     Failed: RSI 46.2 >= 30
+   • 0883.HK @ $21.44 [missed 1/5]
+     Failed: RSI 40.2 >= 30
+   • 9999.HK @ $166.30 [missed 1/4]
+     Failed: RSI 43.0 >= 30
+   • 2020.HK @ $80.35 [missed 1/5]
+     Failed: RSI 51.3 >= 30
+   • 1024.HK @ $20.48 [missed 1/4]
+     Failed: RSI 30.8 >= 30
+   • 0005.HK @ $126.90 [missed 1/4]
+     Failed: RSI 34.1 >= 30
+   • ANZ.AX @ $40.20 [missed 1/4]
+     Failed: RSI 57.7 >= 30
+   • MQG.AX @ $237.97 [missed 1/4]
+     Failed: RSI 49.5 >= 30
+   • WDS.AX @ $33.99 [missed 1/5]
+     Failed: RSI 67.0 >= 30
+   • RIO.AX @ $149.83 [missed 1/5]
+     Failed: RSI 55.6 >= 30
+   • FMG.AX @ $14.22 [missed 1/5]
+     Failed: RSI 47.2 >= 30
+   • INFY @ $13.54 [missed 1/4]
+     Failed: RSI 68.7 >= 30
+   • WIT @ $2.28 [missed 1/4]
+     Failed: RSI 71.0 >= 30
+   • ERIC-B.ST @ $108.10 [missed 1/4]
+     Failed: RSI 58.9 >= 30
+   • INVE-B.ST @ $419.55 [missed 1/4]
+     Failed: RSI 49.4 >= 30
+   • SEB-A.ST @ $211.50 [missed 1/4]
+     Failed: RSI 44.5 >= 30
+   • SWED-A.ST @ $411.30 [missed 1/4]
+     Failed: RSI 53.6 >= 30
+   • MAERSK-B.CO @ $21580.00 [missed 1/5]
+     Failed: RSI 57.9 >= 30
+   • EQNR.OL @ $394.70 [missed 1/5]
+     Failed: RSI 48.9 >= 30
+   • DNB.OL @ $329.10 [missed 1/4]
+     Failed: RSI 58.3 >= 30
+   • MOWI.OL @ $231.00 [missed 1/5]
+     Failed: RSI 62.5 >= 30
+   • YAR.OL @ $390.60 [missed 1/5]
+     Failed: RSI 48.3 >= 30
+   • FORTUM.HE @ $22.96 [missed 1/5]
+     Failed: RSI 51.8 >= 30
+   • NESTE.HE @ $24.42 [missed 1/5]
+     Failed: RSI 34.1 >= 30
+   • SAN.MC @ $10.61 [missed 1/4]
+     Failed: RSI 45.1 >= 30
+   • BBVA.MC @ $21.88 [missed 1/4]
+     Failed: RSI 43.5 >= 30
+   • REP.MC @ $28.61 [missed 1/5]
+     Failed: RSI 47.6 >= 30
+   • CABK.MC @ $11.23 [missed 1/4]
+     Failed: RSI 41.6 >= 30
+   • ENI.MI @ $24.50 [missed 1/5]
+     Failed: RSI 51.8 >= 30
+   • ISP.MI @ $5.70 [missed 1/4]
+     Failed: RSI 44.3 >= 30
+   • UCG.MI @ $77.51 [missed 1/4]
+     Failed: RSI 52.4 >= 30
+   • G.MI @ $44.76 [missed 1/4]
+     Failed: RSI 58.4 >= 30
+   • RY.TO @ $269.97 [missed 1/4]
+     Failed: RSI 44.1 >= 30
+   • TD.TO @ $161.51 [missed 1/4]
+     Failed: RSI 39.3 >= 30
+   • BNS.TO @ $119.19 [missed 1/4]
+     Failed: RSI 35.9 >= 30
+   • BMO.TO @ $227.68 [missed 1/4]
+     Failed: RSI 43.2 >= 30
+   • SU.TO @ $97.63 [missed 1/5]
+     Failed: RSI 54.1 >= 30
+   • CNQ.TO @ $67.37 [missed 1/5]
+     Failed: RSI 47.2 >= 30
+   • MFC.TO @ $60.68 [missed 1/4]
+     Failed: RSI 49.1 >= 30
+Analyzing NBIS...
+  Nebius Group N.V.
+  Sector: Communication Services
+  Price: $92.54
+  200-day MA: $179.80 (BELOW)
+  RSI(14): 39.42
+  Trailing P/E: N/A
+  Price/Book: 2.20 [exempt]
+  ROE: 1.5%
+  Revenue Growth: 571.3%
+  Debt/Equity: 131%
+  ❌ No signal (missed 3/4): RSI 39.4 >= 30, No P/E data, D/E 131% > 100%
